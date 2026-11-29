@@ -84,7 +84,7 @@ namespace RetellAI
         public bool? IgnoreE164Validation { get; set; }
 
         /// <summary>
-        /// If true, the call is rejected with a 400 error when the contact for to_number is marked do_not_call. If omitted, the default value is false.<br/>
+        /// If true, the call is rejected with a 400 error when the contact for to_number is marked do_not_call. The check is skipped when the organization has opted out of contacts. If omitted, the default value is false.<br/>
         /// Example: true
         /// </summary>
         /// <example>true</example>
@@ -137,7 +137,7 @@ namespace RetellAI
         /// Example: true
         /// </param>
         /// <param name="honorInternalDnc">
-        /// If true, the call is rejected with a 400 error when the contact for to_number is marked do_not_call. If omitted, the default value is false.<br/>
+        /// If true, the call is rejected with a 400 error when the contact for to_number is marked do_not_call. The check is skipped when the organization has opted out of contacts. If omitted, the default value is false.<br/>
         /// Example: true
         /// </param>
 #if NET7_0_OR_GREATER
