@@ -54,7 +54,7 @@ namespace RetellAI
         /// Example: {"customer_name":"John Doe"}
         /// </param>
         /// <param name="honorInternalDnc">
-        /// If true, the chat is rejected with a 400 error when the contact for to_number is marked do_not_call. If omitted, the default value is false.<br/>
+        /// If true, the chat is rejected with a 400 error when the contact for to_number is marked do_not_call. The check is skipped when the organization has opted out of contacts. If omitted, the default value is false.<br/>
         /// Example: true
         /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
