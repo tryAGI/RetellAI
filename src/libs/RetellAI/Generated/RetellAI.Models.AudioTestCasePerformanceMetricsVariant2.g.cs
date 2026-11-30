@@ -35,7 +35,7 @@ namespace RetellAI
         public required global::RetellAI.AudioTestCasePerformanceMetricsVariant2TalkRatio TalkRatio { get; set; }
 
         /// <summary>
-        /// Accuracy of the agent's transcription of the caller. Paid.
+        /// Accuracy of the agent's transcription of the caller. Free. Omitted when the caller said nothing.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("transcription")]
         public global::RetellAI.AudioTestCasePerformanceMetricsVariant2Transcription? Transcription { get; set; }
@@ -58,7 +58,7 @@ namespace RetellAI
         /// End-to-end latency percentiles (from the caller stopping to the agent starting to talk), in milliseconds. Free.
         /// </param>
         /// <param name="transcription">
-        /// Accuracy of the agent's transcription of the caller. Paid.
+        /// Accuracy of the agent's transcription of the caller. Free. Omitted when the caller said nothing.
         /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
