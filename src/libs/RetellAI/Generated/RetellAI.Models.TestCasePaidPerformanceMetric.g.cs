@@ -4,7 +4,7 @@
 namespace RetellAI
 {
     /// <summary>
-    /// A paid performance metric category. `node_transition_inaccuracy` only applies to conversation flow agents, and `transcription` only to audio test cases.
+    /// A paid performance metric category. `node_transition_inaccuracy` only applies to conversation flow agents.
     /// </summary>
     public enum TestCasePaidPerformanceMetric
     {
@@ -24,10 +24,6 @@ namespace RetellAI
         ///
         /// </summary>
         ToolCallInaccuracy,
-        /// <summary>
-        ///
-        /// </summary>
-        Transcription,
     }
 
     /// <summary>
@@ -46,7 +42,6 @@ namespace RetellAI
                 TestCasePaidPerformanceMetric.NodeTransitionInaccuracy => "node_transition_inaccuracy",
                 TestCasePaidPerformanceMetric.RagAccuracy => "rag_accuracy",
                 TestCasePaidPerformanceMetric.ToolCallInaccuracy => "tool_call_inaccuracy",
-                TestCasePaidPerformanceMetric.Transcription => "transcription",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
         }
@@ -61,7 +56,6 @@ namespace RetellAI
                 "node_transition_inaccuracy" => TestCasePaidPerformanceMetric.NodeTransitionInaccuracy,
                 "rag_accuracy" => TestCasePaidPerformanceMetric.RagAccuracy,
                 "tool_call_inaccuracy" => TestCasePaidPerformanceMetric.ToolCallInaccuracy,
-                "transcription" => TestCasePaidPerformanceMetric.Transcription,
                 _ => null,
             };
         }

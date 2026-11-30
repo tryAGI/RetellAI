@@ -2,7 +2,7 @@ openapi: 3.0.3
 info:
   title: Retell SDK
   version: 3.0.0
-  x-retell-spec-revision: 2026-11-29-80024cf
+  x-retell-spec-revision: 2026-11-30-c0c4600
   contact:
     name: Retell Support
     url: https://www.retellai.com/
@@ -8127,8 +8127,7 @@ components:
       - node_transition_inaccuracy
       - rag_accuracy
       - tool_call_inaccuracy
-      - transcription
-      description: A paid performance metric category. `node_transition_inaccuracy` only applies to conversation flow agents, and `transcription` only to audio test cases.
+      description: A paid performance metric category. `node_transition_inaccuracy` only applies to conversation flow agents.
     TextTestCasePerformanceMetrics:
       type: object
       description: Performance metrics measured during the run. Paid metrics are only present when listed in the test case's `enabled_performance_metrics`.
@@ -8270,18 +8269,15 @@ components:
                 description: Share of the call duration the caller spent talking.
           transcription:
             type: object
-            description: Accuracy of the agent's transcription of the caller. Paid.
+            description: Accuracy of the agent's transcription of the caller. Free. Omitted when the caller said nothing.
             required:
             - wer
-            - critical_errors
             properties:
               wer:
                 type: number
                 minimum: 0
-                description: Word error rate.
-              critical_errors:
-                type: integer
-                description: Caller utterances with at least one mistranscription that changes meaning, such as a wrong name, number, or key fact.
+                description: Word error rate of the agent's transcription against what the caller said. Words missing from the end of a caller utterance are not counted, since the caller may have been cut
+                  off before saying them.
     TestCaseAsrAudioSource:
       description: The audio to transcribe.
       oneOf:
