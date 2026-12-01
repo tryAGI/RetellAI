@@ -21,7 +21,7 @@ namespace RetellAI
         public string? GeneralPrompt { get; set; }
 
         /// <summary>
-        /// Prompt for the voice model when model_config.type is duplex, at most 15,000 tokens. Required for duplex, where general_prompt is the backend's prompt. Kept when you switch models.<br/>
+        /// Prompt for the voice model when model_config.type is duplex: the agent's persona, speaking style, and when to hand a request to the backend. general_prompt is the backend's prompt, so put procedures, tool rules, and business facts there. At most 15,000 tokens. Required for duplex. Kept when you switch models.<br/>
         /// Example: You are a friendly voice assistant for ...
         /// </summary>
         /// <example>You are a friendly voice assistant for ...</example>
@@ -93,7 +93,7 @@ namespace RetellAI
         /// Example: You are ...
         /// </param>
         /// <param name="voicePrompt">
-        /// Prompt for the voice model when model_config.type is duplex, at most 15,000 tokens. Required for duplex, where general_prompt is the backend's prompt. Kept when you switch models.<br/>
+        /// Prompt for the voice model when model_config.type is duplex: the agent's persona, speaking style, and when to hand a request to the backend. general_prompt is the backend's prompt, so put procedures, tool rules, and business facts there. At most 15,000 tokens. Required for duplex. Kept when you switch models.<br/>
         /// Example: You are a friendly voice assistant for ...
         /// </param>
         /// <param name="generalTools">
