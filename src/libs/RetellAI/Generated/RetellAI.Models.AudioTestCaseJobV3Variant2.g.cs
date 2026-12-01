@@ -35,6 +35,12 @@ namespace RetellAI
         public global::RetellAI.AudioTestCasePerformanceMetrics? PerformanceMetrics { get; set; }
 
         /// <summary>
+        /// URL of the per-item results behind the paid performance metrics, as JSON. Only set when a paid metric ran.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("performance_metric_details_url")]
+        public string? PerformanceMetricDetailsUrl { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -51,6 +57,9 @@ namespace RetellAI
         /// URL of the run's audio recording.
         /// </param>
         /// <param name="performanceMetrics"></param>
+        /// <param name="performanceMetricDetailsUrl">
+        /// URL of the per-item results behind the paid performance metrics, as JSON. Only set when a paid metric ran.
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -58,12 +67,14 @@ namespace RetellAI
             global::RetellAI.AudioTestCaseJobV3Variant2Type type,
             string? transcriptUrl,
             string? recordingUrl,
-            global::RetellAI.AudioTestCasePerformanceMetrics? performanceMetrics)
+            global::RetellAI.AudioTestCasePerformanceMetrics? performanceMetrics,
+            string? performanceMetricDetailsUrl)
         {
             this.Type = type;
             this.TranscriptUrl = transcriptUrl;
             this.RecordingUrl = recordingUrl;
             this.PerformanceMetrics = performanceMetrics;
+            this.PerformanceMetricDetailsUrl = performanceMetricDetailsUrl;
         }
 
         /// <summary>

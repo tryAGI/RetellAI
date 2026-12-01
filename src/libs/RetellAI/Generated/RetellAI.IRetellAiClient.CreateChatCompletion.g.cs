@@ -36,8 +36,11 @@ namespace RetellAI
         /// Example: oBeDLoLOeuAbiuaMFXRtDOLriTJ5tSxD
         /// </param>
         /// <param name="content">
-        /// user message to generate agent chat completion.<br/>
+        /// User message to generate agent chat completion. The message is stored before the agent replies. An empty string stores no message and only has the agent take its turn.<br/>
         /// Example: hi how are you doing?
+        /// </param>
+        /// <param name="idempotencyKey">
+        /// Identifies this user message for 24 hours, so that a request retried with the same key does not store the message a second time. Without it, every request stores a new message.
         /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
@@ -45,6 +48,7 @@ namespace RetellAI
         global::System.Threading.Tasks.Task<global::RetellAI.CreateChatCompletionResponse> CreateChatCompletionAsync(
             string chatId,
             string content,
+            string? idempotencyKey = default,
             global::RetellAI.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
     }

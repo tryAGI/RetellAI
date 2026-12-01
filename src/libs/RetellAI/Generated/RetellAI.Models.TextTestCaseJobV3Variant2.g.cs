@@ -28,6 +28,12 @@ namespace RetellAI
         public global::RetellAI.TextTestCasePerformanceMetrics? PerformanceMetrics { get; set; }
 
         /// <summary>
+        /// URL of the per-item results behind the paid performance metrics, as JSON. Only set when a paid metric ran.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("performance_metric_details_url")]
+        public string? PerformanceMetricDetailsUrl { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -43,17 +49,22 @@ namespace RetellAI
         /// <param name="performanceMetrics">
         /// Performance metrics measured during the run. Paid metrics are only present when listed in the test case's `enabled_performance_metrics`.
         /// </param>
+        /// <param name="performanceMetricDetailsUrl">
+        /// URL of the per-item results behind the paid performance metrics, as JSON. Only set when a paid metric ran.
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public TextTestCaseJobV3Variant2(
             global::RetellAI.TextTestCaseJobV3Variant2Type type,
             string? transcriptUrl,
-            global::RetellAI.TextTestCasePerformanceMetrics? performanceMetrics)
+            global::RetellAI.TextTestCasePerformanceMetrics? performanceMetrics,
+            string? performanceMetricDetailsUrl)
         {
             this.Type = type;
             this.TranscriptUrl = transcriptUrl;
             this.PerformanceMetrics = performanceMetrics;
+            this.PerformanceMetricDetailsUrl = performanceMetricDetailsUrl;
         }
 
         /// <summary>

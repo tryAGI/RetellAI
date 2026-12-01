@@ -2,7 +2,7 @@ openapi: 3.0.3
 info:
   title: Retell SDK
   version: 3.0.0
-  x-retell-spec-revision: 2026-11-30-c0c4600
+  x-retell-spec-revision: 2026-12-01-d5a805c
   contact:
     name: Retell Support
     url: https://www.retellai.com/
@@ -1141,7 +1141,7 @@ components:
         post_call_analysis_model:
           $ref: '#/components/schemas/NullableLLMModel'
           example: gpt-4.1-mini
-          description: The model to use for post call analysis. Default to gpt-5.6-terra.
+          description: The model to use for post call analysis. Defaults to tell-1 when the agent is created without one.
         begin_message_delay_ms:
           type: integer
           example: 1000
@@ -2162,7 +2162,7 @@ components:
         post_chat_analysis_model:
           $ref: '#/components/schemas/NullableLLMModel'
           example: gpt-4.1-mini
-          description: The model to use for post chat analysis. Default to gpt-5.6-terra.
+          description: The model to use for post chat analysis. Defaults to tell-1 when the agent is created without one.
         pii_config:
           $ref: '#/components/schemas/PIIConfig'
           description: Configuration for PII scrubbing from transcripts and recordings.
@@ -7302,7 +7302,8 @@ components:
           voice_prompt:
             type: string
             example: You are a friendly voice assistant for ...
-            description: 'Prompt for the voice model when model_config.type is duplex, at most 15,000 tokens. Required for duplex, where general_prompt is the backend''s prompt. Kept when you switch models.
+            description: 'Prompt for the voice model when model_config.type is duplex: the agent''s persona, speaking style, and when to hand a request to the backend. general_prompt is the backend''s prompt,
+              so put procedures, tool rules, and business facts there. At most 15,000 tokens. Required for duplex. Kept when you switch models.
 
               '
             nullable: true
@@ -8627,6 +8628,9 @@ components:
             description: URL of the run's transcript, as JSON.
           performance_metrics:
             $ref: '#/components/schemas/TextTestCasePerformanceMetrics'
+          performance_metric_details_url:
+            type: string
+            description: URL of the per-item results behind the paid performance metrics, as JSON. Only set when a paid metric ran.
     AudioTestCaseJobV3:
       allOf:
       - $ref: '#/components/schemas/ConversationTestCaseJobV3Base'
@@ -8646,6 +8650,9 @@ components:
             description: URL of the run's audio recording.
           performance_metrics:
             $ref: '#/components/schemas/AudioTestCasePerformanceMetrics'
+          performance_metric_details_url:
+            type: string
+            description: URL of the per-item results behind the paid performance metrics, as JSON. Only set when a paid metric ran.
     AsrTestCaseJobV3:
       allOf:
       - $ref: '#/components/schemas/TestCaseJobV3Base'
@@ -8660,7 +8667,7 @@ components:
           transcript_url:
             type: string
             description: URL of the replay's transcript, as JSON. User utterances come from speech recognition and include only committed turns. Agent utterances come from the source call or the upload's
-              ground truth.
+              ground truth. A user utterance can have `missing_words`, the words in square brackets from the ground truth utterance nearest it that did not appear in its transcription.
           wer:
             type: number
             description: Word error rate of committed user turns against the user utterances in the ground truth.
@@ -8668,7 +8675,7 @@ components:
             type: array
             items:
               type: string
-            description: Words in square brackets in the ground truth that did not appear in committed user turns.
+            description: Words in square brackets in the ground truth that did not appear in the committed user turns nearest their utterance.
     TestCaseJobV3:
       oneOf:
       - $ref: '#/components/schemas/TextTestCaseJobV3'
@@ -9291,7 +9298,7 @@ components:
         transfer_ring_duration_ms:
           type: integer
           minimum: 5000
-          maximum: 90000
+          maximum: 300000
           description: Override the ring duration for this specific transfer, in milliseconds. If not set, falls back to the agent-level `ring_duration_ms`.
         public_handoff_option:
           type: object
@@ -9377,7 +9384,7 @@ components:
         transfer_ring_duration_ms:
           type: integer
           minimum: 5000
-          maximum: 90000
+          maximum: 300000
           description: Override the ring duration for this specific transfer, in milliseconds. If not set, falls back to the agent-level `ring_duration_ms`.
       required:
       - type
@@ -9402,7 +9409,7 @@ components:
         transfer_ring_duration_ms:
           type: integer
           minimum: 5000
-          maximum: 90000
+          maximum: 300000
           description: Override the ring duration for this specific transfer, in milliseconds. If not set, falls back to the agent-level `ring_duration_ms`.
         on_hold_music:
           type: string
@@ -12804,7 +12811,12 @@ paths:
                 content:
                   type: string
                   example: hi how are you doing?
-                  description: user message to generate agent chat completion.
+                  description: User message to generate agent chat completion. The message is stored before the agent replies. An empty string stores no message and only has the agent take its turn.
+                idempotency_key:
+                  type: string
+                  minLength: 1
+                  maxLength: 256
+                  description: Identifies this user message for 24 hours, so that a request retried with the same key does not store the message a second time. Without it, every request stores a new message.
       responses:
         '201':
           description: Successfully created chat completion.
@@ -12826,6 +12838,8 @@ paths:
           $ref: '#/components/responses/Unauthorized'
         '402':
           $ref: '#/components/responses/PaymentRequired'
+        '409':
+          $ref: '#/components/responses/Conflict'
         '422':
           $ref: '#/components/responses/UnprocessableContent'
         '429':
@@ -13591,9 +13605,9 @@ paths:
       x-retell-sdk-resource: chat
       x-retell-sdk-method: record-message
       description: Record a user or human transfer-target message in an ongoing escalated chat. SMS chats accept only transfer_target and send SMS before recording. API chats only record; delivery is the
-        customer's responsibility. Idempotency keys are scoped to the organization. Successful results are retained for 24 hours. Concurrent requests with the same key wait for the lock. Reusing a key after
-        success returns 200 with the original message_id and created_timestamp, without sending again. No duplicate-key error is raised. Failures are not cached and release the lock so the same key can
-        be retried. Each execution makes one SMS send attempt. If delivery is uncertain or processing fails after sending, a retried request can send the SMS again and cause duplicates.
+        customer's responsibility. Idempotency keys are scoped to the chat. A key is remembered for 24 hours after its message is recorded. Concurrent requests for the same chat wait for one another. Reusing
+        a key after success returns 200 with the original message_id and created_timestamp, without sending again. No duplicate-key error is raised. A request that fails before its message is recorded can
+        be retried with the same key. Each execution makes one SMS send attempt. If delivery is uncertain or processing fails after sending, a retried request can send the SMS again and cause duplicates.
       parameters:
       - in: path
         name: chat_id

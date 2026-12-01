@@ -16,7 +16,7 @@ namespace RetellAI
         public global::RetellAI.AsrTestCaseJobV3Variant2Type Type { get; set; }
 
         /// <summary>
-        /// URL of the replay's transcript, as JSON. User utterances come from speech recognition and include only committed turns. Agent utterances come from the source call or the upload's ground truth.
+        /// URL of the replay's transcript, as JSON. User utterances come from speech recognition and include only committed turns. Agent utterances come from the source call or the upload's ground truth. A user utterance can have `missing_words`, the words in square brackets from the ground truth utterance nearest it that did not appear in its transcription.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("transcript_url")]
         public string? TranscriptUrl { get; set; }
@@ -28,7 +28,7 @@ namespace RetellAI
         public double? Wer { get; set; }
 
         /// <summary>
-        /// Words in square brackets in the ground truth that did not appear in committed user turns.
+        /// Words in square brackets in the ground truth that did not appear in the committed user turns nearest their utterance.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("missing_words")]
         public global::System.Collections.Generic.IList<string>? MissingWords { get; set; }
@@ -44,13 +44,13 @@ namespace RetellAI
         /// </summary>
         /// <param name="type"></param>
         /// <param name="transcriptUrl">
-        /// URL of the replay's transcript, as JSON. User utterances come from speech recognition and include only committed turns. Agent utterances come from the source call or the upload's ground truth.
+        /// URL of the replay's transcript, as JSON. User utterances come from speech recognition and include only committed turns. Agent utterances come from the source call or the upload's ground truth. A user utterance can have `missing_words`, the words in square brackets from the ground truth utterance nearest it that did not appear in its transcription.
         /// </param>
         /// <param name="wer">
         /// Word error rate of committed user turns against the user utterances in the ground truth.
         /// </param>
         /// <param name="missingWords">
-        /// Words in square brackets in the ground truth that did not appear in committed user turns.
+        /// Words in square brackets in the ground truth that did not appear in the committed user turns nearest their utterance.
         /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
