@@ -71,6 +71,10 @@ namespace RetellAI
         /// <summary>
         ///
         /// </summary>
+        S3Pro,
+        /// <summary>
+        ///
+        /// </summary>
         Sonic3,
         /// <summary>
         ///
@@ -125,6 +129,7 @@ namespace RetellAI
                 AgentRequestVoiceModel.S1 => "s1",
                 AgentRequestVoiceModel.S2Pro => "s2-pro",
                 AgentRequestVoiceModel.S21Pro => "s2.1-pro",
+                AgentRequestVoiceModel.S3Pro => "s3-pro",
                 AgentRequestVoiceModel.Sonic3 => "sonic-3",
                 AgentRequestVoiceModel.Sonic3Latest => "sonic-3-latest",
                 AgentRequestVoiceModel.Sonic35 => "sonic-3.5",
@@ -157,6 +162,7 @@ namespace RetellAI
                 "s1" => AgentRequestVoiceModel.S1,
                 "s2-pro" => AgentRequestVoiceModel.S2Pro,
                 "s2.1-pro" => AgentRequestVoiceModel.S21Pro,
+                "s3-pro" => AgentRequestVoiceModel.S3Pro,
                 "sonic-3" => AgentRequestVoiceModel.Sonic3,
                 "sonic-3-latest" => AgentRequestVoiceModel.Sonic3Latest,
                 "sonic-3.5" => AgentRequestVoiceModel.Sonic35,
