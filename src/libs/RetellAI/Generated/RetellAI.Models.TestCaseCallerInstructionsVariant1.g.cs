@@ -23,7 +23,7 @@ namespace RetellAI
         public required string UserPrompt { get; set; }
 
         /// <summary>
-        /// Extra instructions added to the end of the caller's prompt, such as how they speak or react.
+        /// Extra instructions added to the end of the caller's prompt, such as their personality or how they react. The caller only chooses the words it says, so this can't change how it speaks, such as its speed, volume, accent, or tone of voice. In an audio test, `voice_id` sets how the caller speaks.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("caller_behavior")]
         public string? CallerBehavior { get; set; }
@@ -56,7 +56,7 @@ namespace RetellAI
         /// The simulated caller is an LLM that follows `user_prompt`.
         /// </param>
         /// <param name="callerBehavior">
-        /// Extra instructions added to the end of the caller's prompt, such as how they speak or react.
+        /// Extra instructions added to the end of the caller's prompt, such as their personality or how they react. The caller only chooses the words it says, so this can't change how it speaks, such as its speed, volume, accent, or tone of voice. In an audio test, `voice_id` sets how the caller speaks.
         /// </param>
         /// <param name="startingTranscript">
         /// Conversation turns, in order.

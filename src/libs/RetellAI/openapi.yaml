@@ -2,7 +2,7 @@ openapi: 3.0.3
 info:
   title: Retell SDK
   version: 3.0.0
-  x-retell-spec-revision: 2026-12-01-0dbb837
+  x-retell-spec-revision: 2026-12-03-b179045
   contact:
     name: Retell Support
     url: https://www.retellai.com/
@@ -457,7 +457,8 @@ components:
           description: Whether threshold is absolute or relative to previous period.
         threshold_value:
           type: number
-          description: The threshold value to compare against.
+          description: The threshold value to compare against. For relative thresholds, a percentage change from the previous period. Less-than comparators match a decrease of more than (or at least) its
+            absolute value, so "lt" with 70 fires on a drop of more than 70%.
         comparator:
           type: string
           enum:
@@ -524,7 +525,8 @@ components:
           description: Whether threshold is absolute or relative to previous period.
         threshold_value:
           type: number
-          description: The threshold value to compare against.
+          description: The threshold value to compare against. For relative thresholds, a percentage change from the previous period. Less-than comparators match a decrease of more than (or at least) its
+            absolute value, so "lt" with 70 fires on a drop of more than 70%.
         comparator:
           type: string
           enum:
@@ -8070,7 +8072,8 @@ components:
             description: Instructions for the simulated caller, such as who they are and what they want.
           caller_behavior:
             type: string
-            description: Extra instructions added to the end of the caller's prompt, such as how they speak or react.
+            description: Extra instructions added to the end of the caller's prompt, such as their personality or how they react. The caller only chooses the words it says, so this can't change how it speaks,
+              such as its speed, volume, accent, or tone of voice. In an audio test, `voice_id` sets how the caller speaks.
           starting_transcript:
             $ref: '#/components/schemas/TestCaseInputTranscript'
             description: Conversation that has already happened before the simulation starts. The agent continues from the end of it.
@@ -8475,8 +8478,9 @@ components:
             minItems: 1
             items:
               $ref: '#/components/schemas/AsrGroundTruthUtterance'
-            description: The correct transcript of the audio, as utterances in time order. The transcription is compared against the user utterances only. In user utterances, put square brackets around
-              words that must appear in the transcription, for example `my dog [Biscuit]`.
+            description: The correct transcript of the audio, as utterances in time order. Only `user` utterances are used in the test; utterances with other roles are only stored for display. For an `upload`,
+              every channel of the audio is transcribed as the caller, so put everything spoken in the audio in `user` utterances. In user utterances, put square brackets around words that must appear in
+              the transcription, for example `my dog [Biscuit]`.
           max_wer:
             type: number
             nullable: true
@@ -9982,8 +9986,7 @@ components:
       enum:
       - livekit
       - gateway
-      description: Which media stack issued the access_token, and therefore where the client signals. The two tokens are indistinguishable, so a client must read this rather than infer it. `gateway` clients
-        address Retell itself; `livekit` clients connect to the returned `url`. Optional only because a server predating the field omits it during a rollout; treat absent as `livekit`.
+      description: Media transport recorded for the call. New web calls use `gateway`. Historical call records can still contain `livekit`.
       example: gateway
     IceServer:
       type: object
@@ -10004,18 +10007,17 @@ components:
     ListenLiveCallResponse:
       type: object
       required:
+      - transport
+      - ice_servers
       - access_token
       - room_name
       - participant_id
       - expires_at
       properties:
         transport:
-          $ref: '#/components/schemas/CallTransport'
-        url:
           type: string
-          format: uri
-          description: Server URL the client should connect to with the access_token. Present only when `transport` is `livekit`; a `gateway` listener signals to Retell and needs no address.
-          example: wss://realtime-host.example.com
+          enum:
+          - gateway
         access_token:
           type: string
           description: Subscribe-only JWT scoped to the call's room. Cannot publish. Listener participant is hidden from other participants.
@@ -10025,18 +10027,17 @@ components:
           example: web_call_119c3f8e47135a29e65947eeb34cf12d
         gateway_ip:
           type: string
-          description: Public side of the gateway instance handling this call, for diagnostics only — the client's media address comes from the SDP answer's ICE candidates. `gateway` transport only.
+          description: Public side of the gateway instance handling this call, for diagnostics only — the client's media address comes from the SDP answer's ICE candidates.
           example: 54.183.22.7
         participant_id:
           type: string
-          description: Identity this listener joins as, and the value to hand back to /v2/take-over-live-call. Returned on both transports; a `livekit` client can equally read it off its own room object,
-            a `gateway` one has no equivalent to read.
+          description: Identity this listener joins as, and the value to hand back to /v2/take-over-live-call.
           example: listener_a1b2c3d4e5f6g7h8i9j0
         ice_servers:
           type: array
           items:
             $ref: '#/components/schemas/IceServer'
-          description: ICE servers the client must configure before creating its PeerConnection — they cannot be added afterwards. `gateway` transport only.
+          description: ICE servers the client must configure before creating its PeerConnection.
         expires_at:
           type: integer
           format: int64
