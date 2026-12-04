@@ -4,7 +4,7 @@
 namespace RetellAI
 {
     /// <summary>
-    /// Which media stack issued the access_token, and therefore where the client signals. The two tokens are indistinguishable, so a client must read this rather than infer it. `gateway` clients address Retell itself; `livekit` clients connect to the returned `url`. Optional only because a server predating the field omits it during a rollout; treat absent as `livekit`.<br/>
+    /// Media transport recorded for the call. New web calls use `gateway`. Historical call records can still contain `livekit`.<br/>
     /// Example: gateway
     /// </summary>
     public enum CallTransport

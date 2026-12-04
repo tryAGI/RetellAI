@@ -35,7 +35,7 @@ namespace RetellAI
         public global::RetellAI.AlertRuleRequestThresholdType? ThresholdType { get; set; }
 
         /// <summary>
-        /// The threshold value to compare against.
+        /// The threshold value to compare against. For relative thresholds, a percentage change from the previous period. Less-than comparators match a decrease of more than (or at least) its absolute value, so "lt" with 70 fires on a drop of more than 70%.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("threshold_value")]
         public double? ThresholdValue { get; set; }
@@ -95,7 +95,7 @@ namespace RetellAI
         /// Whether threshold is absolute or relative to previous period.
         /// </param>
         /// <param name="thresholdValue">
-        /// The threshold value to compare against.
+        /// The threshold value to compare against. For relative thresholds, a percentage change from the previous period. Less-than comparators match a decrease of more than (or at least) its absolute value, so "lt" with 70 fires on a drop of more than 70%.
         /// </param>
         /// <param name="comparator">
         /// Comparison operator for the threshold.
