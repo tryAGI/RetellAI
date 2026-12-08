@@ -16,7 +16,7 @@ namespace RetellAI
         public global::RetellAI.TestCaseEvalCriterionVariant2Type Type { get; set; }
 
         /// <summary>
-        ///
+        /// Deterministic comparison of dynamic variables.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("equation")]
         [global::System.Text.Json.Serialization.JsonRequired]
@@ -31,7 +31,9 @@ namespace RetellAI
         /// <summary>
         /// Initializes a new instance of the <see cref="TestCaseEvalCriterionVariant2" /> class.
         /// </summary>
-        /// <param name="equation"></param>
+        /// <param name="equation">
+        /// Deterministic comparison of dynamic variables.
+        /// </param>
         /// <param name="type">
         /// Checks a value from the run. Refer to a dynamic variable as `{{variable_name}}`, including ones extracted during the conversation. Refer to a performance metric as `{{metrics.category.field}}`, for example `{{metrics.latency.p50}}`. Use the `exists` operator to check whether a metric was measured.
         /// </param>
