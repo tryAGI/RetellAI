@@ -2,7 +2,7 @@ openapi: 3.0.3
 info:
   title: Retell SDK
   version: 3.0.0
-  x-retell-spec-revision: 2026-12-03-b179045
+  x-retell-spec-revision: 2026-12-07-83a2dd5
   contact:
     name: Retell Support
     url: https://www.retellai.com/
@@ -220,6 +220,312 @@ components:
       - standard
       - pci
       description: Privacy scope of an integration function.
+    CampaignSequenceAgentBinding:
+      type: object
+      additionalProperties: false
+      required:
+      - type
+      - agent_id
+      properties:
+        type:
+          type: string
+          enum:
+          - const
+        agent_id:
+          type: string
+        version:
+          oneOf:
+          - type: string
+          - type: integer
+    CampaignSequenceAttempt:
+      type: object
+      additionalProperties: false
+      required:
+      - delay_ms
+      properties:
+        delay_ms:
+          type: number
+          minimum: 0
+        voicemail_override:
+          type: object
+          nullable: true
+          additionalProperties: false
+          required:
+          - action
+          properties:
+            action:
+              $ref: '#/components/schemas/VoicemailAction'
+            detection_prompt:
+              type: string
+              maxLength: 2000
+              nullable: true
+          description: Voice-only; ignored on sms nodes.
+    CampaignSequenceContactFieldMapping:
+      type: object
+      additionalProperties: false
+      required:
+      - contact_field_name
+      - value
+      properties:
+        contact_field_name:
+          type: string
+          description: Contact field to set. Any contact field except phone_number and contact_memory. do_not_call can only be set to true.
+        value:
+          oneOf:
+          - type: string
+          - type: number
+          - type: boolean
+    CampaignSequencePromptCondition:
+      type: object
+      required:
+      - type
+      - prompt
+      properties:
+        type:
+          type: string
+          enum:
+          - prompt
+        prompt:
+          type: string
+          description: Prompt condition text. Must be non-empty to launch.
+    CampaignSequenceTransitionCondition:
+      oneOf:
+      - $ref: '#/components/schemas/CampaignSequencePromptCondition'
+      - $ref: '#/components/schemas/EquationCondition'
+    CampaignSequenceOutcome:
+      type: object
+      additionalProperties: false
+      required:
+      - outcome_id
+      - name
+      - destination_node_id
+      - transition_condition
+      properties:
+        outcome_id:
+          type: string
+        name:
+          type: string
+        destination_node_id:
+          type: string
+          description: Target node id, or one of the exit sentinels "exit" / "successful-exit". A draft campaign may leave it empty or unresolved until launch.
+        delay_ms:
+          type: number
+          minimum: 0
+        transition_condition:
+          $ref: '#/components/schemas/CampaignSequenceTransitionCondition'
+        contact_field_mapping:
+          type: array
+          items:
+            $ref: '#/components/schemas/CampaignSequenceContactFieldMapping'
+    CampaignSequenceElseOutcome:
+      allOf:
+      - $ref: '#/components/schemas/CampaignSequenceOutcome'
+      - type: object
+        properties:
+          transition_condition:
+            type: object
+            additionalProperties: false
+            required:
+            - type
+            - prompt
+            properties:
+              type:
+                type: string
+                enum:
+                - prompt
+              prompt:
+                type: string
+                enum:
+                - Else
+    CampaignSequenceNode:
+      type: object
+      additionalProperties: false
+      required:
+      - campaign_sequence_node_id
+      - name
+      - node_type
+      - attempts
+      - outcomes
+      - else_outcome
+      properties:
+        campaign_sequence_node_id:
+          type: string
+        name:
+          type: string
+        node_type:
+          type: string
+          enum:
+          - phone_call
+          - sms
+        attempts:
+          type: array
+          minItems: 1
+          items:
+            $ref: '#/components/schemas/CampaignSequenceAttempt'
+        outbound_agent:
+          $ref: '#/components/schemas/CampaignSequenceAgentBinding'
+        inbound_agent:
+          $ref: '#/components/schemas/CampaignSequenceAgentBinding'
+        outcomes:
+          type: array
+          items:
+            $ref: '#/components/schemas/CampaignSequenceOutcome'
+        else_outcome:
+          $ref: '#/components/schemas/CampaignSequenceElseOutcome'
+    CampaignSequenceNodeUpdate:
+      oneOf:
+      - $ref: '#/components/schemas/CampaignSequenceNode'
+      - type: object
+        nullable: true
+        enum:
+        - null
+    CampaignSequenceTimezoneSource:
+      oneOf:
+      - type: object
+        additionalProperties: false
+        required:
+        - type
+        properties:
+          type:
+            type: string
+            enum:
+            - auto_detect
+      - type: object
+        additionalProperties: false
+        required:
+        - type
+        - variable_name
+        properties:
+          type:
+            type: string
+            enum:
+            - dynamic_variable
+          variable_name:
+            type: string
+      - type: object
+        additionalProperties: false
+        required:
+        - type
+        - timezone
+        properties:
+          type:
+            type: string
+            enum:
+            - const
+          timezone:
+            type: string
+    CampaignSequenceHolidayExclusion:
+      type: object
+      additionalProperties: false
+      required:
+      - type
+      - dates
+      properties:
+        type:
+          type: string
+          enum:
+          - static
+        dates:
+          type: array
+          items:
+            type: string
+            format: date
+    CampaignSequenceContactWindowRule:
+      type: object
+      additionalProperties: false
+      description: A window on one day of the week, from start to end in minutes after midnight. 1440 is the end of the day, and start must be less than end.
+      required:
+      - day
+      - start
+      - end
+      properties:
+        day:
+          $ref: '#/components/schemas/DayOfWeek'
+        start:
+          type: integer
+          minimum: 0
+          maximum: 1439
+        end:
+          type: integer
+          minimum: 1
+          maximum: 1440
+    CampaignSequenceContactWindow:
+      type: object
+      additionalProperties: false
+      description: When the sequence may reach a contact, in the contact's local time. In a sequence patch, omitted fields stay unchanged and null clears exclude_holiday_dates.
+      properties:
+        rules:
+          type: array
+          description: Launch requires at least one rule.
+          items:
+            $ref: '#/components/schemas/CampaignSequenceContactWindowRule'
+        exclude_holiday_dates:
+          oneOf:
+          - $ref: '#/components/schemas/CampaignSequenceHolidayExclusion'
+          - type: object
+            nullable: true
+            enum:
+            - null
+    CampaignSequence:
+      type: object
+      properties:
+        campaign_sequence_id:
+          type: string
+          description: The same value as the owning campaign's campaign_id.
+        org_id:
+          type: string
+        start_node_id:
+          type: string
+        nodes:
+          type: object
+          description: Nodes keyed by campaign_sequence_node_id.
+          additionalProperties:
+            $ref: '#/components/schemas/CampaignSequenceNode'
+        global_outcomes:
+          type: array
+          description: Outcomes evaluated on every node.
+          items:
+            $ref: '#/components/schemas/CampaignSequenceOutcome'
+        timezone_source:
+          $ref: '#/components/schemas/CampaignSequenceTimezoneSource'
+        fallback_timezone:
+          type: string
+        contact_window:
+          $ref: '#/components/schemas/CampaignSequenceContactWindow'
+        enable_double_dial:
+          type: boolean
+        enable_callback:
+          type: boolean
+        created_timestamp:
+          type: integer
+        user_modified_timestamp:
+          type: integer
+    CampaignSequenceInput:
+      type: object
+      additionalProperties: false
+      description: Sequence fields, all optional. Omitted fields stay unchanged, null clears an optional field.
+      properties:
+        start_node_id:
+          type: string
+        nodes:
+          type: object
+          description: Nodes keyed by campaign_sequence_node_id. A complete node replaces or adds that node, null deletes it, and omitted nodes remain unchanged.
+          additionalProperties:
+            $ref: '#/components/schemas/CampaignSequenceNodeUpdate'
+        global_outcomes:
+          type: array
+          items:
+            $ref: '#/components/schemas/CampaignSequenceOutcome'
+        timezone_source:
+          $ref: '#/components/schemas/CampaignSequenceTimezoneSource'
+        fallback_timezone:
+          type: string
+        contact_window:
+          $ref: '#/components/schemas/CampaignSequenceContactWindow'
+        enable_double_dial:
+          type: boolean
+        enable_callback:
+          type: boolean
     AlertMetricType:
       type: string
       enum:
@@ -1623,6 +1929,567 @@ components:
           example:
             X-Custom-Header: Custom Value
           description: Add optional custom SIP headers to the call.
+    ContactFilterCriteria:
+      type: object
+      nullable: true
+      additionalProperties: false
+      description: Contact filter, same shape as list-contacts filter_criteria. All keys optional and AND'd together.
+      properties:
+        contact_id:
+          $ref: '#/components/schemas/StringFilter'
+        phone_number:
+          $ref: '#/components/schemas/StringFilter'
+        external_id:
+          oneOf:
+          - $ref: '#/components/schemas/StringFilter'
+          - $ref: '#/components/schemas/PresentFilter'
+        do_not_call:
+          $ref: '#/components/schemas/BooleanFilter'
+        contact_tag_ids:
+          $ref: '#/components/schemas/EnumFilter'
+          description: Match contacts that have any of the listed tag IDs.
+        last_conversation_timestamp:
+          oneOf:
+          - $ref: '#/components/schemas/NumberFilter'
+          - $ref: '#/components/schemas/RangeFilter'
+        custom_fields:
+          type: array
+          items:
+            $ref: '#/components/schemas/CustomFieldFilter'
+    CampaignNumberAutoFillCountry:
+      type: object
+      minProperties: 1
+      maxProperties: 500
+      properties:
+        regular:
+          type: integer
+          minimum: 1
+          maximum: 500
+          description: Regular numbers with no area-code preference.
+        toll_free:
+          type: integer
+          minimum: 1
+          maximum: 500
+          description: Toll-free numbers with no prefix preference.
+      additionalProperties:
+        type: integer
+        minimum: 1
+        maximum: 500
+      description: Counts keyed by area code, regular, or toll_free. Area codes are digit strings, so leading zeros are preserved. Omit a selection that buys no numbers.
+    CampaignNumberAutoFillConfig:
+      type: object
+      nullable: true
+      additionalProperties: false
+      properties:
+        US:
+          $ref: '#/components/schemas/CampaignNumberAutoFillCountry'
+        CA:
+          $ref: '#/components/schemas/CampaignNumberAutoFillCountry'
+      example:
+        US:
+          '773': 3
+          regular: 2
+          toll_free: 1
+        CA:
+          '416': 2
+      description: Counts keyed by ISO 3166-1 alpha-2 country code, then by area code, regular, or toll_free. Only US and CA are supported. The counts total at most 3000 numbers.
+    CampaignNumberPoolEntry:
+      type: object
+      additionalProperties: false
+      required:
+      - coverage
+      properties:
+        coverage:
+          type: array
+          items:
+            type: object
+            additionalProperties: false
+            required:
+            - country
+            - area_codes
+            properties:
+              country:
+                type: string
+                example: US
+              area_codes:
+                type: array
+                items:
+                  type: string
+                example:
+                - '415'
+                - '650'
+          description: Countries and area codes this number serves.
+        others:
+          type: boolean
+          description: Whether this number also serves leads no coverage entry covers.
+    CampaignNumberConfig:
+      type: object
+      additionalProperties: false
+      description: The numbers the campaign dials from, how it picks one, and how fast it dials. On update an omitted field is kept and null clears it.
+      properties:
+        number_pool:
+          type: object
+          nullable: true
+          additionalProperties:
+            $ref: '#/components/schemas/CampaignNumberPoolEntry'
+          description: Source numbers to dial from, keyed by number. Every number must be owned by this organization. At most 3000 entries.
+        number_rotation_mode:
+          type: string
+          nullable: true
+          enum:
+          - round_robin
+          - local_presence
+          - null
+        number_auto_fill_config:
+          type: object
+          nullable: true
+          description: Numbers to buy for number_pool. Saving this does not buy them; call purchase-campaign-numbers.
+          allOf:
+          - $ref: '#/components/schemas/CampaignNumberAutoFillConfig'
+        max_concurrency:
+          type: integer
+          nullable: true
+          minimum: 1
+          description: Concurrent calls this campaign may hold. Absent means no per-campaign reservation and org limits apply.
+        max_cps_by_provider:
+          type: object
+          nullable: true
+          additionalProperties:
+            type: number
+            minimum: 0
+          example:
+            retell-twilio: 5
+          description: Calls per second, keyed by telephony provider.
+    CampaignContactValidationConfig:
+      type: object
+      nullable: true
+      additionalProperties: false
+      properties:
+        internal_dnc:
+          type: boolean
+          description: Exclude contacts marked do not call in Retell Contacts.
+        dnc:
+          type: object
+          additionalProperties: false
+          properties:
+            federal:
+              type: boolean
+            states:
+              type: boolean
+          description: Do-not-call registry scrub scope.
+        line_type:
+          type: object
+          additionalProperties: false
+          properties:
+            filter_landline:
+              type: boolean
+            filter_voip:
+              type: boolean
+          description: Mobile is never filterable.
+        tcpa:
+          type: boolean
+          description: Cross-check against TCPA litigation databases.
+        rnd:
+          type: object
+          additionalProperties: false
+          required:
+          - consent_age_days
+          properties:
+            consent_age_days:
+              type: integer
+              minimum: 0
+        additional_dedup:
+          type: array
+          items:
+            type: string
+            minLength: 1
+            pattern: ^[^\u0000-\u001f]+$
+          description: Extra contact fields to dedup on.
+    CampaignContactStage:
+      type: string
+      enum:
+      - pending_validation
+      - enrolled
+      - enroll_failed
+      - in_progress
+      - completed
+      - stopped
+      - failed
+    CampaignContactFailedReason:
+      type: string
+      description: Why the contact failed, present when stage is enroll_failed or failed. New values may be added; treat an unknown value as a generic failure.
+      enum:
+      - duplicated
+      - do_not_call
+      - federal_dnc
+      - area_code_not_subscribed
+      - state_dnc
+      - tcpa_litigator
+      - landline
+      - voip
+      - reassigned_number
+      - validation_timeout
+      - invalid_destination
+      - destination_not_allowed
+      - restricted_destination
+      - invalid_agent_type
+      - agent_audit_failed
+      - no_number_available
+      - agent_not_found
+    CampaignContact:
+      type: object
+      required:
+      - campaign_contact_id
+      - contact_id
+      - phone_number
+      - stage
+      - created_timestamp
+      - modified_timestamp
+      properties:
+        campaign_contact_id:
+          type: string
+        contact_id:
+          type: string
+        phone_number:
+          type: string
+        stage:
+          $ref: '#/components/schemas/CampaignContactStage'
+        failed_reason:
+          $ref: '#/components/schemas/CampaignContactFailedReason'
+        current_node_id:
+          type: string
+        next_attempt_timestamp:
+          type: number
+          description: When the next call or message is due, as a Unix timestamp in milliseconds. Present only while the contact is enrolled and waiting for that attempt; absent once the attempt is picked
+            up and on every terminal stage.
+        contacted:
+          type: boolean
+          description: Whether any step of the campaign has reached out to this contact on any channel, answered or not.
+        connected:
+          type: boolean
+          description: 'Whether the contact engaged with any step on any channel: a person answered a call (voicemail excluded) or replied to a message.'
+        created_timestamp:
+          type: number
+        modified_timestamp:
+          type: number
+    CampaignContactNodeHistory:
+      type: object
+      required:
+      - node_id
+      properties:
+        node_id:
+          type: string
+        attempt_count:
+          type: integer
+        outcome_id:
+          type: string
+    CampaignContactCallRecord:
+      type: object
+      required:
+      - type
+      - node_id
+      - call_id
+      - call_status
+      properties:
+        type:
+          type: string
+          enum:
+          - call
+        node_id:
+          type: string
+        attempt_index:
+          type: integer
+          description: Absent on an inbound call, which is no attempt.
+        start_timestamp:
+          type: number
+        call_id:
+          type: string
+        call_status:
+          type: string
+          enum:
+          - registered
+          - ongoing
+          - ended
+          - error
+          - not_connected
+        disconnection_reason:
+          $ref: '#/components/schemas/DisconnectionReason'
+        duration_ms:
+          type: number
+        is_double_dial:
+          type: boolean
+        is_callback:
+          type: boolean
+          description: Dialed at the time the lead asked to be called back.
+        outcome_id:
+          type: string
+          description: Outcome this call settled its node with. Absent when it produced none, such as an unanswered call.
+    CampaignContactChatRecord:
+      type: object
+      required:
+      - type
+      - node_id
+      - attempt_index
+      - start_timestamp
+      - chat_id
+      properties:
+        type:
+          type: string
+          enum:
+          - chat
+        node_id:
+          type: string
+        attempt_index:
+          type: integer
+        start_timestamp:
+          type: number
+        chat_id:
+          type: string
+        chat_status:
+          type: string
+          enum:
+          - ongoing
+          - ended
+          - error
+        outcome_id:
+          type: string
+          description: Outcome this chat settled its node with. Absent when it produced none, such as a chat the lead never replied to.
+    CampaignContactConversationRecord:
+      oneOf:
+      - $ref: '#/components/schemas/CampaignContactCallRecord'
+      - $ref: '#/components/schemas/CampaignContactChatRecord'
+      discriminator:
+        propertyName: type
+    CampaignContactDetail:
+      allOf:
+      - $ref: '#/components/schemas/CampaignContact'
+      - type: object
+        required:
+        - node_history
+        - conversation_history
+        properties:
+          node_history:
+            type: array
+            items:
+              $ref: '#/components/schemas/CampaignContactNodeHistory'
+          conversation_history:
+            type: array
+            items:
+              $ref: '#/components/schemas/CampaignContactConversationRecord'
+    CampaignContactFilter:
+      type: object
+      additionalProperties: false
+      description: Filter criteria for campaign contacts. All conditions are implicitly connected with AND.
+      properties:
+        campaign_contact_id:
+          $ref: '#/components/schemas/StringFilter'
+        contact_id:
+          $ref: '#/components/schemas/StringFilter'
+        phone_number:
+          $ref: '#/components/schemas/StringFilter'
+        stage:
+          allOf:
+          - $ref: '#/components/schemas/EnumFilter'
+          - properties:
+              value:
+                items:
+                  $ref: '#/components/schemas/CampaignContactStage'
+        failed_reason:
+          allOf:
+          - $ref: '#/components/schemas/EnumFilter'
+          - properties:
+              value:
+                items:
+                  $ref: '#/components/schemas/CampaignContactFailedReason'
+        current_node_id:
+          $ref: '#/components/schemas/StringFilter'
+        contacted:
+          $ref: '#/components/schemas/BooleanFilter'
+        connected:
+          $ref: '#/components/schemas/BooleanFilter'
+        created_timestamp:
+          oneOf:
+          - $ref: '#/components/schemas/NumberFilter'
+          - $ref: '#/components/schemas/RangeFilter'
+    CampaignContactExclusionFilter:
+      type: object
+      additionalProperties: false
+      description: Contacts the campaign never enrolls, whatever enrollment_filter matches. Conditions are connected with OR.
+      properties:
+        contact_id:
+          description: Contacts de-selected from filter-driven enrollment, at most 1,000.
+          allOf:
+          - $ref: '#/components/schemas/EnumFilter'
+          - properties:
+              value:
+                maxItems: 1000
+        campaign:
+          type: array
+          items:
+            $ref: '#/components/schemas/CampaignHistoryFilter'
+          description: Skip phone numbers matching any of these entries.
+    CampaignHistoryFilter:
+      type: object
+      additionalProperties: false
+      description: Phone numbers enrolled in a campaign, optionally narrowed by whether the campaign contacted or connected with them. Conditions are connected with AND.
+      required:
+      - campaign_id
+      properties:
+        campaign_id:
+          type: string
+          minLength: 1
+        contacted:
+          description: Whether any step of the campaign reached out to the number on any channel, answered or not.
+          allOf:
+          - $ref: '#/components/schemas/BooleanFilter'
+        connected:
+          description: 'Whether the number engaged with any step of the campaign on any channel: a person answered a call (voicemail excluded) or replied to a message.'
+          allOf:
+          - $ref: '#/components/schemas/BooleanFilter'
+    CampaignContactSource:
+      type: object
+      additionalProperties: false
+      description: Which contacts the campaign enrolls.
+      required:
+      - type
+      - enrollment_filter
+      properties:
+        type:
+          type: string
+          enum:
+          - contact
+        enrollment_filter:
+          $ref: '#/components/schemas/ContactFilterCriteria'
+        exclusion_filter:
+          $ref: '#/components/schemas/CampaignContactExclusionFilter'
+    CampaignFilter:
+      type: object
+      additionalProperties: false
+      description: Filter criteria for campaigns. All conditions are implicitly connected with AND.
+      properties:
+        status:
+          allOf:
+          - $ref: '#/components/schemas/EnumFilter'
+          - properties:
+              value:
+                items:
+                  type: string
+                  enum:
+                  - draft
+                  - launching
+                  - scheduled
+                  - running
+                  - paused
+                  - stopped
+                  - completed
+        created_timestamp:
+          oneOf:
+          - $ref: '#/components/schemas/NumberFilter'
+          - $ref: '#/components/schemas/RangeFilter'
+    ListCampaignContactsRequest:
+      type: object
+      additionalProperties: false
+      properties:
+        limit:
+          type: integer
+          minimum: 1
+          maximum: 1000
+          default: 50
+        sort_order:
+          type: string
+          enum:
+          - asc
+          - desc
+          default: desc
+        pagination_key:
+          type: string
+          description: Cursor returned by a previous list response.
+        filter_criteria:
+          $ref: '#/components/schemas/CampaignContactFilter'
+    CampaignContactListResponse:
+      allOf:
+      - $ref: '#/components/schemas/PaginatedResponseBase'
+      - type: object
+        required:
+        - items
+        - total
+        properties:
+          items:
+            type: array
+            items:
+              $ref: '#/components/schemas/CampaignContact'
+          total:
+            type: number
+            description: Total count of the campaign's contacts matching the filter.
+    CampaignResponse:
+      type: object
+      required:
+      - campaign_id
+      - name
+      - campaign_type
+      - status
+      - created_timestamp
+      - user_modified_timestamp
+      properties:
+        campaign_id:
+          type: string
+          example: campaign_dbcc4412483ebfc348abb
+          description: Unique id of the campaign.
+        name:
+          type: string
+          example: Q3 Solar Outbound
+          description: Name of the campaign.
+        campaign_type:
+          type: string
+          enum:
+          - one_time
+          - always_on
+        status:
+          type: string
+          enum:
+          - draft
+          - launching
+          - scheduled
+          - running
+          - paused
+          - stopped
+          - completed
+          description: launching lasts from launch until enrollment ends, when the campaign becomes running or scheduled. stopped and completed are terminal. Re-running a campaign means duplicating it.
+        draft_step:
+          type: string
+          enum:
+          - contacts
+          - validation
+          - setup
+          - sequence
+          - review
+          description: Creation-wizard page the draft is parked on. Present only while status is draft, and only a bookmark - the server does not enforce step ordering.
+        number_config:
+          $ref: '#/components/schemas/CampaignNumberConfig'
+        campaign_contact_validation_config:
+          $ref: '#/components/schemas/CampaignContactValidationConfig'
+        contact_source:
+          $ref: '#/components/schemas/CampaignContactSource'
+        scheduled_timestamp:
+          type: number
+          example: 1735718400000
+          description: When the campaign is armed to start, as a Unix timestamp in milliseconds. Written once by launch, so it is absent while the campaign is a draft.
+        created_timestamp:
+          type: number
+          example: 1735700000000
+        user_modified_timestamp:
+          type: number
+          example: 1735700500000
+    CampaignWithSequenceResponse:
+      description: A campaign with its sequence, as create-campaign, get-campaign and update-campaign return it. list-campaign returns CampaignResponse.
+      allOf:
+      - $ref: '#/components/schemas/CampaignResponse'
+      - type: object
+        required:
+        - sequence
+        properties:
+          sequence:
+            $ref: '#/components/schemas/CampaignSequence'
     BooleanAnalysisData:
       type: object
       required:
@@ -4551,6 +5418,7 @@ components:
             the prompt uses normal prompt transition timing.
     Equation:
       type: object
+      description: Deterministic comparison of dynamic variables.
       required:
       - left
       - operator
@@ -6508,13 +7376,12 @@ components:
           type: string
     LegacyBooleanOrHandbookEntryConfig:
       oneOf:
-      - type: boolean
-        description: Legacy handbook toggle. True enables the Retell-provided prompt; false disables it.
       - $ref: '#/components/schemas/HandbookEntryConfig'
     VoiceHandbookConfig:
       type: object
       additionalProperties: false
-      description: Independently selectable handbook prompts for voice agents. Phase 1 accepts legacy booleans in requests, but responses always return the object form.
+      description: Independently selectable handbook prompts for voice agents. An empty object enables the Retell-provided prompt. Set custom_prompt to use custom instructions, or omit a handbook to disable
+        it.
       properties:
         customer_support:
           $ref: '#/components/schemas/HandbookEntryConfig'
@@ -6522,12 +7389,6 @@ components:
         conversational:
           $ref: '#/components/schemas/HandbookEntryConfig'
           description: Conversational handbook.
-        default_personality:
-          type: boolean
-          description: Legacy name for customer_support. Cannot be sent together with customer_support.
-        conversational_personality:
-          type: boolean
-          description: Legacy name for conversational. Cannot be sent together with conversational. For compatibility, true also enables enable_colloquial_model when that field is omitted.
         natural_filler_words:
           $ref: '#/components/schemas/LegacyBooleanOrHandbookEntryConfig'
           description: Sprinkle natural speech fillers like "um", "you know" for a more human, conversational tone.
@@ -6555,8 +7416,8 @@ components:
     ChatHandbookConfig:
       type: object
       additionalProperties: false
-      description: Independently selectable handbook prompts for chat agents. Only the listed chat-supported handbooks are accepted. Phase 1 accepts legacy booleans in requests, but responses return supported
-        chat handbooks in object form.
+      description: Independently selectable handbook prompts for chat agents. Only the listed chat-supported handbooks are accepted. An empty object enables the Retell-provided prompt. Set custom_prompt
+        to use custom instructions, or omit a handbook to disable it.
       properties:
         customer_support:
           $ref: '#/components/schemas/HandbookEntryConfig'
@@ -6564,12 +7425,6 @@ components:
         conversational:
           $ref: '#/components/schemas/HandbookEntryConfig'
           description: Conversational handbook.
-        default_personality:
-          type: boolean
-          description: Legacy name for customer_support. Cannot be sent together with customer_support.
-        conversational_personality:
-          type: boolean
-          description: Legacy name for conversational. Cannot be sent together with conversational. Colloquial rewriting is not available for chat.
         high_empathy:
           $ref: '#/components/schemas/LegacyBooleanOrHandbookEntryConfig'
           description: Warm acknowledgment of caller concerns.
@@ -12327,6 +13182,880 @@ paths:
           $ref: '#/components/responses/TooManyRequests'
         '500':
           $ref: '#/components/responses/InternalServerError'
+  /create-campaign:
+    post:
+      description: 'Create a dialer campaign with the sequence the request carries, or the default sequence when it carries none. Without schedule_type the campaign is created in draft, which launch-campaign
+        launches later. With schedule_type it is created launching, as launch-campaign would leave it, and becomes running or scheduled once its contacts have enrolled asynchronously; the request then needs
+        everything a launch needs, such as contact_source and number_config''s number_pool and number_rotation_mode, and fails with 422 when the campaign is not ready to launch.
+
+        '
+      operationId: createCampaign
+      x-retell-sdk-resource: campaign
+      x-retell-sdk-method: create
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+              - name
+              - campaign_type
+              additionalProperties: false
+              properties:
+                name:
+                  type: string
+                  minLength: 1
+                  example: Q3 Solar Outbound
+                  description: Name of the campaign. Only used for your own reference.
+                campaign_type:
+                  type: string
+                  enum:
+                  - one_time
+                  - always_on
+                  description: one_time dials a fixed enrolled list and completes. always_on stays running and enrolls contacts as they are created or updated.
+                draft_step:
+                  type: string
+                  enum:
+                  - contacts
+                  - validation
+                  - setup
+                  - sequence
+                  - review
+                  description: Creation-wizard page the draft is parked on. A bookmark only - the server does not enforce step ordering.
+                number_config:
+                  $ref: '#/components/schemas/CampaignNumberConfig'
+                campaign_contact_validation_config:
+                  $ref: '#/components/schemas/CampaignContactValidationConfig'
+                contact_source:
+                  $ref: '#/components/schemas/CampaignContactSource'
+                sequence:
+                  $ref: '#/components/schemas/CampaignSequenceInput'
+                schedule_type:
+                  type: string
+                  enum:
+                  - now
+                  - scheduled
+                  description: Launch the campaign in this request, now or at schedule_timestamp. Omit to create a draft.
+                schedule_timestamp:
+                  type: number
+                  example: 1735718400000
+                  description: Unix timestamp in milliseconds. Required when schedule_type is scheduled; must be in the future.
+              oneOf:
+              - not:
+                  required:
+                  - schedule_type
+              - required:
+                - schedule_type
+                properties:
+                  schedule_type:
+                    enum:
+                    - now
+              - required:
+                - schedule_type
+                - schedule_timestamp
+                properties:
+                  schedule_type:
+                    enum:
+                    - scheduled
+      responses:
+        '201':
+          description: Successfully created a campaign.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CampaignWithSequenceResponse'
+        '400':
+          $ref: '#/components/responses/BadRequest'
+        '401':
+          $ref: '#/components/responses/Unauthorized'
+        '402':
+          $ref: '#/components/responses/PaymentRequired'
+        '403':
+          $ref: '#/components/responses/Forbidden'
+        '422':
+          $ref: '#/components/responses/UnprocessableContent'
+        '429':
+          $ref: '#/components/responses/TooManyRequests'
+        '500':
+          $ref: '#/components/responses/InternalServerError'
+  /duplicate-campaign/{campaign_id}:
+    post:
+      description: Copy a campaign's settings into a new draft named "Duplicated from <source name>". Everything runtime - status, schedule, stats and enrolled contacts - starts over, which is what makes
+        duplicating the way to re-run a stopped or completed campaign. The copy of a campaign launched from a CSV enrolls the same contacts without the CSV's per-row variables and metadata, which are not
+        stored on the contact.
+      operationId: duplicateCampaign
+      x-retell-sdk-resource: campaign
+      x-retell-sdk-method: duplicate
+      parameters:
+      - in: path
+        name: campaign_id
+        schema:
+          type: string
+        required: true
+        description: Unique id of the campaign to duplicate.
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: false
+              properties:
+                mode:
+                  type: string
+                  enum:
+                  - settings_only
+                  - settings_and_contacts
+                  - settings_and_uncontacted_contacts
+                  default: settings_and_contacts
+                  description: What the copy takes besides settings. `settings_only` starts the contacts step empty. `settings_and_contacts` also keeps the contact selection. `settings_and_uncontacted_contacts`
+                    excludes numbers has been called or texted in the previous campaign.
+      responses:
+        '201':
+          description: Successfully duplicated the campaign.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CampaignResponse'
+        '400':
+          $ref: '#/components/responses/BadRequest'
+        '401':
+          $ref: '#/components/responses/Unauthorized'
+        '402':
+          $ref: '#/components/responses/PaymentRequired'
+        '403':
+          $ref: '#/components/responses/Forbidden'
+        '404':
+          $ref: '#/components/responses/NotFound'
+        '409':
+          $ref: '#/components/responses/Conflict'
+        '422':
+          $ref: '#/components/responses/UnprocessableContent'
+        '429':
+          $ref: '#/components/responses/TooManyRequests'
+        '500':
+          $ref: '#/components/responses/InternalServerError'
+  /get-campaign/{campaign_id}:
+    get:
+      description: Retrieve details of a campaign
+      operationId: getCampaign
+      x-retell-sdk-resource: campaign
+      x-retell-sdk-method: get
+      parameters:
+      - in: path
+        name: campaign_id
+        schema:
+          type: string
+        required: true
+        description: Unique id of the campaign to retrieve.
+      responses:
+        '200':
+          description: Successfully retrieved the campaign.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CampaignWithSequenceResponse'
+        '400':
+          $ref: '#/components/responses/BadRequest'
+        '401':
+          $ref: '#/components/responses/Unauthorized'
+        '404':
+          $ref: '#/components/responses/NotFound'
+        '429':
+          $ref: '#/components/responses/TooManyRequests'
+        '500':
+          $ref: '#/components/responses/InternalServerError'
+  /get-campaign-contact/{campaign_id}/{campaign_contact_id}:
+    get:
+      description: Retrieve one contact's state within a campaign.
+      operationId: getCampaignContact
+      x-retell-sdk-resource: campaign_contact
+      x-retell-sdk-method: get
+      parameters:
+      - in: path
+        name: campaign_id
+        required: true
+        schema:
+          type: string
+      - in: path
+        name: campaign_contact_id
+        required: true
+        schema:
+          type: string
+      responses:
+        '200':
+          description: Successfully retrieved the campaign contact.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CampaignContactDetail'
+        '400':
+          $ref: '#/components/responses/BadRequest'
+        '401':
+          $ref: '#/components/responses/Unauthorized'
+        '404':
+          $ref: '#/components/responses/NotFound'
+        '429':
+          $ref: '#/components/responses/TooManyRequests'
+        '500':
+          $ref: '#/components/responses/InternalServerError'
+  /list-campaign-contacts/{campaign_id}:
+    post:
+      description: List campaign contacts matched and ordered by the ClickHouse search index, then hydrated from DynamoDB.
+      operationId: listCampaignContacts
+      x-retell-sdk-resource: campaign_contact
+      x-retell-sdk-method: list
+      parameters:
+      - in: path
+        name: campaign_id
+        required: true
+        schema:
+          type: string
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ListCampaignContactsRequest'
+      responses:
+        '200':
+          description: Paginated campaign contacts matching the filter.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CampaignContactListResponse'
+        '400':
+          $ref: '#/components/responses/BadRequest'
+        '401':
+          $ref: '#/components/responses/Unauthorized'
+        '404':
+          $ref: '#/components/responses/NotFound'
+        '429':
+          $ref: '#/components/responses/TooManyRequests'
+        '500':
+          $ref: '#/components/responses/InternalServerError'
+  /stop-campaign-contact/{campaign_id}/{campaign_contact_id}:
+    post:
+      description: Stop one contact's run through a campaign. Terminal for the contact - no further attempt is scheduled, and a call or chat already in flight finishes without advancing it. Applies to a
+        contact pending validation, enrolled, or in progress; a contact on any other terminal stage returns 409.
+      operationId: stopCampaignContact
+      x-retell-sdk-resource: campaign_contact
+      x-retell-sdk-method: stop
+      parameters:
+      - in: path
+        name: campaign_id
+        required: true
+        schema:
+          type: string
+      - in: path
+        name: campaign_contact_id
+        required: true
+        schema:
+          type: string
+      responses:
+        '200':
+          description: The contact is stopped. Stopping a contact that is already stopped returns 200 as well.
+          content:
+            application/json:
+              schema:
+                type: object
+                required:
+                - campaign_contact_id
+                - stage
+                properties:
+                  campaign_contact_id:
+                    type: string
+                  stage:
+                    type: string
+                    enum:
+                    - stopped
+        '400':
+          $ref: '#/components/responses/BadRequest'
+        '401':
+          $ref: '#/components/responses/Unauthorized'
+        '404':
+          $ref: '#/components/responses/NotFound'
+        '409':
+          $ref: '#/components/responses/Conflict'
+        '429':
+          $ref: '#/components/responses/TooManyRequests'
+        '500':
+          $ref: '#/components/responses/InternalServerError'
+  /launch-campaign/{campaign_id}:
+    post:
+      description: Launch a campaign, either immediately or at a future time. This is the only way out of draft. Returns 422 if the draft is not ready. The campaign becomes launching while enrollment runs
+        asynchronously, then running or scheduled. While launching it can be stopped, which ends enrollment, but not edited, paused or deleted. Poll get-campaign until the status moves on.
+      operationId: launchCampaign
+      x-retell-sdk-resource: campaign
+      x-retell-sdk-method: launch
+      parameters:
+      - in: path
+        name: campaign_id
+        schema:
+          type: string
+        required: true
+        description: Unique id of the campaign to launch.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: false
+              required:
+              - schedule_type
+              properties:
+                schedule_type:
+                  type: string
+                  enum:
+                  - now
+                  - scheduled
+                  description: Required - there is no implicit immediate dial.
+                schedule_timestamp:
+                  type: number
+                  example: 1735718400000
+                  description: Unix timestamp in milliseconds. Required when schedule_type is scheduled; must be in the future.
+              oneOf:
+              - properties:
+                  schedule_type:
+                    enum:
+                    - now
+              - required:
+                - schedule_timestamp
+                properties:
+                  schedule_type:
+                    enum:
+                    - scheduled
+      responses:
+        '202':
+          description: Launch accepted; enrollment is running asynchronously.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  campaign_id:
+                    type: string
+        '400':
+          $ref: '#/components/responses/BadRequest'
+        '401':
+          $ref: '#/components/responses/Unauthorized'
+        '402':
+          $ref: '#/components/responses/PaymentRequired'
+        '403':
+          $ref: '#/components/responses/Forbidden'
+        '404':
+          $ref: '#/components/responses/NotFound'
+        '409':
+          $ref: '#/components/responses/Conflict'
+        '422':
+          $ref: '#/components/responses/UnprocessableContent'
+        '429':
+          $ref: '#/components/responses/TooManyRequests'
+        '500':
+          $ref: '#/components/responses/InternalServerError'
+  /validate-campaign/{campaign_id}:
+    post:
+      description: Check whether a draft campaign is ready to launch, without launching it. Runs the same checks as launch-campaign and returns every problem it would reject with. The campaign is not changed.
+      operationId: validateCampaign
+      x-retell-sdk-resource: campaign
+      x-retell-sdk-method: validate
+      parameters:
+      - in: path
+        name: campaign_id
+        schema:
+          type: string
+        required: true
+        description: Unique id of the campaign to validate.
+      responses:
+        '200':
+          description: Validation finished.
+          content:
+            application/json:
+              schema:
+                type: object
+                required:
+                - problems
+                properties:
+                  problems:
+                    type: array
+                    items:
+                      type: string
+                    description: Reasons launch-campaign would reject this campaign. Empty when the campaign is ready to launch.
+        '401':
+          $ref: '#/components/responses/Unauthorized'
+        '402':
+          $ref: '#/components/responses/PaymentRequired'
+        '403':
+          $ref: '#/components/responses/Forbidden'
+        '404':
+          $ref: '#/components/responses/NotFound'
+        '409':
+          $ref: '#/components/responses/Conflict'
+        '429':
+          $ref: '#/components/responses/TooManyRequests'
+        '500':
+          $ref: '#/components/responses/InternalServerError'
+  /purchase-campaign-numbers/{campaign_id}:
+    post:
+      description: Buys the numbers in number_auto_fill_config from number_provider and adds them to number_pool. Best effort, with no fallback to another provider. An entry the provider does not sell is
+        skipped; Telnyx sells only US numbers and no toll-free numbers.
+      operationId: purchaseCampaignNumbers
+      x-retell-sdk-resource: campaign
+      x-retell-sdk-method: purchase-numbers
+      parameters:
+      - in: path
+        name: campaign_id
+        schema:
+          type: string
+        required: true
+        description: Unique id of the campaign.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: false
+              required:
+              - number_provider
+              properties:
+                number_provider:
+                  type: string
+                  enum:
+                  - twilio
+                  - telnyx
+                  description: The provider to buy every number from.
+      responses:
+        '200':
+          description: The campaign after the purchase, and the numbers bought. Anything left in number_auto_fill_config was not bought.
+          content:
+            application/json:
+              schema:
+                allOf:
+                - $ref: '#/components/schemas/CampaignResponse'
+                - type: object
+                  required:
+                  - purchased
+                  properties:
+                    purchased:
+                      type: object
+                      additionalProperties:
+                        type: object
+                        additionalProperties:
+                          type: array
+                          items:
+                            type: string
+                      example:
+                        US:
+                          '773':
+                          - '+17735550100'
+                      description: Numbers bought, keyed like number_auto_fill_config.
+        '400':
+          $ref: '#/components/responses/BadRequest'
+        '401':
+          $ref: '#/components/responses/Unauthorized'
+        '402':
+          $ref: '#/components/responses/PaymentRequired'
+        '403':
+          $ref: '#/components/responses/Forbidden'
+        '404':
+          $ref: '#/components/responses/NotFound'
+        '409':
+          $ref: '#/components/responses/Conflict'
+        '422':
+          $ref: '#/components/responses/UnprocessableContent'
+        '429':
+          $ref: '#/components/responses/TooManyRequests'
+        '500':
+          $ref: '#/components/responses/InternalServerError'
+  /upload-and-launch-campaign:
+    post:
+      description: 'Create a one_time campaign from a CSV and launch it in one request, the way a batch call takes a CSV. Returns the campaign launching. The launch job then imports the CSV, creating or
+        updating contacts, enrolls them, and moves the campaign to running or scheduled. A row whose phone number is not a valid number fails; set default_country for numbers without a country code. Use
+        get-campaign to check the campaign''s status.
+
+        Mapped columns update the contact. A `metadata` column holds a JSON object set as metadata on the contact''s calls and chats. Every other unmapped column becomes a dynamic variable on them, taking
+        precedence over contact fields. Rows with the same phone number become one campaign contact, the last row winning. Files over 50,000 rows or 50 MB are rejected, as are the batch call columns custom_sip_headers,
+        override_agent_id, override_agent_version and ignore_e164_validation.
+
+        '
+      operationId: uploadAndLaunchCampaign
+      x-retell-sdk-resource: campaign
+      x-retell-sdk-method: upload-and-launch
+      requestBody:
+        required: true
+        content:
+          multipart/form-data:
+            schema:
+              type: object
+              required:
+              - file
+              - campaign
+              properties:
+                file:
+                  type: string
+                  format: binary
+                  description: The CSV, with a header row.
+                campaign:
+                  type: object
+                  description: The campaign, as JSON. The create-campaign body without campaign_type and contact_source, plus the column mapping and the launch schedule. number_config needs number_pool
+                    and number_rotation_mode.
+                  required:
+                  - name
+                  - column_mapping
+                  - sequence
+                  - schedule_type
+                  additionalProperties: false
+                  oneOf:
+                  - properties:
+                      schedule_type:
+                        enum:
+                        - now
+                  - required:
+                    - schedule_timestamp
+                    properties:
+                      schedule_type:
+                        enum:
+                        - scheduled
+                  properties:
+                    name:
+                      type: string
+                      minLength: 1
+                      pattern: \S
+                      example: Q3 Solar Outbound
+                      description: Name of the campaign. Only used for your own reference.
+                    column_mapping:
+                      type: array
+                      minItems: 1
+                      maxItems: 200
+                      items:
+                        $ref: '#/components/schemas/CRMSyncMapping'
+                      description: 'CSV headers mapped to contact fields. field_name is the contact field and external_field_name is the CSV header. Exactly one mapping must target phone_number. Unmapped
+                        columns become per-row dynamic variables.
+
+                        '
+                    sequence:
+                      $ref: '#/components/schemas/CampaignSequenceInput'
+                    number_config:
+                      $ref: '#/components/schemas/CampaignNumberConfig'
+                    campaign_contact_validation_config:
+                      $ref: '#/components/schemas/CampaignContactValidationConfig'
+                    schedule_type:
+                      type: string
+                      enum:
+                      - now
+                      - scheduled
+                    schedule_timestamp:
+                      type: number
+                      example: 1735718400000
+                      description: Unix timestamp in milliseconds. Required when schedule_type is scheduled; must be in the future.
+                    default_country:
+                      type: string
+                      pattern: ^[A-Za-z]{2}$
+                      description: Country for parsing phone numbers without a country code. Defaults to US.
+            encoding:
+              campaign:
+                contentType: application/json
+      responses:
+        '202':
+          description: Launch accepted; the import and enrollment run asynchronously.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CampaignWithSequenceResponse'
+        '400':
+          $ref: '#/components/responses/BadRequest'
+        '401':
+          $ref: '#/components/responses/Unauthorized'
+        '402':
+          $ref: '#/components/responses/PaymentRequired'
+        '403':
+          $ref: '#/components/responses/Forbidden'
+        '422':
+          $ref: '#/components/responses/UnprocessableContent'
+        '429':
+          $ref: '#/components/responses/TooManyRequests'
+        '500':
+          $ref: '#/components/responses/InternalServerError'
+  /pause-campaign/{campaign_id}:
+    post:
+      description: Pause a campaign. No new dials are placed and in-flight calls finish naturally. Pausing a scheduled campaign freezes its armed launch until it is resumed. A launching campaign cannot
+        be paused; stop it, or wait for its launch to end.
+      operationId: pauseCampaign
+      x-retell-sdk-resource: campaign
+      x-retell-sdk-method: pause
+      parameters:
+      - in: path
+        name: campaign_id
+        schema:
+          type: string
+        required: true
+        description: Unique id of the campaign.
+      responses:
+        '200':
+          description: Transition applied. Repeating a transition the campaign has already made returns 200 as well.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  campaign_id:
+                    type: string
+                  status:
+                    type: string
+                    enum:
+                    - paused
+        '400':
+          $ref: '#/components/responses/BadRequest'
+        '401':
+          $ref: '#/components/responses/Unauthorized'
+        '404':
+          $ref: '#/components/responses/NotFound'
+        '409':
+          $ref: '#/components/responses/Conflict'
+        '429':
+          $ref: '#/components/responses/TooManyRequests'
+        '500':
+          $ref: '#/components/responses/InternalServerError'
+  /resume-campaign/{campaign_id}:
+    post:
+      description: Resume a paused campaign. The target is derived from the schedule it already carries - still in the future means it goes back to waiting, already past means the overdue launch fires now.
+      operationId: resumeCampaign
+      x-retell-sdk-resource: campaign
+      x-retell-sdk-method: resume
+      parameters:
+      - in: path
+        name: campaign_id
+        schema:
+          type: string
+        required: true
+        description: Unique id of the campaign.
+      responses:
+        '200':
+          description: Transition applied. Repeating a transition the campaign has already made returns 200 as well.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  campaign_id:
+                    type: string
+                  status:
+                    type: string
+                    enum:
+                    - running
+                    - scheduled
+        '400':
+          $ref: '#/components/responses/BadRequest'
+        '401':
+          $ref: '#/components/responses/Unauthorized'
+        '402':
+          $ref: '#/components/responses/PaymentRequired'
+        '403':
+          $ref: '#/components/responses/Forbidden'
+        '404':
+          $ref: '#/components/responses/NotFound'
+        '409':
+          $ref: '#/components/responses/Conflict'
+        '429':
+          $ref: '#/components/responses/TooManyRequests'
+        '500':
+          $ref: '#/components/responses/InternalServerError'
+  /stop-campaign/{campaign_id}:
+    post:
+      description: Stop a campaign, including one still launching, whose enrollment then ends. Terminal - no new dials, in-flight calls finish naturally, and re-running means duplicating the campaign.
+      operationId: stopCampaign
+      x-retell-sdk-resource: campaign
+      x-retell-sdk-method: stop
+      parameters:
+      - in: path
+        name: campaign_id
+        schema:
+          type: string
+        required: true
+        description: Unique id of the campaign.
+      responses:
+        '200':
+          description: Transition applied. Repeating a transition the campaign has already made returns 200 as well.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  campaign_id:
+                    type: string
+                  status:
+                    type: string
+                    enum:
+                    - stopped
+        '400':
+          $ref: '#/components/responses/BadRequest'
+        '401':
+          $ref: '#/components/responses/Unauthorized'
+        '404':
+          $ref: '#/components/responses/NotFound'
+        '409':
+          $ref: '#/components/responses/Conflict'
+        '429':
+          $ref: '#/components/responses/TooManyRequests'
+        '500':
+          $ref: '#/components/responses/InternalServerError'
+  /list-campaign:
+    post:
+      description: List campaigns in the organization, most recently modified first.
+      operationId: listCampaigns
+      x-retell-sdk-resource: campaign
+      x-retell-sdk-method: list
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: false
+              properties:
+                limit:
+                  type: integer
+                  minimum: 1
+                  maximum: 1000
+                  default: 50
+                sort_order:
+                  type: string
+                  enum:
+                  - ascending
+                  - descending
+                pagination_key:
+                  type: string
+                  description: Cursor from a previous page's pagination_key. Omit for the first page.
+                filter_criteria:
+                  $ref: '#/components/schemas/CampaignFilter'
+                search_query:
+                  type: string
+                  description: Matches a substring of the campaign ID or name. Case-sensitive.
+      responses:
+        '200':
+          description: Successfully retrieved campaigns.
+          content:
+            application/json:
+              schema:
+                allOf:
+                - $ref: '#/components/schemas/PaginatedResponseBase'
+                - type: object
+                  required:
+                  - items
+                  properties:
+                    items:
+                      type: array
+                      items:
+                        $ref: '#/components/schemas/CampaignResponse'
+        '400':
+          $ref: '#/components/responses/BadRequest'
+        '401':
+          $ref: '#/components/responses/Unauthorized'
+        '429':
+          $ref: '#/components/responses/TooManyRequests'
+        '500':
+          $ref: '#/components/responses/InternalServerError'
+  /update-campaign/{campaign_id}:
+    patch:
+      description: Edit a campaign's configuration. Never changes status - use launch-campaign, pause-campaign, resume-campaign or stop-campaign for that. A draft is fully editable; a launching campaign
+        returns 409 until its launch finishes; once launched only name and number_config's number_pool, number_auto_fill_config, max_concurrency and max_cps_by_provider remain editable; a stopped or completed
+        campaign accepts only name.
+      operationId: updateCampaign
+      x-retell-sdk-resource: campaign
+      x-retell-sdk-method: update
+      parameters:
+      - in: path
+        name: campaign_id
+        schema:
+          type: string
+        required: true
+        description: Unique id of the campaign to update.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: false
+              properties:
+                name:
+                  type: string
+                  minLength: 1
+                draft_step:
+                  type: string
+                  enum:
+                  - contacts
+                  - validation
+                  - setup
+                  - sequence
+                  - review
+                  description: Creation-wizard page the draft is parked on. A bookmark only - the server does not enforce step ordering.
+                number_config:
+                  $ref: '#/components/schemas/CampaignNumberConfig'
+                campaign_contact_validation_config:
+                  $ref: '#/components/schemas/CampaignContactValidationConfig'
+                contact_source:
+                  $ref: '#/components/schemas/CampaignContactSource'
+                sequence:
+                  description: Patch for the campaign's sequence. Only a draft's sequence can change.
+                  allOf:
+                  - $ref: '#/components/schemas/CampaignSequenceInput'
+      responses:
+        '200':
+          description: Successfully updated the campaign.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CampaignWithSequenceResponse'
+        '400':
+          $ref: '#/components/responses/BadRequest'
+        '401':
+          $ref: '#/components/responses/Unauthorized'
+        '402':
+          $ref: '#/components/responses/PaymentRequired'
+        '403':
+          $ref: '#/components/responses/Forbidden'
+        '404':
+          $ref: '#/components/responses/NotFound'
+        '409':
+          $ref: '#/components/responses/Conflict'
+        '422':
+          $ref: '#/components/responses/UnprocessableContent'
+        '429':
+          $ref: '#/components/responses/TooManyRequests'
+        '500':
+          $ref: '#/components/responses/InternalServerError'
+  /delete-campaign/{campaign_id}:
+    delete:
+      description: Delete a campaign. A campaign that is currently launching, scheduled, running or paused must be stopped first; deleting it directly returns 409.
+      operationId: deleteCampaign
+      x-retell-sdk-resource: campaign
+      x-retell-sdk-method: delete
+      parameters:
+      - in: path
+        name: campaign_id
+        schema:
+          type: string
+        required: true
+        description: Unique id of the campaign to delete.
+      responses:
+        '204':
+          description: Campaign deleted successfully.
+        '400':
+          $ref: '#/components/responses/BadRequest'
+        '401':
+          $ref: '#/components/responses/Unauthorized'
+        '404':
+          $ref: '#/components/responses/NotFound'
+        '409':
+          $ref: '#/components/responses/Conflict'
+        '429':
+          $ref: '#/components/responses/TooManyRequests'
+        '500':
+          $ref: '#/components/responses/InternalServerError'
   /create-test-case-definition:
     post:
       description: Create a new test case definition
@@ -16068,7 +17797,7 @@ paths:
   /create-contact-import:
     post:
       description: 'Start an incremental contact import from an uploaded CSV: creates new contacts and updates existing ones matched by phone number. Mapped columns overwrite the matched contact''s fields;
-        unmapped columns are ignored. Runs asynchronously — poll get-contact-import for progress.
+        unmapped columns are ignored. Runs asynchronously.
 
         '
       operationId: createContactImport
@@ -16127,23 +17856,6 @@ paths:
           $ref: '#/components/responses/Unauthorized'
         '409':
           $ref: '#/components/responses/Conflict'
-        '429':
-          $ref: '#/components/responses/TooManyRequests'
-        '500':
-          $ref: '#/components/responses/InternalServerError'
-  /get-contact-import:
-    get:
-      description: Status and counts for the org's current or latest contact import.
-      operationId: getContactImport
-      responses:
-        '200':
-          description: Current import progress.
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/JobStatus'
-        '401':
-          $ref: '#/components/responses/Unauthorized'
         '429':
           $ref: '#/components/responses/TooManyRequests'
         '500':

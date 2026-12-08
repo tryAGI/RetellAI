@@ -442,7 +442,7 @@ namespace RetellAI
         public global::RetellAI.GuardrailConfig? GuardrailConfig { get; set; }
 
         /// <summary>
-        /// Independently selectable handbook prompts for voice agents. Phase 1 accepts legacy booleans in requests, but responses always return the object form.
+        /// Independently selectable handbook prompts for voice agents. An empty object enables the Retell-provided prompt. Set custom_prompt to use custom instructions, or omit a handbook to disable it.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("handbook_config")]
         public global::RetellAI.VoiceHandbookConfig? HandbookConfig { get; set; }
@@ -693,7 +693,7 @@ namespace RetellAI
         /// <param name="piiConfig"></param>
         /// <param name="guardrailConfig"></param>
         /// <param name="handbookConfig">
-        /// Independently selectable handbook prompts for voice agents. Phase 1 accepts legacy booleans in requests, but responses always return the object form.
+        /// Independently selectable handbook prompts for voice agents. An empty object enables the Retell-provided prompt. Set custom_prompt to use custom instructions, or omit a handbook to disable it.
         /// </param>
         /// <param name="enableColloquialModel">
         /// Whether to rewrite generated responses with the separately billed colloquial model. This setting is independent of handbook selection and is not supported for speech-to-speech response engines. Defaults to false.

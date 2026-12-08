@@ -10,43 +10,6 @@ namespace RetellAI
     public readonly partial struct LegacyBooleanOrHandbookEntryConfig : global::System.IEquatable<LegacyBooleanOrHandbookEntryConfig>
     {
         /// <summary>
-        /// Legacy handbook toggle. True enables the Retell-provided prompt; false disables it.
-        /// </summary>
-#if NET6_0_OR_GREATER
-        public bool? LegacyBooleanOrHandbookEntryConfigVariant1 { get; init; }
-#else
-        public bool? LegacyBooleanOrHandbookEntryConfigVariant1 { get; }
-#endif
-
-        /// <summary>
-        ///
-        /// </summary>
-#if NET6_0_OR_GREATER
-        [global::System.Diagnostics.CodeAnalysis.MemberNotNullWhen(true, nameof(LegacyBooleanOrHandbookEntryConfigVariant1))]
-#endif
-        public bool IsLegacyBooleanOrHandbookEntryConfigVariant1 => LegacyBooleanOrHandbookEntryConfigVariant1 != null;
-
-        /// <summary>
-        ///
-        /// </summary>
-        public bool TryPickLegacyBooleanOrHandbookEntryConfigVariant1(
-#if NET6_0_OR_GREATER
-            [global::System.Diagnostics.CodeAnalysis.NotNullWhen(true)]
-#endif
-            out bool? value)
-        {
-            value = LegacyBooleanOrHandbookEntryConfigVariant1;
-            return IsLegacyBooleanOrHandbookEntryConfigVariant1;
-        }
-
-        /// <summary>
-        ///
-        /// </summary>
-        public bool PickLegacyBooleanOrHandbookEntryConfigVariant1() => LegacyBooleanOrHandbookEntryConfigVariant1 is { } value
-            ? value
-            : throw new global::System.InvalidOperationException($"Expected union variant 'LegacyBooleanOrHandbookEntryConfigVariant1' but the value was {ToString()}.");
-
-        /// <summary>
         /// Configuration for an enabled handbook. Omit custom_prompt or set it to null to use the Retell-provided prompt. An empty string intentionally injects no prompt for this handbook.
         /// </summary>
 #if NET6_0_OR_GREATER
@@ -85,29 +48,6 @@ namespace RetellAI
         /// <summary>
         ///
         /// </summary>
-        public static implicit operator LegacyBooleanOrHandbookEntryConfig(bool value) => new LegacyBooleanOrHandbookEntryConfig((bool?)value);
-
-        /// <summary>
-        ///
-        /// </summary>
-        public static implicit operator bool?(LegacyBooleanOrHandbookEntryConfig @this) => @this.LegacyBooleanOrHandbookEntryConfigVariant1;
-
-        /// <summary>
-        ///
-        /// </summary>
-        public LegacyBooleanOrHandbookEntryConfig(bool? value)
-        {
-            LegacyBooleanOrHandbookEntryConfigVariant1 = value;
-        }
-
-        /// <summary>
-        ///
-        /// </summary>
-        public static LegacyBooleanOrHandbookEntryConfig FromLegacyBooleanOrHandbookEntryConfigVariant1(bool? value) => new LegacyBooleanOrHandbookEntryConfig(value);
-
-        /// <summary>
-        ///
-        /// </summary>
         public static implicit operator LegacyBooleanOrHandbookEntryConfig(global::RetellAI.HandbookEntryConfig value) => new LegacyBooleanOrHandbookEntryConfig((global::RetellAI.HandbookEntryConfig?)value);
 
         /// <summary>
@@ -131,28 +71,14 @@ namespace RetellAI
         /// <summary>
         ///
         /// </summary>
-        public LegacyBooleanOrHandbookEntryConfig(
-            bool? legacyBooleanOrHandbookEntryConfigVariant1,
-            global::RetellAI.HandbookEntryConfig? handbookEntryConfig
-            )
-        {
-            LegacyBooleanOrHandbookEntryConfigVariant1 = legacyBooleanOrHandbookEntryConfigVariant1;
-            HandbookEntryConfig = handbookEntryConfig;
-        }
-
-        /// <summary>
-        ///
-        /// </summary>
         public object? Object =>
-            HandbookEntryConfig as object ??
-            LegacyBooleanOrHandbookEntryConfigVariant1 as object
+            HandbookEntryConfig as object
             ;
 
         /// <summary>
         ///
         /// </summary>
         public override string? ToString() =>
-            LegacyBooleanOrHandbookEntryConfigVariant1?.ToString().ToLowerInvariant() ??
             HandbookEntryConfig?.ToString()
             ;
 
@@ -161,14 +87,13 @@ namespace RetellAI
         /// </summary>
         public bool Validate()
         {
-            return IsLegacyBooleanOrHandbookEntryConfigVariant1 && !IsHandbookEntryConfig || !IsLegacyBooleanOrHandbookEntryConfigVariant1 && IsHandbookEntryConfig;
+            return IsHandbookEntryConfig;
         }
 
         /// <summary>
         ///
         /// </summary>
         public TResult? Match<TResult>(
-            global::System.Func<bool?, TResult>? legacyBooleanOrHandbookEntryConfigVariant1 = null,
             global::System.Func<global::RetellAI.HandbookEntryConfig, TResult>? handbookEntryConfig = null,
             bool validate = true)
         {
@@ -177,13 +102,9 @@ namespace RetellAI
                 Validate();
             }
 
-            if (LegacyBooleanOrHandbookEntryConfigVariant1 is { } __value0 && legacyBooleanOrHandbookEntryConfigVariant1 != null)
+            if (HandbookEntryConfig is { } __value0 && handbookEntryConfig != null)
             {
-                return legacyBooleanOrHandbookEntryConfigVariant1(__value0);
-            }
-            else if (HandbookEntryConfig is { } __value1 && handbookEntryConfig != null)
-            {
-                return handbookEntryConfig(__value1);
+                return handbookEntryConfig(__value0);
             }
 
             return default(TResult);
@@ -193,8 +114,6 @@ namespace RetellAI
         ///
         /// </summary>
         public void Match(
-            global::System.Action<bool?>? legacyBooleanOrHandbookEntryConfigVariant1 = null,
-
             global::System.Action<global::RetellAI.HandbookEntryConfig>? handbookEntryConfig = null,
             bool validate = true)
         {
@@ -203,13 +122,9 @@ namespace RetellAI
                 Validate();
             }
 
-            if (LegacyBooleanOrHandbookEntryConfigVariant1 is { } __value0)
+            if (HandbookEntryConfig is { } __value0)
             {
-                legacyBooleanOrHandbookEntryConfigVariant1?.Invoke(__value0);
-            }
-            else if (HandbookEntryConfig is { } __value1)
-            {
-                handbookEntryConfig?.Invoke(__value1);
+                handbookEntryConfig?.Invoke(__value0);
             }
         }
 
@@ -217,7 +132,6 @@ namespace RetellAI
         ///
         /// </summary>
         public void Switch(
-            global::System.Action<bool?>? legacyBooleanOrHandbookEntryConfigVariant1 = null,
             global::System.Action<global::RetellAI.HandbookEntryConfig>? handbookEntryConfig = null,
             bool validate = true)
         {
@@ -226,13 +140,9 @@ namespace RetellAI
                 Validate();
             }
 
-            if (LegacyBooleanOrHandbookEntryConfigVariant1 is { } __value0)
+            if (HandbookEntryConfig is { } __value0)
             {
-                legacyBooleanOrHandbookEntryConfigVariant1?.Invoke(__value0);
-            }
-            else if (HandbookEntryConfig is { } __value1)
-            {
-                handbookEntryConfig?.Invoke(__value1);
+                handbookEntryConfig?.Invoke(__value0);
             }
         }
 
@@ -243,8 +153,6 @@ namespace RetellAI
         {
             var fields = new object?[]
             {
-                LegacyBooleanOrHandbookEntryConfigVariant1,
-                typeof(bool),
                 HandbookEntryConfig,
                 typeof(global::RetellAI.HandbookEntryConfig),
             };
@@ -263,7 +171,6 @@ namespace RetellAI
         public bool Equals(LegacyBooleanOrHandbookEntryConfig other)
         {
             return
-                global::System.Collections.Generic.EqualityComparer<bool?>.Default.Equals(LegacyBooleanOrHandbookEntryConfigVariant1, other.LegacyBooleanOrHandbookEntryConfigVariant1) &&
                 global::System.Collections.Generic.EqualityComparer<global::RetellAI.HandbookEntryConfig?>.Default.Equals(HandbookEntryConfig, other.HandbookEntryConfig)
                 ;
         }

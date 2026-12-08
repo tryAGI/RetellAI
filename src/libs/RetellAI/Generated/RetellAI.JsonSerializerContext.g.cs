@@ -25,20 +25,65 @@ namespace RetellAI
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(string[]))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Text.Json.JsonElement?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.PrivacyScope), TypeInfoPropertyName = "PrivacyScope2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignSequenceAgentBinding))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignSequenceAgentBindingType), TypeInfoPropertyName = "CampaignSequenceAgentBindingType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(string))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.OneOf<string, int?>), TypeInfoPropertyName = "OneOfStringInt322")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(int))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignSequenceAttempt))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(double))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignSequenceAttemptVoicemailOverride))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.VoicemailAction), TypeInfoPropertyName = "VoicemailAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignSequenceContactFieldMapping))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.OneOf<string, double?, bool?>), TypeInfoPropertyName = "OneOfStringDoubleBoolean2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(bool))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignSequencePromptCondition))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignSequencePromptConditionType), TypeInfoPropertyName = "CampaignSequencePromptConditionType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignSequenceTransitionCondition), TypeInfoPropertyName = "CampaignSequenceTransitionCondition2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.EquationCondition))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignSequenceOutcome))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::RetellAI.CampaignSequenceContactFieldMapping>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignSequenceElseOutcome), TypeInfoPropertyName = "CampaignSequenceElseOutcome2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignSequenceElseOutcomeVariant2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignSequenceElseOutcomeVariant2TransitionCondition))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignSequenceElseOutcomeVariant2TransitionConditionType), TypeInfoPropertyName = "CampaignSequenceElseOutcomeVariant2TransitionConditionType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignSequenceElseOutcomeVariant2TransitionConditionPrompt), TypeInfoPropertyName = "CampaignSequenceElseOutcomeVariant2TransitionConditionPrompt2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignSequenceNode))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignSequenceNodeNodeType), TypeInfoPropertyName = "CampaignSequenceNodeNodeType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::RetellAI.CampaignSequenceAttempt>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::RetellAI.CampaignSequenceOutcome>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignSequenceNodeUpdate), TypeInfoPropertyName = "CampaignSequenceNodeUpdate2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(object))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignSequenceTimezoneSource), TypeInfoPropertyName = "CampaignSequenceTimezoneSource2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignSequenceTimezoneSourceVariant1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignSequenceTimezoneSourceVariant1Type), TypeInfoPropertyName = "CampaignSequenceTimezoneSourceVariant1Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignSequenceTimezoneSourceVariant2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignSequenceTimezoneSourceVariant2Type), TypeInfoPropertyName = "CampaignSequenceTimezoneSourceVariant2Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignSequenceTimezoneSourceVariant3))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignSequenceTimezoneSourceVariant3Type), TypeInfoPropertyName = "CampaignSequenceTimezoneSourceVariant3Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignSequenceHolidayExclusion))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignSequenceHolidayExclusionType), TypeInfoPropertyName = "CampaignSequenceHolidayExclusionType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::System.DateTime>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.DateTime))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignSequenceContactWindowRule))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.DayOfWeek), TypeInfoPropertyName = "DayOfWeek2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignSequenceContactWindow))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::RetellAI.CampaignSequenceContactWindowRule>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.OneOf<global::RetellAI.CampaignSequenceHolidayExclusion, object>), TypeInfoPropertyName = "OneOfCampaignSequenceHolidayExclusionObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignSequence))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, global::RetellAI.CampaignSequenceNode>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignSequenceInput))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, global::RetellAI.CampaignSequenceNodeUpdate>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AlertMetricType), TypeInfoPropertyName = "AlertMetricType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AsrProvider), TypeInfoPropertyName = "AsrProvider2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AsrModel), TypeInfoPropertyName = "AsrModel2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AsrProviderModeRouting))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(int))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(string))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.PaginatedResponseBase))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(bool))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AlertFilter))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::RetellAI.AgentFilter>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AgentFilter))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AllOf<global::RetellAI.EnumFilter, object>), TypeInfoPropertyName = "AllOfEnumFilterObject2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.EnumFilter))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(object))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AllOf<global::RetellAI.EnumFilter, global::RetellAI.AlertFilterDisconnectionReason>), TypeInfoPropertyName = "AllOfEnumFilterAlertFilterDisconnectionReason2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AlertFilterDisconnectionReason))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::RetellAI.DisconnectionReason>))]
@@ -57,7 +102,6 @@ namespace RetellAI
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AlertFilterErrorCodeItem), TypeInfoPropertyName = "AlertFilterErrorCodeItem2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AlertIncidentResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AlertIncidentResponseThresholdType), TypeInfoPropertyName = "AlertIncidentResponseThresholdType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(double))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AlertIncidentResponseComparator), TypeInfoPropertyName = "AlertIncidentResponseComparator2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AlertIncidentResponseFrequency), TypeInfoPropertyName = "AlertIncidentResponseFrequency2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AlertIncidentResponseWindow), TypeInfoPropertyName = "AlertIncidentResponseWindow2")]
@@ -107,7 +151,6 @@ namespace RetellAI
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AgentRequestPronunciationDictionaryItem))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AgentRequestPronunciationDictionaryItemAlphabet), TypeInfoPropertyName = "AgentRequestPronunciationDictionaryItemAlphabet2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AgentRequestVoicemailOption))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.VoicemailAction), TypeInfoPropertyName = "VoicemailAction2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AgentRequestIvrOption))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CallScreeningOption))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::RetellAI.PostCallAnalysisData>))]
@@ -159,6 +202,72 @@ namespace RetellAI
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.BatchCallResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CallTimeWindow))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.BatchCallTask))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ContactFilterCriteria))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.OneOf<global::RetellAI.StringFilter, global::RetellAI.PresentFilter>), TypeInfoPropertyName = "OneOfStringFilterPresentFilter2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.PresentFilter))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.OneOf<global::RetellAI.NumberFilter, global::RetellAI.RangeFilter>), TypeInfoPropertyName = "OneOfNumberFilterRangeFilter2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.NumberFilter))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.RangeFilter))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignNumberAutoFillCountry))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignNumberAutoFillConfig))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignNumberPoolEntry))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::RetellAI.CampaignNumberPoolEntryCoverageItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignNumberPoolEntryCoverageItem))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignNumberConfig))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, global::RetellAI.CampaignNumberPoolEntry>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignNumberConfigNumberRotationMode), TypeInfoPropertyName = "CampaignNumberConfigNumberRotationMode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, double>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignContactValidationConfig))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignContactValidationConfigDnc))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignContactValidationConfigLineType))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignContactValidationConfigRnd))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignContactStage), TypeInfoPropertyName = "CampaignContactStage2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignContactFailedReason), TypeInfoPropertyName = "CampaignContactFailedReason2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignContact))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignContactNodeHistory))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignContactCallRecord))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignContactCallRecordType), TypeInfoPropertyName = "CampaignContactCallRecordType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignContactCallRecordCallStatus), TypeInfoPropertyName = "CampaignContactCallRecordCallStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignContactChatRecord))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignContactChatRecordType), TypeInfoPropertyName = "CampaignContactChatRecordType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignContactChatRecordChatStatus), TypeInfoPropertyName = "CampaignContactChatRecordChatStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignContactConversationRecord), TypeInfoPropertyName = "CampaignContactConversationRecord2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignContactConversationRecordDiscriminator))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignContactConversationRecordDiscriminatorType), TypeInfoPropertyName = "CampaignContactConversationRecordDiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignContactDetail), TypeInfoPropertyName = "CampaignContactDetail2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignContactDetailVariant2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::RetellAI.CampaignContactNodeHistory>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::RetellAI.CampaignContactConversationRecord>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignContactFilter))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AllOf<global::RetellAI.EnumFilter, global::RetellAI.CampaignContactFilterStage>), TypeInfoPropertyName = "AllOfEnumFilterCampaignContactFilterStage2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignContactFilterStage))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::RetellAI.CampaignContactStage>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AllOf<global::RetellAI.EnumFilter, global::RetellAI.CampaignContactFilterFailedReason>), TypeInfoPropertyName = "AllOfEnumFilterCampaignContactFilterFailedReason2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignContactFilterFailedReason))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::RetellAI.CampaignContactFailedReason>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignContactExclusionFilter))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AllOf<global::RetellAI.EnumFilter, global::RetellAI.CampaignContactExclusionFilterContactId>), TypeInfoPropertyName = "AllOfEnumFilterCampaignContactExclusionFilterContactId2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignContactExclusionFilterContactId))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::RetellAI.CampaignHistoryFilter>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignHistoryFilter))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignContactSource))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignContactSourceType), TypeInfoPropertyName = "CampaignContactSourceType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignFilter))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AllOf<global::RetellAI.EnumFilter, global::RetellAI.CampaignFilterStatus>), TypeInfoPropertyName = "AllOfEnumFilterCampaignFilterStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignFilterStatus))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::RetellAI.CampaignFilterStatusValueItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignFilterStatusValueItem), TypeInfoPropertyName = "CampaignFilterStatusValueItem2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ListCampaignContactsRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ListCampaignContactsRequestSortOrder), TypeInfoPropertyName = "ListCampaignContactsRequestSortOrder2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignContactListResponse), TypeInfoPropertyName = "CampaignContactListResponse2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignContactListResponseVariant2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::RetellAI.CampaignContact>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignResponseCampaignType), TypeInfoPropertyName = "CampaignResponseCampaignType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignResponseStatus), TypeInfoPropertyName = "CampaignResponseStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignResponseDraftStep), TypeInfoPropertyName = "CampaignResponseDraftStep2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignWithSequenceResponse), TypeInfoPropertyName = "CampaignWithSequenceResponse2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignWithSequenceResponseVariant2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.BooleanAnalysisDataType), TypeInfoPropertyName = "BooleanAnalysisDataType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.BranchNode), TypeInfoPropertyName = "BranchNode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.BranchNodeVariant2))]
@@ -196,7 +305,6 @@ namespace RetellAI
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::RetellAI.TimeWindow>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.TimeWindow))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::RetellAI.DayOfWeek>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.DayOfWeek), TypeInfoPropertyName = "DayOfWeek2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CancelTransferNode), TypeInfoPropertyName = "CancelTransferNode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CancelTransferNodeVariant2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CancelTransferNodeVariant2Type), TypeInfoPropertyName = "CancelTransferNodeVariant2Type2")]
@@ -220,7 +328,6 @@ namespace RetellAI
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ChatResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ChatResponseChatStatus), TypeInfoPropertyName = "ChatResponseChatStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ChatResponseChatType), TypeInfoPropertyName = "ChatResponseChatType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.OneOf<string, double?, bool?>), TypeInfoPropertyName = "OneOfStringDoubleBoolean2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::RetellAI.MessageOrToolCall>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.MessageOrToolCall), TypeInfoPropertyName = "MessageOrToolCall2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ChatResponseChatCost))]
@@ -238,13 +345,10 @@ namespace RetellAI
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CohortFilter))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.OneOf<global::RetellAI.AllOf<global::RetellAI.NumberFilter, global::RetellAI.CohortFilterStartTimestampVariant1>?, global::RetellAI.RangeFilter>), TypeInfoPropertyName = "OneOfAllOfNumberFilterCohortFilterStartTimestampVariant1RangeFilter2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AllOf<global::RetellAI.NumberFilter, global::RetellAI.CohortFilterStartTimestampVariant1>), TypeInfoPropertyName = "AllOfNumberFilterCohortFilterStartTimestampVariant12")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.NumberFilter))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CohortFilterStartTimestampVariant1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CohortFilterStartTimestampVariant1Op), TypeInfoPropertyName = "CohortFilterStartTimestampVariant1Op2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.RangeFilter))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AllOf<global::RetellAI.EnumFilter, global::RetellAI.CohortFilterDisconnectionReason>), TypeInfoPropertyName = "AllOfEnumFilterCohortFilterDisconnectionReason2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CohortFilterDisconnectionReason))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.OneOf<global::RetellAI.NumberFilter, global::RetellAI.RangeFilter>), TypeInfoPropertyName = "OneOfNumberFilterRangeFilter2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.DateRange))]
     #pragma warning disable CS0618 // This registration names a deprecated API model.
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CohortFilterCallDurationFilter))]
@@ -344,7 +448,6 @@ namespace RetellAI
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.OneOf<global::RetellAI.AppTool, global::RetellAI.CustomTool, global::RetellAI.CodeTool, global::RetellAI.SendSMSTool>), TypeInfoPropertyName = "OneOfAppToolCustomToolCodeToolSendSMSTool2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.SendSMSTool))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.PostSessionToolVariant2))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.EquationCondition))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.DTMFUtterance))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.DTMFUtteranceRole), TypeInfoPropertyName = "DTMFUtteranceRole2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.SmsUtterance))]
@@ -363,7 +466,6 @@ namespace RetellAI
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.RangeFilterOp), TypeInfoPropertyName = "RangeFilterOp2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.EnumFilterType), TypeInfoPropertyName = "EnumFilterType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.EnumFilterOp), TypeInfoPropertyName = "EnumFilterOp2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.PresentFilter))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.PresentFilterType), TypeInfoPropertyName = "PresentFilterType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.PresentFilterOp), TypeInfoPropertyName = "PresentFilterOp2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ValueFilter), TypeInfoPropertyName = "ValueFilter2")]
@@ -413,13 +515,32 @@ namespace RetellAI
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::RetellAI.ChatFilterChatStatusValueItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ChatFilterChatStatusValueItem), TypeInfoPropertyName = "ChatFilterChatStatusValueItem2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AllOf<global::RetellAI.EnumFilter, global::RetellAI.ChatFilterDisconnectionReason>), TypeInfoPropertyName = "AllOfEnumFilterChatFilterDisconnectionReason2")]
+    internal sealed partial class SourceGenerationContextChunk0 : global::System.Text.Json.Serialization.JsonSerializerContext
+    {
+    }
+
+    /// <summary>
+    ///
+    /// </summary>
+    [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
+        DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
+    )]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.NullableLLMModel), TypeInfoPropertyName = "NullableLLMModel_RetellAI_NullableLLMModel")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<double?>), TypeInfoPropertyName = "IListDouble_System_Collections_Generic_IList_double")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<double>), TypeInfoPropertyName = "IListDouble_System_Collections_Generic_IList_double_3")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.NullableBackupModelChoice), TypeInfoPropertyName = "NullableBackupModelChoice_RetellAI_NullableBackupModelChoice")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.NullableS2SModel), TypeInfoPropertyName = "NullableS2SModel_RetellAI_NullableS2SModel")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.LLMModel?), TypeInfoPropertyName = "NullableLLMModel_RetellAI_LLMModel")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.BackupModelChoice?), TypeInfoPropertyName = "NullableBackupModelChoice_RetellAI_BackupModelChoice")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.S2SModel?), TypeInfoPropertyName = "NullableS2SModel_RetellAI_S2SModel")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<double?>), TypeInfoPropertyName = "ListDouble_System_Collections_Generic_List_double")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<double>), TypeInfoPropertyName = "ListDouble_System_Collections_Generic_List_double_3")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ChatFilterDisconnectionReason))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AllOf<global::RetellAI.EnumFilter, global::RetellAI.ChatFilterUserSentiment>), TypeInfoPropertyName = "AllOfEnumFilterChatFilterUserSentiment2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ChatFilterUserSentiment))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::RetellAI.ChatFilterUserSentimentValueItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ChatFilterUserSentimentValueItem), TypeInfoPropertyName = "ChatFilterUserSentimentValueItem2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ContactFilter))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.OneOf<global::RetellAI.StringFilter, global::RetellAI.PresentFilter>), TypeInfoPropertyName = "OneOfStringFilterPresentFilter2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ListContactsRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ListContactsRequestSortOrder), TypeInfoPropertyName = "ListContactsRequestSortOrder2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.Duration))]
@@ -515,26 +636,6 @@ namespace RetellAI
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.SmsMessageBaseRole), TypeInfoPropertyName = "SmsMessageBaseRole2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.OneOf<global::RetellAI.PerformanceMetricCriteria, global::RetellAI.CustomMetricCriteria>), TypeInfoPropertyName = "OneOfPerformanceMetricCriteriaCustomMetricCriteria2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.PerformanceMetricCriteria))]
-    internal sealed partial class SourceGenerationContextChunk0 : global::System.Text.Json.Serialization.JsonSerializerContext
-    {
-    }
-
-    /// <summary>
-    ///
-    /// </summary>
-    [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
-        DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
-    )]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.NullableLLMModel), TypeInfoPropertyName = "NullableLLMModel_RetellAI_NullableLLMModel")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<double?>), TypeInfoPropertyName = "IListDouble_System_Collections_Generic_IList_double")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<double>), TypeInfoPropertyName = "IListDouble_System_Collections_Generic_IList_double_3")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.NullableBackupModelChoice), TypeInfoPropertyName = "NullableBackupModelChoice_RetellAI_NullableBackupModelChoice")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.NullableS2SModel), TypeInfoPropertyName = "NullableS2SModel_RetellAI_NullableS2SModel")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.LLMModel?), TypeInfoPropertyName = "NullableLLMModel_RetellAI_LLMModel")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.BackupModelChoice?), TypeInfoPropertyName = "NullableBackupModelChoice_RetellAI_BackupModelChoice")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.S2SModel?), TypeInfoPropertyName = "NullableS2SModel_RetellAI_S2SModel")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<double?>), TypeInfoPropertyName = "ListDouble_System_Collections_Generic_List_double")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<double>), TypeInfoPropertyName = "ListDouble_System_Collections_Generic_List_double_3")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.OneOf<double?, bool?, string>), TypeInfoPropertyName = "OneOfDoubleBooleanString2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::RetellAI.UtteranceTranscriptionError>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.UtteranceTranscriptionError))]
@@ -932,6 +1033,26 @@ namespace RetellAI
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CallTransport), TypeInfoPropertyName = "CallTransport2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.IceServer))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.OneOf<string, global::System.Collections.Generic.IList<string>>), TypeInfoPropertyName = "OneOfStringIListString2")]
+    internal sealed partial class SourceGenerationContextChunk1 : global::System.Text.Json.Serialization.JsonSerializerContext
+    {
+    }
+
+    /// <summary>
+    ///
+    /// </summary>
+    [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
+        DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
+    )]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.NullableLLMModel), TypeInfoPropertyName = "NullableLLMModel_RetellAI_NullableLLMModel")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<double?>), TypeInfoPropertyName = "IListDouble_System_Collections_Generic_IList_double")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<double>), TypeInfoPropertyName = "IListDouble_System_Collections_Generic_IList_double_3")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.NullableBackupModelChoice), TypeInfoPropertyName = "NullableBackupModelChoice_RetellAI_NullableBackupModelChoice")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.NullableS2SModel), TypeInfoPropertyName = "NullableS2SModel_RetellAI_NullableS2SModel")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.LLMModel?), TypeInfoPropertyName = "NullableLLMModel_RetellAI_LLMModel")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.BackupModelChoice?), TypeInfoPropertyName = "NullableBackupModelChoice_RetellAI_BackupModelChoice")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.S2SModel?), TypeInfoPropertyName = "NullableS2SModel_RetellAI_S2SModel")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<double?>), TypeInfoPropertyName = "ListDouble_System_Collections_Generic_List_double")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<double>), TypeInfoPropertyName = "ListDouble_System_Collections_Generic_List_double_3")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ListenLiveCallResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ListenLiveCallResponseTransport), TypeInfoPropertyName = "ListenLiveCallResponseTransport2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::RetellAI.IceServer>))]
@@ -1033,26 +1154,6 @@ namespace RetellAI
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::RetellAI.ConductorFormStep>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ContactTag))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.Contact))]
-    internal sealed partial class SourceGenerationContextChunk1 : global::System.Text.Json.Serialization.JsonSerializerContext
-    {
-    }
-
-    /// <summary>
-    ///
-    /// </summary>
-    [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
-        DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
-    )]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.NullableLLMModel), TypeInfoPropertyName = "NullableLLMModel_RetellAI_NullableLLMModel")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<double?>), TypeInfoPropertyName = "IListDouble_System_Collections_Generic_IList_double")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<double>), TypeInfoPropertyName = "IListDouble_System_Collections_Generic_IList_double_3")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.NullableBackupModelChoice), TypeInfoPropertyName = "NullableBackupModelChoice_RetellAI_NullableBackupModelChoice")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.NullableS2SModel), TypeInfoPropertyName = "NullableS2SModel_RetellAI_NullableS2SModel")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.LLMModel?), TypeInfoPropertyName = "NullableLLMModel_RetellAI_LLMModel")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.BackupModelChoice?), TypeInfoPropertyName = "NullableBackupModelChoice_RetellAI_BackupModelChoice")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.S2SModel?), TypeInfoPropertyName = "NullableS2SModel_RetellAI_S2SModel")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<double?>), TypeInfoPropertyName = "ListDouble_System_Collections_Generic_List_double")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<double>), TypeInfoPropertyName = "ListDouble_System_Collections_Generic_List_double_3")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::RetellAI.ContactTag>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ContactListResponse), TypeInfoPropertyName = "ContactListResponse2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ContactListResponseVariant2))]
@@ -1185,6 +1286,35 @@ namespace RetellAI
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CreateBatchCallRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::RetellAI.BatchCallTask>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CreateBatchTestRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CreateCampaignRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CreateCampaignRequestCampaignType), TypeInfoPropertyName = "CreateCampaignRequestCampaignType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CreateCampaignRequestDraftStep), TypeInfoPropertyName = "CreateCampaignRequestDraftStep2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CreateCampaignRequestScheduleType), TypeInfoPropertyName = "CreateCampaignRequestScheduleType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CreateCampaignRequestVariant2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CreateCampaignRequestVariant2ScheduleType), TypeInfoPropertyName = "CreateCampaignRequestVariant2ScheduleType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CreateCampaignRequestVariant3))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CreateCampaignRequestVariant3ScheduleType), TypeInfoPropertyName = "CreateCampaignRequestVariant3ScheduleType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.DuplicateCampaignRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.DuplicateCampaignRequestMode), TypeInfoPropertyName = "DuplicateCampaignRequestMode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.LaunchCampaignRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.LaunchCampaignRequestScheduleType), TypeInfoPropertyName = "LaunchCampaignRequestScheduleType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.LaunchCampaignRequestEnum))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.LaunchCampaignRequestEnumScheduleType), TypeInfoPropertyName = "LaunchCampaignRequestEnumScheduleType2_3")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.LaunchCampaignRequestEnum2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.LaunchCampaignRequestEnumScheduleType2), TypeInfoPropertyName = "LaunchCampaignRequestEnumScheduleType22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.PurchaseCampaignNumbersRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.PurchaseCampaignNumbersRequestNumberProvider), TypeInfoPropertyName = "PurchaseCampaignNumbersRequestNumberProvider2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.UploadAndLaunchCampaignRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.UploadAndLaunchCampaignRequestCampaign))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.UploadAndLaunchCampaignRequestCampaignScheduleType), TypeInfoPropertyName = "UploadAndLaunchCampaignRequestCampaignScheduleType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.UploadAndLaunchCampaignRequestCampaignEnum))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.UploadAndLaunchCampaignRequestCampaignEnumScheduleType), TypeInfoPropertyName = "UploadAndLaunchCampaignRequestCampaignEnumScheduleType2_3")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.UploadAndLaunchCampaignRequestCampaignEnum2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.UploadAndLaunchCampaignRequestCampaignEnumScheduleType2), TypeInfoPropertyName = "UploadAndLaunchCampaignRequestCampaignEnumScheduleType22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ListCampaignsRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ListCampaignsRequestSortOrder), TypeInfoPropertyName = "ListCampaignsRequestSortOrder2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.UpdateCampaignRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.UpdateCampaignRequestDraftStep), TypeInfoPropertyName = "UpdateCampaignRequestDraftStep2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AllOf<global::RetellAI.TestCaseDefinitionInput, object>), TypeInfoPropertyName = "AllOfTestCaseDefinitionInputObject2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AllOf<global::RetellAI.ChatAgentRequest, object>), TypeInfoPropertyName = "AllOfChatAgentRequestObject2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AgentPlaygroundCompletionRequest))]
@@ -1258,6 +1388,119 @@ namespace RetellAI
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CreateBatchCallResponseStatus), TypeInfoPropertyName = "CreateBatchCallResponseStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CreateBatchTestResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CreateBatchTestResponseStatus), TypeInfoPropertyName = "CreateBatchTestResponseStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CreateCampaignResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CreateCampaignResponseStatus), TypeInfoPropertyName = "CreateCampaignResponseStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.DuplicateCampaignResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.DuplicateCampaignResponseStatus), TypeInfoPropertyName = "DuplicateCampaignResponseStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.GetCampaignResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.GetCampaignResponseStatus), TypeInfoPropertyName = "GetCampaignResponseStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.GetCampaignContactResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.GetCampaignContactResponseStatus), TypeInfoPropertyName = "GetCampaignContactResponseStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ListCampaignContactsResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ListCampaignContactsResponseStatus), TypeInfoPropertyName = "ListCampaignContactsResponseStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.StopCampaignContactResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.StopCampaignContactResponseStage), TypeInfoPropertyName = "StopCampaignContactResponseStage2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.StopCampaignContactResponse2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.StopCampaignContactResponseStatus), TypeInfoPropertyName = "StopCampaignContactResponseStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.StopCampaignContactResponse3))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.StopCampaignContactResponse4))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.StopCampaignContactResponse5))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.StopCampaignContactResponse6))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.StopCampaignContactResponse7))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.LaunchCampaignResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.LaunchCampaignResponse2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.LaunchCampaignResponseStatus), TypeInfoPropertyName = "LaunchCampaignResponseStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.LaunchCampaignResponse3))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.LaunchCampaignResponse4))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.LaunchCampaignResponse5))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.LaunchCampaignResponse6))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.LaunchCampaignResponse7))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.LaunchCampaignResponse8))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.LaunchCampaignResponse9))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.LaunchCampaignResponse10))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ValidateCampaignResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ValidateCampaignResponse2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ValidateCampaignResponseStatus), TypeInfoPropertyName = "ValidateCampaignResponseStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ValidateCampaignResponse3))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ValidateCampaignResponse4))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ValidateCampaignResponse5))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ValidateCampaignResponse6))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ValidateCampaignResponse7))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ValidateCampaignResponse8))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AllOf<global::RetellAI.CampaignResponse, global::RetellAI.PurchaseCampaignNumbersResponse2>), TypeInfoPropertyName = "AllOfCampaignResponsePurchaseCampaignNumbersResponse22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.PurchaseCampaignNumbersResponse2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, global::System.Collections.Generic.Dictionary<string, global::System.Collections.Generic.IList<string>>>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, global::System.Collections.Generic.IList<string>>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.PurchaseCampaignNumbersResponse3))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.PurchaseCampaignNumbersResponseStatus), TypeInfoPropertyName = "PurchaseCampaignNumbersResponseStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.PurchaseCampaignNumbersResponse4))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.PurchaseCampaignNumbersResponse5))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.PurchaseCampaignNumbersResponse6))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.PurchaseCampaignNumbersResponse7))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.PurchaseCampaignNumbersResponse8))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.PurchaseCampaignNumbersResponse9))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.PurchaseCampaignNumbersResponse10))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.PurchaseCampaignNumbersResponse11))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.UploadAndLaunchCampaignResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.UploadAndLaunchCampaignResponseStatus), TypeInfoPropertyName = "UploadAndLaunchCampaignResponseStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.PauseCampaignResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.PauseCampaignResponseStatus), TypeInfoPropertyName = "PauseCampaignResponseStatus2_3")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.PauseCampaignResponse2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.PauseCampaignResponseStatus2), TypeInfoPropertyName = "PauseCampaignResponseStatus22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.PauseCampaignResponse3))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.PauseCampaignResponseStatus3), TypeInfoPropertyName = "PauseCampaignResponseStatus32")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.PauseCampaignResponse4))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.PauseCampaignResponseStatus4), TypeInfoPropertyName = "PauseCampaignResponseStatus42")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.PauseCampaignResponse5))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.PauseCampaignResponseStatus5), TypeInfoPropertyName = "PauseCampaignResponseStatus52")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.PauseCampaignResponse6))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.PauseCampaignResponseStatus6), TypeInfoPropertyName = "PauseCampaignResponseStatus62")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.PauseCampaignResponse7))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.PauseCampaignResponseStatus7), TypeInfoPropertyName = "PauseCampaignResponseStatus72")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ResumeCampaignResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ResumeCampaignResponseStatus), TypeInfoPropertyName = "ResumeCampaignResponseStatus2_3")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ResumeCampaignResponse2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ResumeCampaignResponseStatus2), TypeInfoPropertyName = "ResumeCampaignResponseStatus22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ResumeCampaignResponse3))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ResumeCampaignResponseStatus3), TypeInfoPropertyName = "ResumeCampaignResponseStatus32")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ResumeCampaignResponse4))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ResumeCampaignResponseStatus4), TypeInfoPropertyName = "ResumeCampaignResponseStatus42")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ResumeCampaignResponse5))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ResumeCampaignResponseStatus5), TypeInfoPropertyName = "ResumeCampaignResponseStatus52")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ResumeCampaignResponse6))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ResumeCampaignResponseStatus6), TypeInfoPropertyName = "ResumeCampaignResponseStatus62")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ResumeCampaignResponse7))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ResumeCampaignResponseStatus7), TypeInfoPropertyName = "ResumeCampaignResponseStatus72")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ResumeCampaignResponse8))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ResumeCampaignResponseStatus8), TypeInfoPropertyName = "ResumeCampaignResponseStatus82")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ResumeCampaignResponse9))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ResumeCampaignResponseStatus9), TypeInfoPropertyName = "ResumeCampaignResponseStatus92")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.StopCampaignResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.StopCampaignResponseStatus), TypeInfoPropertyName = "StopCampaignResponseStatus2_3")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.StopCampaignResponse2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.StopCampaignResponseStatus2), TypeInfoPropertyName = "StopCampaignResponseStatus22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.StopCampaignResponse3))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.StopCampaignResponseStatus3), TypeInfoPropertyName = "StopCampaignResponseStatus32")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.StopCampaignResponse4))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.StopCampaignResponseStatus4), TypeInfoPropertyName = "StopCampaignResponseStatus42")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.StopCampaignResponse5))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.StopCampaignResponseStatus5), TypeInfoPropertyName = "StopCampaignResponseStatus52")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.StopCampaignResponse6))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.StopCampaignResponseStatus6), TypeInfoPropertyName = "StopCampaignResponseStatus62")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.StopCampaignResponse7))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.StopCampaignResponseStatus7), TypeInfoPropertyName = "StopCampaignResponseStatus72")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AllOf<global::RetellAI.PaginatedResponseBase, global::RetellAI.ListCampaignsResponse2>), TypeInfoPropertyName = "AllOfPaginatedResponseBaseListCampaignsResponse22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ListCampaignsResponse2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::RetellAI.CampaignResponse>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ListCampaignsResponse3))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ListCampaignsResponseStatus), TypeInfoPropertyName = "ListCampaignsResponseStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ListCampaignsResponse4))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ListCampaignsResponse5))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ListCampaignsResponse6))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.UpdateCampaignResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.UpdateCampaignResponseStatus), TypeInfoPropertyName = "UpdateCampaignResponseStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.DeleteCampaignResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.DeleteCampaignResponseStatus), TypeInfoPropertyName = "DeleteCampaignResponseStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CreateTestCaseDefinitionResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CreateTestCaseDefinitionResponseStatus), TypeInfoPropertyName = "CreateTestCaseDefinitionResponseStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.DeleteTestCaseDefinitionResponse))]
@@ -1300,6 +1543,26 @@ namespace RetellAI
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AgentPlaygroundCompletionResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AgentPlaygroundCompletionResponse2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AgentPlaygroundCompletionResponseStatus), TypeInfoPropertyName = "AgentPlaygroundCompletionResponseStatus2")]
+    internal sealed partial class SourceGenerationContextChunk2 : global::System.Text.Json.Serialization.JsonSerializerContext
+    {
+    }
+
+    /// <summary>
+    ///
+    /// </summary>
+    [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
+        DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
+    )]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.NullableLLMModel), TypeInfoPropertyName = "NullableLLMModel_RetellAI_NullableLLMModel")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<double?>), TypeInfoPropertyName = "IListDouble_System_Collections_Generic_IList_double")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<double>), TypeInfoPropertyName = "IListDouble_System_Collections_Generic_IList_double_3")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.NullableBackupModelChoice), TypeInfoPropertyName = "NullableBackupModelChoice_RetellAI_NullableBackupModelChoice")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.NullableS2SModel), TypeInfoPropertyName = "NullableS2SModel_RetellAI_NullableS2SModel")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.LLMModel?), TypeInfoPropertyName = "NullableLLMModel_RetellAI_LLMModel")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.BackupModelChoice?), TypeInfoPropertyName = "NullableBackupModelChoice_RetellAI_BackupModelChoice")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.S2SModel?), TypeInfoPropertyName = "NullableS2SModel_RetellAI_S2SModel")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<double?>), TypeInfoPropertyName = "ListDouble_System_Collections_Generic_List_double")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<double>), TypeInfoPropertyName = "ListDouble_System_Collections_Generic_List_double_3")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AgentPlaygroundCompletionResponse3))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AgentPlaygroundCompletionResponse4))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AgentPlaygroundCompletionResponse5))]
@@ -1543,26 +1806,6 @@ namespace RetellAI
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ListCallsResponse5))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ListCallsResponse6))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AllOf<global::RetellAI.PaginatedResponseBase, global::RetellAI.ListExportRequestsResponse2>), TypeInfoPropertyName = "AllOfPaginatedResponseBaseListExportRequestsResponse22")]
-    internal sealed partial class SourceGenerationContextChunk2 : global::System.Text.Json.Serialization.JsonSerializerContext
-    {
-    }
-
-    /// <summary>
-    ///
-    /// </summary>
-    [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
-        DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
-    )]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.NullableLLMModel), TypeInfoPropertyName = "NullableLLMModel_RetellAI_NullableLLMModel")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<double?>), TypeInfoPropertyName = "IListDouble_System_Collections_Generic_IList_double")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<double>), TypeInfoPropertyName = "IListDouble_System_Collections_Generic_IList_double_3")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.NullableBackupModelChoice), TypeInfoPropertyName = "NullableBackupModelChoice_RetellAI_NullableBackupModelChoice")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.NullableS2SModel), TypeInfoPropertyName = "NullableS2SModel_RetellAI_NullableS2SModel")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.LLMModel?), TypeInfoPropertyName = "NullableLLMModel_RetellAI_LLMModel")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.BackupModelChoice?), TypeInfoPropertyName = "NullableBackupModelChoice_RetellAI_BackupModelChoice")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.S2SModel?), TypeInfoPropertyName = "NullableS2SModel_RetellAI_S2SModel")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<double?>), TypeInfoPropertyName = "ListDouble_System_Collections_Generic_List_double")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<double>), TypeInfoPropertyName = "ListDouble_System_Collections_Generic_List_double_3")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ListExportRequestsResponse2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::RetellAI.ListExportRequestsResponseItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ListExportRequestsResponseItem))]
@@ -1596,8 +1839,6 @@ namespace RetellAI
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.UploadContactImportFileResponse5))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CreateContactImportResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CreateContactImportResponseStatus), TypeInfoPropertyName = "CreateContactImportResponseStatus2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.GetContactImportResponse))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.GetContactImportResponseStatus), TypeInfoPropertyName = "GetContactImportResponseStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.GetContactResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.GetContactResponseStatus), TypeInfoPropertyName = "GetContactResponseStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.GetContactByPhoneResponse))]
@@ -1673,11 +1914,31 @@ namespace RetellAI
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.GetCrmSchemaResponse6))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.GetCrmSchemaResponse7))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.PrivacyScope?), TypeInfoPropertyName = "NullablePrivacyScope2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignSequenceAgentBindingType?), TypeInfoPropertyName = "NullableCampaignSequenceAgentBindingType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.OneOf<string, int?>?), TypeInfoPropertyName = "NullableOneOfStringInt322")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(int?))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(double?))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.VoicemailAction?), TypeInfoPropertyName = "NullableVoicemailAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.OneOf<string, double?, bool?>?), TypeInfoPropertyName = "NullableOneOfStringDoubleBoolean2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(bool?))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignSequencePromptConditionType?), TypeInfoPropertyName = "NullableCampaignSequencePromptConditionType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignSequenceTransitionCondition?), TypeInfoPropertyName = "NullableCampaignSequenceTransitionCondition2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignSequenceElseOutcome?), TypeInfoPropertyName = "NullableCampaignSequenceElseOutcome2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignSequenceElseOutcomeVariant2TransitionConditionType?), TypeInfoPropertyName = "NullableCampaignSequenceElseOutcomeVariant2TransitionConditionType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignSequenceElseOutcomeVariant2TransitionConditionPrompt?), TypeInfoPropertyName = "NullableCampaignSequenceElseOutcomeVariant2TransitionConditionPrompt2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignSequenceNodeNodeType?), TypeInfoPropertyName = "NullableCampaignSequenceNodeNodeType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignSequenceNodeUpdate?), TypeInfoPropertyName = "NullableCampaignSequenceNodeUpdate2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignSequenceTimezoneSource?), TypeInfoPropertyName = "NullableCampaignSequenceTimezoneSource2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignSequenceTimezoneSourceVariant1Type?), TypeInfoPropertyName = "NullableCampaignSequenceTimezoneSourceVariant1Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignSequenceTimezoneSourceVariant2Type?), TypeInfoPropertyName = "NullableCampaignSequenceTimezoneSourceVariant2Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignSequenceTimezoneSourceVariant3Type?), TypeInfoPropertyName = "NullableCampaignSequenceTimezoneSourceVariant3Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignSequenceHolidayExclusionType?), TypeInfoPropertyName = "NullableCampaignSequenceHolidayExclusionType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.DateTime?))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.DayOfWeek?), TypeInfoPropertyName = "NullableDayOfWeek2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.OneOf<global::RetellAI.CampaignSequenceHolidayExclusion, object>?), TypeInfoPropertyName = "NullableOneOfCampaignSequenceHolidayExclusionObject2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AlertMetricType?), TypeInfoPropertyName = "NullableAlertMetricType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AsrProvider?), TypeInfoPropertyName = "NullableAsrProvider2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AsrModel?), TypeInfoPropertyName = "NullableAsrModel2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(int?))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(bool?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AllOf<global::RetellAI.EnumFilter, object>?), TypeInfoPropertyName = "NullableAllOfEnumFilterObject2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AllOf<global::RetellAI.EnumFilter, global::RetellAI.AlertFilterDisconnectionReason>?), TypeInfoPropertyName = "NullableAllOfEnumFilterAlertFilterDisconnectionReason2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.DisconnectionReason?), TypeInfoPropertyName = "NullableDisconnectionReason2")]
@@ -1687,7 +1948,6 @@ namespace RetellAI
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AlertFilterStatusCodeValueItem?), TypeInfoPropertyName = "NullableAlertFilterStatusCodeValueItem2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AlertFilterErrorCodeItem?), TypeInfoPropertyName = "NullableAlertFilterErrorCodeItem2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AlertIncidentResponseThresholdType?), TypeInfoPropertyName = "NullableAlertIncidentResponseThresholdType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(double?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AlertIncidentResponseComparator?), TypeInfoPropertyName = "NullableAlertIncidentResponseComparator2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AlertIncidentResponseFrequency?), TypeInfoPropertyName = "NullableAlertIncidentResponseFrequency2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AlertIncidentResponseWindow?), TypeInfoPropertyName = "NullableAlertIncidentResponseWindow2")]
@@ -1711,7 +1971,6 @@ namespace RetellAI
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AgentRequestWebhookEvent?), TypeInfoPropertyName = "NullableAgentRequestWebhookEvent2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AgentRequestDataStorageSetting?), TypeInfoPropertyName = "NullableAgentRequestDataStorageSetting2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AgentRequestPronunciationDictionaryItemAlphabet?), TypeInfoPropertyName = "NullableAgentRequestPronunciationDictionaryItemAlphabet2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.VoicemailAction?), TypeInfoPropertyName = "NullableVoicemailAction2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.PostCallAnalysisData?), TypeInfoPropertyName = "NullablePostCallAnalysisData2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.NullableLLMModel?), TypeInfoPropertyName = "NullableNullableLLMModel2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AgentRequestSttMode?), TypeInfoPropertyName = "NullableAgentRequestSttMode2")]
@@ -1735,6 +1994,30 @@ namespace RetellAI
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AgentSwapToolExecutionMessageType?), TypeInfoPropertyName = "NullableAgentSwapToolExecutionMessageType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AnalysisData?), TypeInfoPropertyName = "NullableAnalysisData2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.PostChatAnalysisData?), TypeInfoPropertyName = "NullablePostChatAnalysisData2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.OneOf<global::RetellAI.StringFilter, global::RetellAI.PresentFilter>?), TypeInfoPropertyName = "NullableOneOfStringFilterPresentFilter2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.OneOf<global::RetellAI.NumberFilter, global::RetellAI.RangeFilter>?), TypeInfoPropertyName = "NullableOneOfNumberFilterRangeFilter2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignNumberConfigNumberRotationMode?), TypeInfoPropertyName = "NullableCampaignNumberConfigNumberRotationMode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignContactStage?), TypeInfoPropertyName = "NullableCampaignContactStage2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignContactFailedReason?), TypeInfoPropertyName = "NullableCampaignContactFailedReason2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignContactCallRecordType?), TypeInfoPropertyName = "NullableCampaignContactCallRecordType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignContactCallRecordCallStatus?), TypeInfoPropertyName = "NullableCampaignContactCallRecordCallStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignContactChatRecordType?), TypeInfoPropertyName = "NullableCampaignContactChatRecordType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignContactChatRecordChatStatus?), TypeInfoPropertyName = "NullableCampaignContactChatRecordChatStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignContactConversationRecord?), TypeInfoPropertyName = "NullableCampaignContactConversationRecord2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignContactConversationRecordDiscriminatorType?), TypeInfoPropertyName = "NullableCampaignContactConversationRecordDiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignContactDetail?), TypeInfoPropertyName = "NullableCampaignContactDetail2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AllOf<global::RetellAI.EnumFilter, global::RetellAI.CampaignContactFilterStage>?), TypeInfoPropertyName = "NullableAllOfEnumFilterCampaignContactFilterStage2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AllOf<global::RetellAI.EnumFilter, global::RetellAI.CampaignContactFilterFailedReason>?), TypeInfoPropertyName = "NullableAllOfEnumFilterCampaignContactFilterFailedReason2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AllOf<global::RetellAI.EnumFilter, global::RetellAI.CampaignContactExclusionFilterContactId>?), TypeInfoPropertyName = "NullableAllOfEnumFilterCampaignContactExclusionFilterContactId2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignContactSourceType?), TypeInfoPropertyName = "NullableCampaignContactSourceType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AllOf<global::RetellAI.EnumFilter, global::RetellAI.CampaignFilterStatus>?), TypeInfoPropertyName = "NullableAllOfEnumFilterCampaignFilterStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignFilterStatusValueItem?), TypeInfoPropertyName = "NullableCampaignFilterStatusValueItem2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ListCampaignContactsRequestSortOrder?), TypeInfoPropertyName = "NullableListCampaignContactsRequestSortOrder2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignContactListResponse?), TypeInfoPropertyName = "NullableCampaignContactListResponse2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignResponseCampaignType?), TypeInfoPropertyName = "NullableCampaignResponseCampaignType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignResponseStatus?), TypeInfoPropertyName = "NullableCampaignResponseStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignResponseDraftStep?), TypeInfoPropertyName = "NullableCampaignResponseDraftStep2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CampaignWithSequenceResponse?), TypeInfoPropertyName = "NullableCampaignWithSequenceResponse2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.BooleanAnalysisDataType?), TypeInfoPropertyName = "NullableBooleanAnalysisDataType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.BranchNode?), TypeInfoPropertyName = "NullableBranchNode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.BranchNodeVariant2Type?), TypeInfoPropertyName = "NullableBranchNodeVariant2Type2")]
@@ -1744,7 +2027,6 @@ namespace RetellAI
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.BridgeTransferToolType?), TypeInfoPropertyName = "NullableBridgeTransferToolType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.BridgeTransferToolExecutionMessageType?), TypeInfoPropertyName = "NullableBridgeTransferToolExecutionMessageType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CallAnalysisUserSentiment?), TypeInfoPropertyName = "NullableCallAnalysisUserSentiment2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.DayOfWeek?), TypeInfoPropertyName = "NullableDayOfWeek2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CancelTransferNode?), TypeInfoPropertyName = "NullableCancelTransferNode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CancelTransferNodeVariant2Type?), TypeInfoPropertyName = "NullableCancelTransferNodeVariant2Type2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CancelTransferToolType?), TypeInfoPropertyName = "NullableCancelTransferToolType2")]
@@ -1756,7 +2038,6 @@ namespace RetellAI
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ChatAnalysisUserSentiment?), TypeInfoPropertyName = "NullableChatAnalysisUserSentiment2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ChatResponseChatStatus?), TypeInfoPropertyName = "NullableChatResponseChatStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ChatResponseChatType?), TypeInfoPropertyName = "NullableChatResponseChatType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.OneOf<string, double?, bool?>?), TypeInfoPropertyName = "NullableOneOfStringDoubleBoolean2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.MessageOrToolCall?), TypeInfoPropertyName = "NullableMessageOrToolCall2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.V3ChatResponse?), TypeInfoPropertyName = "NullableV3ChatResponse2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.V3ListChatsRequestSortOrder?), TypeInfoPropertyName = "NullableV3ListChatsRequestSortOrder2")]
@@ -1765,7 +2046,6 @@ namespace RetellAI
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AllOf<global::RetellAI.NumberFilter, global::RetellAI.CohortFilterStartTimestampVariant1>?), TypeInfoPropertyName = "NullableAllOfNumberFilterCohortFilterStartTimestampVariant12")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CohortFilterStartTimestampVariant1Op?), TypeInfoPropertyName = "NullableCohortFilterStartTimestampVariant1Op2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AllOf<global::RetellAI.EnumFilter, global::RetellAI.CohortFilterDisconnectionReason>?), TypeInfoPropertyName = "NullableAllOfEnumFilterCohortFilterDisconnectionReason2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.OneOf<global::RetellAI.NumberFilter, global::RetellAI.RangeFilter>?), TypeInfoPropertyName = "NullableOneOfNumberFilterRangeFilter2")]
     #pragma warning disable CS0618 // This registration names a deprecated API model.
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CohortFilterCallDurationFilterOp?), TypeInfoPropertyName = "NullableCohortFilterCallDurationFilterOp2")]
     #pragma warning restore CS0618
@@ -1775,6 +2055,26 @@ namespace RetellAI
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ComponentNode?), TypeInfoPropertyName = "NullableComponentNode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ComponentNodeVariant2Type?), TypeInfoPropertyName = "NullableComponentNodeVariant2Type2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ComponentNodeVariant2ComponentType?), TypeInfoPropertyName = "NullableComponentNodeVariant2ComponentType2")]
+    internal sealed partial class SourceGenerationContextChunk3 : global::System.Text.Json.Serialization.JsonSerializerContext
+    {
+    }
+
+    /// <summary>
+    ///
+    /// </summary>
+    [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
+        DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
+    )]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.NullableLLMModel), TypeInfoPropertyName = "NullableLLMModel_RetellAI_NullableLLMModel")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<double?>), TypeInfoPropertyName = "IListDouble_System_Collections_Generic_IList_double")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<double>), TypeInfoPropertyName = "IListDouble_System_Collections_Generic_IList_double_3")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.NullableBackupModelChoice), TypeInfoPropertyName = "NullableBackupModelChoice_RetellAI_NullableBackupModelChoice")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.NullableS2SModel), TypeInfoPropertyName = "NullableS2SModel_RetellAI_NullableS2SModel")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.LLMModel?), TypeInfoPropertyName = "NullableLLMModel_RetellAI_LLMModel")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.BackupModelChoice?), TypeInfoPropertyName = "NullableBackupModelChoice_RetellAI_BackupModelChoice")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.S2SModel?), TypeInfoPropertyName = "NullableS2SModel_RetellAI_S2SModel")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<double?>), TypeInfoPropertyName = "ListDouble_System_Collections_Generic_List_double")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<double>), TypeInfoPropertyName = "ListDouble_System_Collections_Generic_List_double_3")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ConversationFlowComponentResponse?), TypeInfoPropertyName = "NullableConversationFlowComponentResponse2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CreateConversationFlowComponentRequest?), TypeInfoPropertyName = "NullableCreateConversationFlowComponentRequest2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.NodeTool?), TypeInfoPropertyName = "NullableNodeTool2")]
@@ -1855,7 +2155,6 @@ namespace RetellAI
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AllOf<global::RetellAI.EnumFilter, global::RetellAI.ChatFilterDisconnectionReason>?), TypeInfoPropertyName = "NullableAllOfEnumFilterChatFilterDisconnectionReason2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AllOf<global::RetellAI.EnumFilter, global::RetellAI.ChatFilterUserSentiment>?), TypeInfoPropertyName = "NullableAllOfEnumFilterChatFilterUserSentiment2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ChatFilterUserSentimentValueItem?), TypeInfoPropertyName = "NullableChatFilterUserSentimentValueItem2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.OneOf<global::RetellAI.StringFilter, global::RetellAI.PresentFilter>?), TypeInfoPropertyName = "NullableOneOfStringFilterPresentFilter2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ListContactsRequestSortOrder?), TypeInfoPropertyName = "NullableListContactsRequestSortOrder2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ElseEdgeVariant2TransitionConditionType?), TypeInfoPropertyName = "NullableElseEdgeVariant2TransitionConditionType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ElseEdgeVariant2TransitionConditionPrompt?), TypeInfoPropertyName = "NullableElseEdgeVariant2TransitionConditionPrompt2")]
@@ -2059,26 +2358,6 @@ namespace RetellAI
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ToolCallResultMessageBaseRole?), TypeInfoPropertyName = "NullableToolCallResultMessageBaseRole2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ToolCallResultUtteranceRole?), TypeInfoPropertyName = "NullableToolCallResultUtteranceRole2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ToolParameterType?), TypeInfoPropertyName = "NullableToolParameterType2")]
-    internal sealed partial class SourceGenerationContextChunk3 : global::System.Text.Json.Serialization.JsonSerializerContext
-    {
-    }
-
-    /// <summary>
-    ///
-    /// </summary>
-    [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
-        DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
-    )]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.NullableLLMModel), TypeInfoPropertyName = "NullableLLMModel_RetellAI_NullableLLMModel")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<double?>), TypeInfoPropertyName = "IListDouble_System_Collections_Generic_IList_double")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<double>), TypeInfoPropertyName = "IListDouble_System_Collections_Generic_IList_double_3")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.NullableBackupModelChoice), TypeInfoPropertyName = "NullableBackupModelChoice_RetellAI_NullableBackupModelChoice")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.NullableS2SModel), TypeInfoPropertyName = "NullableS2SModel_RetellAI_NullableS2SModel")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.LLMModel?), TypeInfoPropertyName = "NullableLLMModel_RetellAI_LLMModel")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.BackupModelChoice?), TypeInfoPropertyName = "NullableBackupModelChoice_RetellAI_BackupModelChoice")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.S2SModel?), TypeInfoPropertyName = "NullableS2SModel_RetellAI_S2SModel")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<double?>), TypeInfoPropertyName = "ListDouble_System_Collections_Generic_List_double")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<double>), TypeInfoPropertyName = "ListDouble_System_Collections_Generic_List_double_3")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.EscalationDestinationType?), TypeInfoPropertyName = "NullableEscalationDestinationType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.EscalationDestinationDestinationMethod?), TypeInfoPropertyName = "NullableEscalationDestinationDestinationMethod2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.EscalateChatToolType?), TypeInfoPropertyName = "NullableEscalateChatToolType2")]
@@ -2232,6 +2511,21 @@ namespace RetellAI
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ChartUpdate?), TypeInfoPropertyName = "NullableChartUpdate2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.OneOf<global::RetellAI.ChartUpdate?, object>?), TypeInfoPropertyName = "NullableOneOfChartUpdateObject2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AllOf<global::RetellAI.AgentRequest, global::RetellAI.CreateAgentRequest2>?), TypeInfoPropertyName = "NullableAllOfAgentRequestCreateAgentRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CreateCampaignRequestCampaignType?), TypeInfoPropertyName = "NullableCreateCampaignRequestCampaignType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CreateCampaignRequestDraftStep?), TypeInfoPropertyName = "NullableCreateCampaignRequestDraftStep2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CreateCampaignRequestScheduleType?), TypeInfoPropertyName = "NullableCreateCampaignRequestScheduleType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CreateCampaignRequestVariant2ScheduleType?), TypeInfoPropertyName = "NullableCreateCampaignRequestVariant2ScheduleType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CreateCampaignRequestVariant3ScheduleType?), TypeInfoPropertyName = "NullableCreateCampaignRequestVariant3ScheduleType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.DuplicateCampaignRequestMode?), TypeInfoPropertyName = "NullableDuplicateCampaignRequestMode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.LaunchCampaignRequestScheduleType?), TypeInfoPropertyName = "NullableLaunchCampaignRequestScheduleType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.LaunchCampaignRequestEnumScheduleType?), TypeInfoPropertyName = "NullableLaunchCampaignRequestEnumScheduleType2_3")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.LaunchCampaignRequestEnumScheduleType2?), TypeInfoPropertyName = "NullableLaunchCampaignRequestEnumScheduleType22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.PurchaseCampaignNumbersRequestNumberProvider?), TypeInfoPropertyName = "NullablePurchaseCampaignNumbersRequestNumberProvider2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.UploadAndLaunchCampaignRequestCampaignScheduleType?), TypeInfoPropertyName = "NullableUploadAndLaunchCampaignRequestCampaignScheduleType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.UploadAndLaunchCampaignRequestCampaignEnumScheduleType?), TypeInfoPropertyName = "NullableUploadAndLaunchCampaignRequestCampaignEnumScheduleType2_3")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.UploadAndLaunchCampaignRequestCampaignEnumScheduleType2?), TypeInfoPropertyName = "NullableUploadAndLaunchCampaignRequestCampaignEnumScheduleType22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ListCampaignsRequestSortOrder?), TypeInfoPropertyName = "NullableListCampaignsRequestSortOrder2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.UpdateCampaignRequestDraftStep?), TypeInfoPropertyName = "NullableUpdateCampaignRequestDraftStep2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AllOf<global::RetellAI.TestCaseDefinitionInput, object>?), TypeInfoPropertyName = "NullableAllOfTestCaseDefinitionInputObject2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AllOf<global::RetellAI.ChatAgentRequest, object>?), TypeInfoPropertyName = "NullableAllOfChatAgentRequestObject2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CreatePhoneNumberRequestNumberProvider?), TypeInfoPropertyName = "NullableCreatePhoneNumberRequestNumberProvider2")]
@@ -2263,6 +2557,65 @@ namespace RetellAI
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CreateAgentResponseStatus?), TypeInfoPropertyName = "NullableCreateAgentResponseStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CreateBatchCallResponseStatus?), TypeInfoPropertyName = "NullableCreateBatchCallResponseStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CreateBatchTestResponseStatus?), TypeInfoPropertyName = "NullableCreateBatchTestResponseStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CreateCampaignResponseStatus?), TypeInfoPropertyName = "NullableCreateCampaignResponseStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.DuplicateCampaignResponseStatus?), TypeInfoPropertyName = "NullableDuplicateCampaignResponseStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.GetCampaignResponseStatus?), TypeInfoPropertyName = "NullableGetCampaignResponseStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.GetCampaignContactResponseStatus?), TypeInfoPropertyName = "NullableGetCampaignContactResponseStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ListCampaignContactsResponseStatus?), TypeInfoPropertyName = "NullableListCampaignContactsResponseStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.StopCampaignContactResponseStage?), TypeInfoPropertyName = "NullableStopCampaignContactResponseStage2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.StopCampaignContactResponseStatus?), TypeInfoPropertyName = "NullableStopCampaignContactResponseStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.LaunchCampaignResponseStatus?), TypeInfoPropertyName = "NullableLaunchCampaignResponseStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ValidateCampaignResponseStatus?), TypeInfoPropertyName = "NullableValidateCampaignResponseStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AllOf<global::RetellAI.CampaignResponse, global::RetellAI.PurchaseCampaignNumbersResponse2>?), TypeInfoPropertyName = "NullableAllOfCampaignResponsePurchaseCampaignNumbersResponse22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.PurchaseCampaignNumbersResponseStatus?), TypeInfoPropertyName = "NullablePurchaseCampaignNumbersResponseStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.UploadAndLaunchCampaignResponseStatus?), TypeInfoPropertyName = "NullableUploadAndLaunchCampaignResponseStatus2")]
+    internal sealed partial class SourceGenerationContextChunk4 : global::System.Text.Json.Serialization.JsonSerializerContext
+    {
+    }
+
+    /// <summary>
+    ///
+    /// </summary>
+    [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
+        DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
+    )]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.NullableLLMModel), TypeInfoPropertyName = "NullableLLMModel_RetellAI_NullableLLMModel")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<double?>), TypeInfoPropertyName = "IListDouble_System_Collections_Generic_IList_double")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<double>), TypeInfoPropertyName = "IListDouble_System_Collections_Generic_IList_double_3")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.NullableBackupModelChoice), TypeInfoPropertyName = "NullableBackupModelChoice_RetellAI_NullableBackupModelChoice")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.NullableS2SModel), TypeInfoPropertyName = "NullableS2SModel_RetellAI_NullableS2SModel")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.LLMModel?), TypeInfoPropertyName = "NullableLLMModel_RetellAI_LLMModel")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.BackupModelChoice?), TypeInfoPropertyName = "NullableBackupModelChoice_RetellAI_BackupModelChoice")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.S2SModel?), TypeInfoPropertyName = "NullableS2SModel_RetellAI_S2SModel")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<double?>), TypeInfoPropertyName = "ListDouble_System_Collections_Generic_List_double")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<double>), TypeInfoPropertyName = "ListDouble_System_Collections_Generic_List_double_3")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.PauseCampaignResponseStatus?), TypeInfoPropertyName = "NullablePauseCampaignResponseStatus2_3")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.PauseCampaignResponseStatus2?), TypeInfoPropertyName = "NullablePauseCampaignResponseStatus22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.PauseCampaignResponseStatus3?), TypeInfoPropertyName = "NullablePauseCampaignResponseStatus32")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.PauseCampaignResponseStatus4?), TypeInfoPropertyName = "NullablePauseCampaignResponseStatus42")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.PauseCampaignResponseStatus5?), TypeInfoPropertyName = "NullablePauseCampaignResponseStatus52")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.PauseCampaignResponseStatus6?), TypeInfoPropertyName = "NullablePauseCampaignResponseStatus62")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.PauseCampaignResponseStatus7?), TypeInfoPropertyName = "NullablePauseCampaignResponseStatus72")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ResumeCampaignResponseStatus?), TypeInfoPropertyName = "NullableResumeCampaignResponseStatus2_3")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ResumeCampaignResponseStatus2?), TypeInfoPropertyName = "NullableResumeCampaignResponseStatus22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ResumeCampaignResponseStatus3?), TypeInfoPropertyName = "NullableResumeCampaignResponseStatus32")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ResumeCampaignResponseStatus4?), TypeInfoPropertyName = "NullableResumeCampaignResponseStatus42")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ResumeCampaignResponseStatus5?), TypeInfoPropertyName = "NullableResumeCampaignResponseStatus52")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ResumeCampaignResponseStatus6?), TypeInfoPropertyName = "NullableResumeCampaignResponseStatus62")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ResumeCampaignResponseStatus7?), TypeInfoPropertyName = "NullableResumeCampaignResponseStatus72")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ResumeCampaignResponseStatus8?), TypeInfoPropertyName = "NullableResumeCampaignResponseStatus82")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ResumeCampaignResponseStatus9?), TypeInfoPropertyName = "NullableResumeCampaignResponseStatus92")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.StopCampaignResponseStatus?), TypeInfoPropertyName = "NullableStopCampaignResponseStatus2_3")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.StopCampaignResponseStatus2?), TypeInfoPropertyName = "NullableStopCampaignResponseStatus22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.StopCampaignResponseStatus3?), TypeInfoPropertyName = "NullableStopCampaignResponseStatus32")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.StopCampaignResponseStatus4?), TypeInfoPropertyName = "NullableStopCampaignResponseStatus42")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.StopCampaignResponseStatus5?), TypeInfoPropertyName = "NullableStopCampaignResponseStatus52")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.StopCampaignResponseStatus6?), TypeInfoPropertyName = "NullableStopCampaignResponseStatus62")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.StopCampaignResponseStatus7?), TypeInfoPropertyName = "NullableStopCampaignResponseStatus72")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.AllOf<global::RetellAI.PaginatedResponseBase, global::RetellAI.ListCampaignsResponse2>?), TypeInfoPropertyName = "NullableAllOfPaginatedResponseBaseListCampaignsResponse22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.ListCampaignsResponseStatus?), TypeInfoPropertyName = "NullableListCampaignsResponseStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.UpdateCampaignResponseStatus?), TypeInfoPropertyName = "NullableUpdateCampaignResponseStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.DeleteCampaignResponseStatus?), TypeInfoPropertyName = "NullableDeleteCampaignResponseStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CreateTestCaseDefinitionResponseStatus?), TypeInfoPropertyName = "NullableCreateTestCaseDefinitionResponseStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.DeleteTestCaseDefinitionResponseStatus?), TypeInfoPropertyName = "NullableDeleteTestCaseDefinitionResponseStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.GetTestCaseDefinitionResponseStatus?), TypeInfoPropertyName = "NullableGetTestCaseDefinitionResponseStatus2")]
@@ -2368,7 +2721,6 @@ namespace RetellAI
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CreateContactResponseStatus?), TypeInfoPropertyName = "NullableCreateContactResponseStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.UploadContactImportFileResponseStatus?), TypeInfoPropertyName = "NullableUploadContactImportFileResponseStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.CreateContactImportResponseStatus?), TypeInfoPropertyName = "NullableCreateContactImportResponseStatus2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.GetContactImportResponseStatus?), TypeInfoPropertyName = "NullableGetContactImportResponseStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.GetContactResponseStatus?), TypeInfoPropertyName = "NullableGetContactResponseStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.GetContactByPhoneResponseStatus?), TypeInfoPropertyName = "NullableGetContactByPhoneResponseStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.UpdateContactResponseStatus?), TypeInfoPropertyName = "NullableUpdateContactResponseStatus2")]
@@ -2394,6 +2746,11 @@ namespace RetellAI
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.BackfillContactAnalysisDataResponseStatus?), TypeInfoPropertyName = "NullableBackfillContactAnalysisDataResponseStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.GetBackfillContactJobStatusResponseStatus?), TypeInfoPropertyName = "NullableGetBackfillContactJobStatusResponseStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::RetellAI.GetCrmSchemaResponseStatus?), TypeInfoPropertyName = "NullableGetCrmSchemaResponseStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::RetellAI.CampaignSequenceContactFieldMapping>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::RetellAI.CampaignSequenceAttempt>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::RetellAI.CampaignSequenceOutcome>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::System.DateTime>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::RetellAI.CampaignSequenceContactWindowRule>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::RetellAI.AgentFilter>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::RetellAI.DisconnectionReason>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::RetellAI.CustomFieldFilter>))]
@@ -2409,6 +2766,14 @@ namespace RetellAI
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::RetellAI.PostCallAnalysisData>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::RetellAI.PreSessionTool>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::RetellAI.PostSessionTool>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::RetellAI.CampaignNumberPoolEntryCoverageItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::RetellAI.CampaignContactNodeHistory>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::RetellAI.CampaignContactConversationRecord>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::RetellAI.CampaignContactStage>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::RetellAI.CampaignContactFailedReason>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::RetellAI.CampaignHistoryFilter>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::RetellAI.CampaignFilterStatusValueItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::RetellAI.CampaignContact>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::RetellAI.NodeEdge>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::RetellAI.NodeFinetuneTransitionExample>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::RetellAI.Breakdown>))]
@@ -2506,6 +2871,9 @@ namespace RetellAI
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::RetellAI.BatchCallTask>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::RetellAI.ChatMessageInput>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::RetellAI.AllOf<global::RetellAI.ContactTag, global::RetellAI.UpdateCrmConfigRequestContactTag>>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, global::System.Collections.Generic.Dictionary<string, global::System.Collections.Generic.List<string>>>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, global::System.Collections.Generic.List<string>>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::RetellAI.CampaignResponse>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::RetellAI.TestCaseDefinition>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::RetellAI.TestCaseBatchJob>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::RetellAI.TestCaseJob>))]
@@ -2525,7 +2893,7 @@ namespace RetellAI
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::RetellAI.AppResponse>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::RetellAI.AppUsageResponse>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::RetellAI.AppTemplate>))]
-    internal sealed partial class SourceGenerationContextChunk4 : global::System.Text.Json.Serialization.JsonSerializerContext
+    internal sealed partial class SourceGenerationContextChunk5 : global::System.Text.Json.Serialization.JsonSerializerContext
     {
     }
     /// <summary>
@@ -2562,12 +2930,20 @@ namespace RetellAI
 
                 internal static void AddConverters(global::System.Text.Json.JsonSerializerOptions options)
         {
+            options.Converters.Add(new global::RetellAI.JsonConverters.CampaignSequenceTransitionConditionJsonConverter());
+            options.Converters.Add(new global::RetellAI.JsonConverters.CampaignSequenceElseOutcomeJsonConverter());
+            options.Converters.Add(new global::RetellAI.JsonConverters.CampaignSequenceNodeUpdateJsonConverter());
+            options.Converters.Add(new global::RetellAI.JsonConverters.CampaignSequenceTimezoneSourceJsonConverter());
             options.Converters.Add(new global::RetellAI.JsonConverters.AgentVersionReferenceJsonConverter());
             options.Converters.Add(new global::RetellAI.JsonConverters.AgentResponseJsonConverter());
             options.Converters.Add(new global::RetellAI.JsonConverters.AgentSwapNodeJsonConverter());
             options.Converters.Add(new global::RetellAI.JsonConverters.AnalysisDataJsonConverter());
             options.Converters.Add(new global::RetellAI.JsonConverters.PostCallAnalysisDataJsonConverter());
             options.Converters.Add(new global::RetellAI.JsonConverters.PostChatAnalysisDataJsonConverter());
+            options.Converters.Add(new global::RetellAI.JsonConverters.CampaignContactConversationRecordJsonConverter());
+            options.Converters.Add(new global::RetellAI.JsonConverters.CampaignContactDetailJsonConverter());
+            options.Converters.Add(new global::RetellAI.JsonConverters.CampaignContactListResponseJsonConverter());
+            options.Converters.Add(new global::RetellAI.JsonConverters.CampaignWithSequenceResponseJsonConverter());
             options.Converters.Add(new global::RetellAI.JsonConverters.BranchNodeJsonConverter());
             options.Converters.Add(new global::RetellAI.JsonConverters.BridgeTransferNodeJsonConverter());
             options.Converters.Add(new global::RetellAI.JsonConverters.CancelTransferNodeJsonConverter());
@@ -2695,6 +3071,9 @@ namespace RetellAI
             options.Converters.Add(new global::RetellAI.JsonConverters.ChartDefinitionJsonConverter());
             options.Converters.Add(new global::RetellAI.JsonConverters.ChartConfigWithIdJsonConverter());
             options.Converters.Add(new global::RetellAI.JsonConverters.ChartUpdateJsonConverter());
+            options.Converters.Add(new global::RetellAI.JsonConverters.OneOfJsonConverter<string, int?>());
+            options.Converters.Add(new global::RetellAI.JsonConverters.OneOfJsonConverter<string, double?, bool?>());
+            options.Converters.Add(new global::RetellAI.JsonConverters.OneOfJsonConverter<global::RetellAI.CampaignSequenceHolidayExclusion, object>());
             options.Converters.Add(new global::RetellAI.JsonConverters.AllOfJsonConverter<global::RetellAI.EnumFilter, object>());
             options.Converters.Add(new global::RetellAI.JsonConverters.AllOfJsonConverter<global::RetellAI.EnumFilter, global::RetellAI.AlertFilterDisconnectionReason>());
             options.Converters.Add(new global::RetellAI.JsonConverters.AllOfJsonConverter<global::RetellAI.StringFilter, object>());
@@ -2702,6 +3081,14 @@ namespace RetellAI
             options.Converters.Add(new global::RetellAI.JsonConverters.OneOfJsonConverter<global::RetellAI.AgentRootTagUpdate, object>());
             options.Converters.Add(new global::RetellAI.JsonConverters.OneOfJsonConverter<global::RetellAI.Language?, global::System.Collections.Generic.IList<global::RetellAI.Language>>());
             options.Converters.Add(new global::RetellAI.JsonConverters.AllOfJsonConverter<global::RetellAI.StringFilter, global::RetellAI.AgentListFilterChannel>());
+            options.Converters.Add(new global::RetellAI.JsonConverters.OneOfJsonConverter<global::RetellAI.StringFilter, global::RetellAI.PresentFilter>());
+            options.Converters.Add(new global::RetellAI.JsonConverters.OneOfJsonConverter<global::RetellAI.NumberFilter, global::RetellAI.RangeFilter>());
+            options.Converters.Add(new global::RetellAI.JsonConverters.AllOfJsonConverter<global::RetellAI.EnumFilter, global::RetellAI.CampaignContactFilterStage>());
+            options.Converters.Add(new global::RetellAI.JsonConverters.AllOfJsonConverter<global::RetellAI.EnumFilter, global::RetellAI.CampaignContactFilterFailedReason>());
+            options.Converters.Add(new global::RetellAI.JsonConverters.OneOfJsonConverter<global::RetellAI.NumberFilter, global::RetellAI.RangeFilter>());
+            options.Converters.Add(new global::RetellAI.JsonConverters.AllOfJsonConverter<global::RetellAI.EnumFilter, global::RetellAI.CampaignContactExclusionFilterContactId>());
+            options.Converters.Add(new global::RetellAI.JsonConverters.AllOfJsonConverter<global::RetellAI.EnumFilter, global::RetellAI.CampaignFilterStatus>());
+            options.Converters.Add(new global::RetellAI.JsonConverters.OneOfJsonConverter<global::RetellAI.NumberFilter, global::RetellAI.RangeFilter>());
             options.Converters.Add(new global::RetellAI.JsonConverters.OneOfJsonConverter<global::RetellAI.Language?, global::System.Collections.Generic.IList<global::RetellAI.Language>>());
             options.Converters.Add(new global::RetellAI.JsonConverters.OneOfJsonConverter<string, double?, bool?>());
             options.Converters.Add(new global::RetellAI.JsonConverters.OneOfJsonConverter<global::RetellAI.AllOf<global::RetellAI.NumberFilter, global::RetellAI.CohortFilterStartTimestampVariant1>?, global::RetellAI.RangeFilter>());
@@ -2783,6 +3170,8 @@ namespace RetellAI
             options.Converters.Add(new global::RetellAI.JsonConverters.OneOfJsonConverter<string, double?, bool?>());
             options.Converters.Add(new global::RetellAI.JsonConverters.AllOfJsonConverter<global::RetellAI.ContactTag, global::RetellAI.UpdateCrmConfigRequestContactTag>());
             options.Converters.Add(new global::RetellAI.JsonConverters.OneOfJsonConverter<global::RetellAI.NumberFilter, global::RetellAI.RangeFilter>());
+            options.Converters.Add(new global::RetellAI.JsonConverters.AllOfJsonConverter<global::RetellAI.CampaignResponse, global::RetellAI.PurchaseCampaignNumbersResponse2>());
+            options.Converters.Add(new global::RetellAI.JsonConverters.AllOfJsonConverter<global::RetellAI.PaginatedResponseBase, global::RetellAI.ListCampaignsResponse2>());
             options.Converters.Add(new global::RetellAI.JsonConverters.AllOfJsonConverter<global::RetellAI.PaginatedResponseBase, global::RetellAI.ListTestCaseDefinitionsResponse2>());
             options.Converters.Add(new global::RetellAI.JsonConverters.AllOfJsonConverter<global::RetellAI.PaginatedResponseBase, global::RetellAI.ListBatchTestsResponse2>());
             options.Converters.Add(new global::RetellAI.JsonConverters.AllOfJsonConverter<global::RetellAI.PaginatedResponseBase, global::RetellAI.ListTestRunsResponse2>());
@@ -2826,6 +3215,42 @@ namespace RetellAI
                     typeToConvert == typeof(global::RetellAI.PrivacyScope)
 
                     || typeToConvert == typeof(global::RetellAI.PrivacyScope?)
+
+                    || typeToConvert == typeof(global::RetellAI.CampaignSequenceAgentBindingType)
+
+                    || typeToConvert == typeof(global::RetellAI.CampaignSequenceAgentBindingType?)
+
+                    || typeToConvert == typeof(global::RetellAI.CampaignSequencePromptConditionType)
+
+                    || typeToConvert == typeof(global::RetellAI.CampaignSequencePromptConditionType?)
+
+                    || typeToConvert == typeof(global::RetellAI.CampaignSequenceElseOutcomeVariant2TransitionConditionType)
+
+                    || typeToConvert == typeof(global::RetellAI.CampaignSequenceElseOutcomeVariant2TransitionConditionType?)
+
+                    || typeToConvert == typeof(global::RetellAI.CampaignSequenceElseOutcomeVariant2TransitionConditionPrompt)
+
+                    || typeToConvert == typeof(global::RetellAI.CampaignSequenceElseOutcomeVariant2TransitionConditionPrompt?)
+
+                    || typeToConvert == typeof(global::RetellAI.CampaignSequenceNodeNodeType)
+
+                    || typeToConvert == typeof(global::RetellAI.CampaignSequenceNodeNodeType?)
+
+                    || typeToConvert == typeof(global::RetellAI.CampaignSequenceTimezoneSourceVariant1Type)
+
+                    || typeToConvert == typeof(global::RetellAI.CampaignSequenceTimezoneSourceVariant1Type?)
+
+                    || typeToConvert == typeof(global::RetellAI.CampaignSequenceTimezoneSourceVariant2Type)
+
+                    || typeToConvert == typeof(global::RetellAI.CampaignSequenceTimezoneSourceVariant2Type?)
+
+                    || typeToConvert == typeof(global::RetellAI.CampaignSequenceTimezoneSourceVariant3Type)
+
+                    || typeToConvert == typeof(global::RetellAI.CampaignSequenceTimezoneSourceVariant3Type?)
+
+                    || typeToConvert == typeof(global::RetellAI.CampaignSequenceHolidayExclusionType)
+
+                    || typeToConvert == typeof(global::RetellAI.CampaignSequenceHolidayExclusionType?)
 
                     || typeToConvert == typeof(global::RetellAI.AlertMetricType)
 
@@ -2958,6 +3383,62 @@ namespace RetellAI
                     || typeToConvert == typeof(global::RetellAI.AgentSwapWebhookSetting)
 
                     || typeToConvert == typeof(global::RetellAI.AgentSwapWebhookSetting?)
+
+                    || typeToConvert == typeof(global::RetellAI.CampaignNumberConfigNumberRotationMode)
+
+                    || typeToConvert == typeof(global::RetellAI.CampaignNumberConfigNumberRotationMode?)
+
+                    || typeToConvert == typeof(global::RetellAI.CampaignContactStage)
+
+                    || typeToConvert == typeof(global::RetellAI.CampaignContactStage?)
+
+                    || typeToConvert == typeof(global::RetellAI.CampaignContactFailedReason)
+
+                    || typeToConvert == typeof(global::RetellAI.CampaignContactFailedReason?)
+
+                    || typeToConvert == typeof(global::RetellAI.CampaignContactCallRecordType)
+
+                    || typeToConvert == typeof(global::RetellAI.CampaignContactCallRecordType?)
+
+                    || typeToConvert == typeof(global::RetellAI.CampaignContactCallRecordCallStatus)
+
+                    || typeToConvert == typeof(global::RetellAI.CampaignContactCallRecordCallStatus?)
+
+                    || typeToConvert == typeof(global::RetellAI.CampaignContactChatRecordType)
+
+                    || typeToConvert == typeof(global::RetellAI.CampaignContactChatRecordType?)
+
+                    || typeToConvert == typeof(global::RetellAI.CampaignContactChatRecordChatStatus)
+
+                    || typeToConvert == typeof(global::RetellAI.CampaignContactChatRecordChatStatus?)
+
+                    || typeToConvert == typeof(global::RetellAI.CampaignContactConversationRecordDiscriminatorType)
+
+                    || typeToConvert == typeof(global::RetellAI.CampaignContactConversationRecordDiscriminatorType?)
+
+                    || typeToConvert == typeof(global::RetellAI.CampaignContactSourceType)
+
+                    || typeToConvert == typeof(global::RetellAI.CampaignContactSourceType?)
+
+                    || typeToConvert == typeof(global::RetellAI.CampaignFilterStatusValueItem)
+
+                    || typeToConvert == typeof(global::RetellAI.CampaignFilterStatusValueItem?)
+
+                    || typeToConvert == typeof(global::RetellAI.ListCampaignContactsRequestSortOrder)
+
+                    || typeToConvert == typeof(global::RetellAI.ListCampaignContactsRequestSortOrder?)
+
+                    || typeToConvert == typeof(global::RetellAI.CampaignResponseCampaignType)
+
+                    || typeToConvert == typeof(global::RetellAI.CampaignResponseCampaignType?)
+
+                    || typeToConvert == typeof(global::RetellAI.CampaignResponseStatus)
+
+                    || typeToConvert == typeof(global::RetellAI.CampaignResponseStatus?)
+
+                    || typeToConvert == typeof(global::RetellAI.CampaignResponseDraftStep)
+
+                    || typeToConvert == typeof(global::RetellAI.CampaignResponseDraftStep?)
 
                     || typeToConvert == typeof(global::RetellAI.BooleanAnalysisDataType)
 
@@ -4195,6 +4676,66 @@ namespace RetellAI
 
                     || typeToConvert == typeof(global::RetellAI.ChartConfigUnit?)
 
+                    || typeToConvert == typeof(global::RetellAI.CreateCampaignRequestCampaignType)
+
+                    || typeToConvert == typeof(global::RetellAI.CreateCampaignRequestCampaignType?)
+
+                    || typeToConvert == typeof(global::RetellAI.CreateCampaignRequestDraftStep)
+
+                    || typeToConvert == typeof(global::RetellAI.CreateCampaignRequestDraftStep?)
+
+                    || typeToConvert == typeof(global::RetellAI.CreateCampaignRequestScheduleType)
+
+                    || typeToConvert == typeof(global::RetellAI.CreateCampaignRequestScheduleType?)
+
+                    || typeToConvert == typeof(global::RetellAI.CreateCampaignRequestVariant2ScheduleType)
+
+                    || typeToConvert == typeof(global::RetellAI.CreateCampaignRequestVariant2ScheduleType?)
+
+                    || typeToConvert == typeof(global::RetellAI.CreateCampaignRequestVariant3ScheduleType)
+
+                    || typeToConvert == typeof(global::RetellAI.CreateCampaignRequestVariant3ScheduleType?)
+
+                    || typeToConvert == typeof(global::RetellAI.DuplicateCampaignRequestMode)
+
+                    || typeToConvert == typeof(global::RetellAI.DuplicateCampaignRequestMode?)
+
+                    || typeToConvert == typeof(global::RetellAI.LaunchCampaignRequestScheduleType)
+
+                    || typeToConvert == typeof(global::RetellAI.LaunchCampaignRequestScheduleType?)
+
+                    || typeToConvert == typeof(global::RetellAI.LaunchCampaignRequestEnumScheduleType)
+
+                    || typeToConvert == typeof(global::RetellAI.LaunchCampaignRequestEnumScheduleType?)
+
+                    || typeToConvert == typeof(global::RetellAI.LaunchCampaignRequestEnumScheduleType2)
+
+                    || typeToConvert == typeof(global::RetellAI.LaunchCampaignRequestEnumScheduleType2?)
+
+                    || typeToConvert == typeof(global::RetellAI.PurchaseCampaignNumbersRequestNumberProvider)
+
+                    || typeToConvert == typeof(global::RetellAI.PurchaseCampaignNumbersRequestNumberProvider?)
+
+                    || typeToConvert == typeof(global::RetellAI.UploadAndLaunchCampaignRequestCampaignScheduleType)
+
+                    || typeToConvert == typeof(global::RetellAI.UploadAndLaunchCampaignRequestCampaignScheduleType?)
+
+                    || typeToConvert == typeof(global::RetellAI.UploadAndLaunchCampaignRequestCampaignEnumScheduleType)
+
+                    || typeToConvert == typeof(global::RetellAI.UploadAndLaunchCampaignRequestCampaignEnumScheduleType?)
+
+                    || typeToConvert == typeof(global::RetellAI.UploadAndLaunchCampaignRequestCampaignEnumScheduleType2)
+
+                    || typeToConvert == typeof(global::RetellAI.UploadAndLaunchCampaignRequestCampaignEnumScheduleType2?)
+
+                    || typeToConvert == typeof(global::RetellAI.ListCampaignsRequestSortOrder)
+
+                    || typeToConvert == typeof(global::RetellAI.ListCampaignsRequestSortOrder?)
+
+                    || typeToConvert == typeof(global::RetellAI.UpdateCampaignRequestDraftStep)
+
+                    || typeToConvert == typeof(global::RetellAI.UpdateCampaignRequestDraftStep?)
+
                     || typeToConvert == typeof(global::RetellAI.CreatePhoneNumberRequestNumberProvider)
 
                     || typeToConvert == typeof(global::RetellAI.CreatePhoneNumberRequestNumberProvider?)
@@ -4302,6 +4843,154 @@ namespace RetellAI
                     || typeToConvert == typeof(global::RetellAI.CreateBatchTestResponseStatus)
 
                     || typeToConvert == typeof(global::RetellAI.CreateBatchTestResponseStatus?)
+
+                    || typeToConvert == typeof(global::RetellAI.CreateCampaignResponseStatus)
+
+                    || typeToConvert == typeof(global::RetellAI.CreateCampaignResponseStatus?)
+
+                    || typeToConvert == typeof(global::RetellAI.DuplicateCampaignResponseStatus)
+
+                    || typeToConvert == typeof(global::RetellAI.DuplicateCampaignResponseStatus?)
+
+                    || typeToConvert == typeof(global::RetellAI.GetCampaignResponseStatus)
+
+                    || typeToConvert == typeof(global::RetellAI.GetCampaignResponseStatus?)
+
+                    || typeToConvert == typeof(global::RetellAI.GetCampaignContactResponseStatus)
+
+                    || typeToConvert == typeof(global::RetellAI.GetCampaignContactResponseStatus?)
+
+                    || typeToConvert == typeof(global::RetellAI.ListCampaignContactsResponseStatus)
+
+                    || typeToConvert == typeof(global::RetellAI.ListCampaignContactsResponseStatus?)
+
+                    || typeToConvert == typeof(global::RetellAI.StopCampaignContactResponseStage)
+
+                    || typeToConvert == typeof(global::RetellAI.StopCampaignContactResponseStage?)
+
+                    || typeToConvert == typeof(global::RetellAI.StopCampaignContactResponseStatus)
+
+                    || typeToConvert == typeof(global::RetellAI.StopCampaignContactResponseStatus?)
+
+                    || typeToConvert == typeof(global::RetellAI.LaunchCampaignResponseStatus)
+
+                    || typeToConvert == typeof(global::RetellAI.LaunchCampaignResponseStatus?)
+
+                    || typeToConvert == typeof(global::RetellAI.ValidateCampaignResponseStatus)
+
+                    || typeToConvert == typeof(global::RetellAI.ValidateCampaignResponseStatus?)
+
+                    || typeToConvert == typeof(global::RetellAI.PurchaseCampaignNumbersResponseStatus)
+
+                    || typeToConvert == typeof(global::RetellAI.PurchaseCampaignNumbersResponseStatus?)
+
+                    || typeToConvert == typeof(global::RetellAI.UploadAndLaunchCampaignResponseStatus)
+
+                    || typeToConvert == typeof(global::RetellAI.UploadAndLaunchCampaignResponseStatus?)
+
+                    || typeToConvert == typeof(global::RetellAI.PauseCampaignResponseStatus)
+
+                    || typeToConvert == typeof(global::RetellAI.PauseCampaignResponseStatus?)
+
+                    || typeToConvert == typeof(global::RetellAI.PauseCampaignResponseStatus2)
+
+                    || typeToConvert == typeof(global::RetellAI.PauseCampaignResponseStatus2?)
+
+                    || typeToConvert == typeof(global::RetellAI.PauseCampaignResponseStatus3)
+
+                    || typeToConvert == typeof(global::RetellAI.PauseCampaignResponseStatus3?)
+
+                    || typeToConvert == typeof(global::RetellAI.PauseCampaignResponseStatus4)
+
+                    || typeToConvert == typeof(global::RetellAI.PauseCampaignResponseStatus4?)
+
+                    || typeToConvert == typeof(global::RetellAI.PauseCampaignResponseStatus5)
+
+                    || typeToConvert == typeof(global::RetellAI.PauseCampaignResponseStatus5?)
+
+                    || typeToConvert == typeof(global::RetellAI.PauseCampaignResponseStatus6)
+
+                    || typeToConvert == typeof(global::RetellAI.PauseCampaignResponseStatus6?)
+
+                    || typeToConvert == typeof(global::RetellAI.PauseCampaignResponseStatus7)
+
+                    || typeToConvert == typeof(global::RetellAI.PauseCampaignResponseStatus7?)
+
+                    || typeToConvert == typeof(global::RetellAI.ResumeCampaignResponseStatus)
+
+                    || typeToConvert == typeof(global::RetellAI.ResumeCampaignResponseStatus?)
+
+                    || typeToConvert == typeof(global::RetellAI.ResumeCampaignResponseStatus2)
+
+                    || typeToConvert == typeof(global::RetellAI.ResumeCampaignResponseStatus2?)
+
+                    || typeToConvert == typeof(global::RetellAI.ResumeCampaignResponseStatus3)
+
+                    || typeToConvert == typeof(global::RetellAI.ResumeCampaignResponseStatus3?)
+
+                    || typeToConvert == typeof(global::RetellAI.ResumeCampaignResponseStatus4)
+
+                    || typeToConvert == typeof(global::RetellAI.ResumeCampaignResponseStatus4?)
+
+                    || typeToConvert == typeof(global::RetellAI.ResumeCampaignResponseStatus5)
+
+                    || typeToConvert == typeof(global::RetellAI.ResumeCampaignResponseStatus5?)
+
+                    || typeToConvert == typeof(global::RetellAI.ResumeCampaignResponseStatus6)
+
+                    || typeToConvert == typeof(global::RetellAI.ResumeCampaignResponseStatus6?)
+
+                    || typeToConvert == typeof(global::RetellAI.ResumeCampaignResponseStatus7)
+
+                    || typeToConvert == typeof(global::RetellAI.ResumeCampaignResponseStatus7?)
+
+                    || typeToConvert == typeof(global::RetellAI.ResumeCampaignResponseStatus8)
+
+                    || typeToConvert == typeof(global::RetellAI.ResumeCampaignResponseStatus8?)
+
+                    || typeToConvert == typeof(global::RetellAI.ResumeCampaignResponseStatus9)
+
+                    || typeToConvert == typeof(global::RetellAI.ResumeCampaignResponseStatus9?)
+
+                    || typeToConvert == typeof(global::RetellAI.StopCampaignResponseStatus)
+
+                    || typeToConvert == typeof(global::RetellAI.StopCampaignResponseStatus?)
+
+                    || typeToConvert == typeof(global::RetellAI.StopCampaignResponseStatus2)
+
+                    || typeToConvert == typeof(global::RetellAI.StopCampaignResponseStatus2?)
+
+                    || typeToConvert == typeof(global::RetellAI.StopCampaignResponseStatus3)
+
+                    || typeToConvert == typeof(global::RetellAI.StopCampaignResponseStatus3?)
+
+                    || typeToConvert == typeof(global::RetellAI.StopCampaignResponseStatus4)
+
+                    || typeToConvert == typeof(global::RetellAI.StopCampaignResponseStatus4?)
+
+                    || typeToConvert == typeof(global::RetellAI.StopCampaignResponseStatus5)
+
+                    || typeToConvert == typeof(global::RetellAI.StopCampaignResponseStatus5?)
+
+                    || typeToConvert == typeof(global::RetellAI.StopCampaignResponseStatus6)
+
+                    || typeToConvert == typeof(global::RetellAI.StopCampaignResponseStatus6?)
+
+                    || typeToConvert == typeof(global::RetellAI.StopCampaignResponseStatus7)
+
+                    || typeToConvert == typeof(global::RetellAI.StopCampaignResponseStatus7?)
+
+                    || typeToConvert == typeof(global::RetellAI.ListCampaignsResponseStatus)
+
+                    || typeToConvert == typeof(global::RetellAI.ListCampaignsResponseStatus?)
+
+                    || typeToConvert == typeof(global::RetellAI.UpdateCampaignResponseStatus)
+
+                    || typeToConvert == typeof(global::RetellAI.UpdateCampaignResponseStatus?)
+
+                    || typeToConvert == typeof(global::RetellAI.DeleteCampaignResponseStatus)
+
+                    || typeToConvert == typeof(global::RetellAI.DeleteCampaignResponseStatus?)
 
                     || typeToConvert == typeof(global::RetellAI.CreateTestCaseDefinitionResponseStatus)
 
@@ -4667,10 +5356,6 @@ namespace RetellAI
 
                     || typeToConvert == typeof(global::RetellAI.CreateContactImportResponseStatus?)
 
-                    || typeToConvert == typeof(global::RetellAI.GetContactImportResponseStatus)
-
-                    || typeToConvert == typeof(global::RetellAI.GetContactImportResponseStatus?)
-
                     || typeToConvert == typeof(global::RetellAI.GetContactResponseStatus)
 
                     || typeToConvert == typeof(global::RetellAI.GetContactResponseStatus?)
@@ -4772,6 +5457,96 @@ namespace RetellAI
                 if (typeToConvert == typeof(global::RetellAI.PrivacyScope?))
                 {
                     return new global::RetellAI.JsonConverters.PrivacyScopeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CampaignSequenceAgentBindingType))
+                {
+                    return new global::RetellAI.JsonConverters.CampaignSequenceAgentBindingTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CampaignSequenceAgentBindingType?))
+                {
+                    return new global::RetellAI.JsonConverters.CampaignSequenceAgentBindingTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CampaignSequencePromptConditionType))
+                {
+                    return new global::RetellAI.JsonConverters.CampaignSequencePromptConditionTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CampaignSequencePromptConditionType?))
+                {
+                    return new global::RetellAI.JsonConverters.CampaignSequencePromptConditionTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CampaignSequenceElseOutcomeVariant2TransitionConditionType))
+                {
+                    return new global::RetellAI.JsonConverters.CampaignSequenceElseOutcomeVariant2TransitionConditionTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CampaignSequenceElseOutcomeVariant2TransitionConditionType?))
+                {
+                    return new global::RetellAI.JsonConverters.CampaignSequenceElseOutcomeVariant2TransitionConditionTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CampaignSequenceElseOutcomeVariant2TransitionConditionPrompt))
+                {
+                    return new global::RetellAI.JsonConverters.CampaignSequenceElseOutcomeVariant2TransitionConditionPromptJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CampaignSequenceElseOutcomeVariant2TransitionConditionPrompt?))
+                {
+                    return new global::RetellAI.JsonConverters.CampaignSequenceElseOutcomeVariant2TransitionConditionPromptNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CampaignSequenceNodeNodeType))
+                {
+                    return new global::RetellAI.JsonConverters.CampaignSequenceNodeNodeTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CampaignSequenceNodeNodeType?))
+                {
+                    return new global::RetellAI.JsonConverters.CampaignSequenceNodeNodeTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CampaignSequenceTimezoneSourceVariant1Type))
+                {
+                    return new global::RetellAI.JsonConverters.CampaignSequenceTimezoneSourceVariant1TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CampaignSequenceTimezoneSourceVariant1Type?))
+                {
+                    return new global::RetellAI.JsonConverters.CampaignSequenceTimezoneSourceVariant1TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CampaignSequenceTimezoneSourceVariant2Type))
+                {
+                    return new global::RetellAI.JsonConverters.CampaignSequenceTimezoneSourceVariant2TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CampaignSequenceTimezoneSourceVariant2Type?))
+                {
+                    return new global::RetellAI.JsonConverters.CampaignSequenceTimezoneSourceVariant2TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CampaignSequenceTimezoneSourceVariant3Type))
+                {
+                    return new global::RetellAI.JsonConverters.CampaignSequenceTimezoneSourceVariant3TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CampaignSequenceTimezoneSourceVariant3Type?))
+                {
+                    return new global::RetellAI.JsonConverters.CampaignSequenceTimezoneSourceVariant3TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CampaignSequenceHolidayExclusionType))
+                {
+                    return new global::RetellAI.JsonConverters.CampaignSequenceHolidayExclusionTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CampaignSequenceHolidayExclusionType?))
+                {
+                    return new global::RetellAI.JsonConverters.CampaignSequenceHolidayExclusionTypeNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::RetellAI.AlertMetricType))
@@ -5102,6 +5877,146 @@ namespace RetellAI
                 if (typeToConvert == typeof(global::RetellAI.AgentSwapWebhookSetting?))
                 {
                     return new global::RetellAI.JsonConverters.AgentSwapWebhookSettingNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CampaignNumberConfigNumberRotationMode))
+                {
+                    return new global::RetellAI.JsonConverters.CampaignNumberConfigNumberRotationModeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CampaignNumberConfigNumberRotationMode?))
+                {
+                    return new global::RetellAI.JsonConverters.CampaignNumberConfigNumberRotationModeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CampaignContactStage))
+                {
+                    return new global::RetellAI.JsonConverters.CampaignContactStageJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CampaignContactStage?))
+                {
+                    return new global::RetellAI.JsonConverters.CampaignContactStageNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CampaignContactFailedReason))
+                {
+                    return new global::RetellAI.JsonConverters.CampaignContactFailedReasonJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CampaignContactFailedReason?))
+                {
+                    return new global::RetellAI.JsonConverters.CampaignContactFailedReasonNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CampaignContactCallRecordType))
+                {
+                    return new global::RetellAI.JsonConverters.CampaignContactCallRecordTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CampaignContactCallRecordType?))
+                {
+                    return new global::RetellAI.JsonConverters.CampaignContactCallRecordTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CampaignContactCallRecordCallStatus))
+                {
+                    return new global::RetellAI.JsonConverters.CampaignContactCallRecordCallStatusJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CampaignContactCallRecordCallStatus?))
+                {
+                    return new global::RetellAI.JsonConverters.CampaignContactCallRecordCallStatusNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CampaignContactChatRecordType))
+                {
+                    return new global::RetellAI.JsonConverters.CampaignContactChatRecordTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CampaignContactChatRecordType?))
+                {
+                    return new global::RetellAI.JsonConverters.CampaignContactChatRecordTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CampaignContactChatRecordChatStatus))
+                {
+                    return new global::RetellAI.JsonConverters.CampaignContactChatRecordChatStatusJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CampaignContactChatRecordChatStatus?))
+                {
+                    return new global::RetellAI.JsonConverters.CampaignContactChatRecordChatStatusNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CampaignContactConversationRecordDiscriminatorType))
+                {
+                    return new global::RetellAI.JsonConverters.CampaignContactConversationRecordDiscriminatorTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CampaignContactConversationRecordDiscriminatorType?))
+                {
+                    return new global::RetellAI.JsonConverters.CampaignContactConversationRecordDiscriminatorTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CampaignContactSourceType))
+                {
+                    return new global::RetellAI.JsonConverters.CampaignContactSourceTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CampaignContactSourceType?))
+                {
+                    return new global::RetellAI.JsonConverters.CampaignContactSourceTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CampaignFilterStatusValueItem))
+                {
+                    return new global::RetellAI.JsonConverters.CampaignFilterStatusValueItemJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CampaignFilterStatusValueItem?))
+                {
+                    return new global::RetellAI.JsonConverters.CampaignFilterStatusValueItemNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.ListCampaignContactsRequestSortOrder))
+                {
+                    return new global::RetellAI.JsonConverters.ListCampaignContactsRequestSortOrderJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.ListCampaignContactsRequestSortOrder?))
+                {
+                    return new global::RetellAI.JsonConverters.ListCampaignContactsRequestSortOrderNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CampaignResponseCampaignType))
+                {
+                    return new global::RetellAI.JsonConverters.CampaignResponseCampaignTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CampaignResponseCampaignType?))
+                {
+                    return new global::RetellAI.JsonConverters.CampaignResponseCampaignTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CampaignResponseStatus))
+                {
+                    return new global::RetellAI.JsonConverters.CampaignResponseStatusJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CampaignResponseStatus?))
+                {
+                    return new global::RetellAI.JsonConverters.CampaignResponseStatusNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CampaignResponseDraftStep))
+                {
+                    return new global::RetellAI.JsonConverters.CampaignResponseDraftStepJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CampaignResponseDraftStep?))
+                {
+                    return new global::RetellAI.JsonConverters.CampaignResponseDraftStepNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::RetellAI.BooleanAnalysisDataType))
@@ -8194,6 +9109,156 @@ namespace RetellAI
                     return new global::RetellAI.JsonConverters.ChartConfigUnitNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::RetellAI.CreateCampaignRequestCampaignType))
+                {
+                    return new global::RetellAI.JsonConverters.CreateCampaignRequestCampaignTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CreateCampaignRequestCampaignType?))
+                {
+                    return new global::RetellAI.JsonConverters.CreateCampaignRequestCampaignTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CreateCampaignRequestDraftStep))
+                {
+                    return new global::RetellAI.JsonConverters.CreateCampaignRequestDraftStepJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CreateCampaignRequestDraftStep?))
+                {
+                    return new global::RetellAI.JsonConverters.CreateCampaignRequestDraftStepNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CreateCampaignRequestScheduleType))
+                {
+                    return new global::RetellAI.JsonConverters.CreateCampaignRequestScheduleTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CreateCampaignRequestScheduleType?))
+                {
+                    return new global::RetellAI.JsonConverters.CreateCampaignRequestScheduleTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CreateCampaignRequestVariant2ScheduleType))
+                {
+                    return new global::RetellAI.JsonConverters.CreateCampaignRequestVariant2ScheduleTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CreateCampaignRequestVariant2ScheduleType?))
+                {
+                    return new global::RetellAI.JsonConverters.CreateCampaignRequestVariant2ScheduleTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CreateCampaignRequestVariant3ScheduleType))
+                {
+                    return new global::RetellAI.JsonConverters.CreateCampaignRequestVariant3ScheduleTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CreateCampaignRequestVariant3ScheduleType?))
+                {
+                    return new global::RetellAI.JsonConverters.CreateCampaignRequestVariant3ScheduleTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.DuplicateCampaignRequestMode))
+                {
+                    return new global::RetellAI.JsonConverters.DuplicateCampaignRequestModeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.DuplicateCampaignRequestMode?))
+                {
+                    return new global::RetellAI.JsonConverters.DuplicateCampaignRequestModeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.LaunchCampaignRequestScheduleType))
+                {
+                    return new global::RetellAI.JsonConverters.LaunchCampaignRequestScheduleTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.LaunchCampaignRequestScheduleType?))
+                {
+                    return new global::RetellAI.JsonConverters.LaunchCampaignRequestScheduleTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.LaunchCampaignRequestEnumScheduleType))
+                {
+                    return new global::RetellAI.JsonConverters.LaunchCampaignRequestEnumScheduleTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.LaunchCampaignRequestEnumScheduleType?))
+                {
+                    return new global::RetellAI.JsonConverters.LaunchCampaignRequestEnumScheduleTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.LaunchCampaignRequestEnumScheduleType2))
+                {
+                    return new global::RetellAI.JsonConverters.LaunchCampaignRequestEnumScheduleType2JsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.LaunchCampaignRequestEnumScheduleType2?))
+                {
+                    return new global::RetellAI.JsonConverters.LaunchCampaignRequestEnumScheduleType2NullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.PurchaseCampaignNumbersRequestNumberProvider))
+                {
+                    return new global::RetellAI.JsonConverters.PurchaseCampaignNumbersRequestNumberProviderJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.PurchaseCampaignNumbersRequestNumberProvider?))
+                {
+                    return new global::RetellAI.JsonConverters.PurchaseCampaignNumbersRequestNumberProviderNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.UploadAndLaunchCampaignRequestCampaignScheduleType))
+                {
+                    return new global::RetellAI.JsonConverters.UploadAndLaunchCampaignRequestCampaignScheduleTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.UploadAndLaunchCampaignRequestCampaignScheduleType?))
+                {
+                    return new global::RetellAI.JsonConverters.UploadAndLaunchCampaignRequestCampaignScheduleTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.UploadAndLaunchCampaignRequestCampaignEnumScheduleType))
+                {
+                    return new global::RetellAI.JsonConverters.UploadAndLaunchCampaignRequestCampaignEnumScheduleTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.UploadAndLaunchCampaignRequestCampaignEnumScheduleType?))
+                {
+                    return new global::RetellAI.JsonConverters.UploadAndLaunchCampaignRequestCampaignEnumScheduleTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.UploadAndLaunchCampaignRequestCampaignEnumScheduleType2))
+                {
+                    return new global::RetellAI.JsonConverters.UploadAndLaunchCampaignRequestCampaignEnumScheduleType2JsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.UploadAndLaunchCampaignRequestCampaignEnumScheduleType2?))
+                {
+                    return new global::RetellAI.JsonConverters.UploadAndLaunchCampaignRequestCampaignEnumScheduleType2NullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.ListCampaignsRequestSortOrder))
+                {
+                    return new global::RetellAI.JsonConverters.ListCampaignsRequestSortOrderJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.ListCampaignsRequestSortOrder?))
+                {
+                    return new global::RetellAI.JsonConverters.ListCampaignsRequestSortOrderNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.UpdateCampaignRequestDraftStep))
+                {
+                    return new global::RetellAI.JsonConverters.UpdateCampaignRequestDraftStepJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.UpdateCampaignRequestDraftStep?))
+                {
+                    return new global::RetellAI.JsonConverters.UpdateCampaignRequestDraftStepNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::RetellAI.CreatePhoneNumberRequestNumberProvider))
                 {
                     return new global::RetellAI.JsonConverters.CreatePhoneNumberRequestNumberProviderJsonConverter();
@@ -8462,6 +9527,376 @@ namespace RetellAI
                 if (typeToConvert == typeof(global::RetellAI.CreateBatchTestResponseStatus?))
                 {
                     return new global::RetellAI.JsonConverters.CreateBatchTestResponseStatusNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CreateCampaignResponseStatus))
+                {
+                    return new global::RetellAI.JsonConverters.CreateCampaignResponseStatusJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.CreateCampaignResponseStatus?))
+                {
+                    return new global::RetellAI.JsonConverters.CreateCampaignResponseStatusNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.DuplicateCampaignResponseStatus))
+                {
+                    return new global::RetellAI.JsonConverters.DuplicateCampaignResponseStatusJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.DuplicateCampaignResponseStatus?))
+                {
+                    return new global::RetellAI.JsonConverters.DuplicateCampaignResponseStatusNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.GetCampaignResponseStatus))
+                {
+                    return new global::RetellAI.JsonConverters.GetCampaignResponseStatusJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.GetCampaignResponseStatus?))
+                {
+                    return new global::RetellAI.JsonConverters.GetCampaignResponseStatusNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.GetCampaignContactResponseStatus))
+                {
+                    return new global::RetellAI.JsonConverters.GetCampaignContactResponseStatusJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.GetCampaignContactResponseStatus?))
+                {
+                    return new global::RetellAI.JsonConverters.GetCampaignContactResponseStatusNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.ListCampaignContactsResponseStatus))
+                {
+                    return new global::RetellAI.JsonConverters.ListCampaignContactsResponseStatusJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.ListCampaignContactsResponseStatus?))
+                {
+                    return new global::RetellAI.JsonConverters.ListCampaignContactsResponseStatusNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.StopCampaignContactResponseStage))
+                {
+                    return new global::RetellAI.JsonConverters.StopCampaignContactResponseStageJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.StopCampaignContactResponseStage?))
+                {
+                    return new global::RetellAI.JsonConverters.StopCampaignContactResponseStageNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.StopCampaignContactResponseStatus))
+                {
+                    return new global::RetellAI.JsonConverters.StopCampaignContactResponseStatusJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.StopCampaignContactResponseStatus?))
+                {
+                    return new global::RetellAI.JsonConverters.StopCampaignContactResponseStatusNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.LaunchCampaignResponseStatus))
+                {
+                    return new global::RetellAI.JsonConverters.LaunchCampaignResponseStatusJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.LaunchCampaignResponseStatus?))
+                {
+                    return new global::RetellAI.JsonConverters.LaunchCampaignResponseStatusNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.ValidateCampaignResponseStatus))
+                {
+                    return new global::RetellAI.JsonConverters.ValidateCampaignResponseStatusJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.ValidateCampaignResponseStatus?))
+                {
+                    return new global::RetellAI.JsonConverters.ValidateCampaignResponseStatusNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.PurchaseCampaignNumbersResponseStatus))
+                {
+                    return new global::RetellAI.JsonConverters.PurchaseCampaignNumbersResponseStatusJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.PurchaseCampaignNumbersResponseStatus?))
+                {
+                    return new global::RetellAI.JsonConverters.PurchaseCampaignNumbersResponseStatusNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.UploadAndLaunchCampaignResponseStatus))
+                {
+                    return new global::RetellAI.JsonConverters.UploadAndLaunchCampaignResponseStatusJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.UploadAndLaunchCampaignResponseStatus?))
+                {
+                    return new global::RetellAI.JsonConverters.UploadAndLaunchCampaignResponseStatusNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.PauseCampaignResponseStatus))
+                {
+                    return new global::RetellAI.JsonConverters.PauseCampaignResponseStatusJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.PauseCampaignResponseStatus?))
+                {
+                    return new global::RetellAI.JsonConverters.PauseCampaignResponseStatusNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.PauseCampaignResponseStatus2))
+                {
+                    return new global::RetellAI.JsonConverters.PauseCampaignResponseStatus2JsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.PauseCampaignResponseStatus2?))
+                {
+                    return new global::RetellAI.JsonConverters.PauseCampaignResponseStatus2NullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.PauseCampaignResponseStatus3))
+                {
+                    return new global::RetellAI.JsonConverters.PauseCampaignResponseStatus3JsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.PauseCampaignResponseStatus3?))
+                {
+                    return new global::RetellAI.JsonConverters.PauseCampaignResponseStatus3NullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.PauseCampaignResponseStatus4))
+                {
+                    return new global::RetellAI.JsonConverters.PauseCampaignResponseStatus4JsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.PauseCampaignResponseStatus4?))
+                {
+                    return new global::RetellAI.JsonConverters.PauseCampaignResponseStatus4NullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.PauseCampaignResponseStatus5))
+                {
+                    return new global::RetellAI.JsonConverters.PauseCampaignResponseStatus5JsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.PauseCampaignResponseStatus5?))
+                {
+                    return new global::RetellAI.JsonConverters.PauseCampaignResponseStatus5NullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.PauseCampaignResponseStatus6))
+                {
+                    return new global::RetellAI.JsonConverters.PauseCampaignResponseStatus6JsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.PauseCampaignResponseStatus6?))
+                {
+                    return new global::RetellAI.JsonConverters.PauseCampaignResponseStatus6NullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.PauseCampaignResponseStatus7))
+                {
+                    return new global::RetellAI.JsonConverters.PauseCampaignResponseStatus7JsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.PauseCampaignResponseStatus7?))
+                {
+                    return new global::RetellAI.JsonConverters.PauseCampaignResponseStatus7NullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.ResumeCampaignResponseStatus))
+                {
+                    return new global::RetellAI.JsonConverters.ResumeCampaignResponseStatusJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.ResumeCampaignResponseStatus?))
+                {
+                    return new global::RetellAI.JsonConverters.ResumeCampaignResponseStatusNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.ResumeCampaignResponseStatus2))
+                {
+                    return new global::RetellAI.JsonConverters.ResumeCampaignResponseStatus2JsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.ResumeCampaignResponseStatus2?))
+                {
+                    return new global::RetellAI.JsonConverters.ResumeCampaignResponseStatus2NullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.ResumeCampaignResponseStatus3))
+                {
+                    return new global::RetellAI.JsonConverters.ResumeCampaignResponseStatus3JsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.ResumeCampaignResponseStatus3?))
+                {
+                    return new global::RetellAI.JsonConverters.ResumeCampaignResponseStatus3NullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.ResumeCampaignResponseStatus4))
+                {
+                    return new global::RetellAI.JsonConverters.ResumeCampaignResponseStatus4JsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.ResumeCampaignResponseStatus4?))
+                {
+                    return new global::RetellAI.JsonConverters.ResumeCampaignResponseStatus4NullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.ResumeCampaignResponseStatus5))
+                {
+                    return new global::RetellAI.JsonConverters.ResumeCampaignResponseStatus5JsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.ResumeCampaignResponseStatus5?))
+                {
+                    return new global::RetellAI.JsonConverters.ResumeCampaignResponseStatus5NullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.ResumeCampaignResponseStatus6))
+                {
+                    return new global::RetellAI.JsonConverters.ResumeCampaignResponseStatus6JsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.ResumeCampaignResponseStatus6?))
+                {
+                    return new global::RetellAI.JsonConverters.ResumeCampaignResponseStatus6NullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.ResumeCampaignResponseStatus7))
+                {
+                    return new global::RetellAI.JsonConverters.ResumeCampaignResponseStatus7JsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.ResumeCampaignResponseStatus7?))
+                {
+                    return new global::RetellAI.JsonConverters.ResumeCampaignResponseStatus7NullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.ResumeCampaignResponseStatus8))
+                {
+                    return new global::RetellAI.JsonConverters.ResumeCampaignResponseStatus8JsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.ResumeCampaignResponseStatus8?))
+                {
+                    return new global::RetellAI.JsonConverters.ResumeCampaignResponseStatus8NullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.ResumeCampaignResponseStatus9))
+                {
+                    return new global::RetellAI.JsonConverters.ResumeCampaignResponseStatus9JsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.ResumeCampaignResponseStatus9?))
+                {
+                    return new global::RetellAI.JsonConverters.ResumeCampaignResponseStatus9NullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.StopCampaignResponseStatus))
+                {
+                    return new global::RetellAI.JsonConverters.StopCampaignResponseStatusJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.StopCampaignResponseStatus?))
+                {
+                    return new global::RetellAI.JsonConverters.StopCampaignResponseStatusNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.StopCampaignResponseStatus2))
+                {
+                    return new global::RetellAI.JsonConverters.StopCampaignResponseStatus2JsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.StopCampaignResponseStatus2?))
+                {
+                    return new global::RetellAI.JsonConverters.StopCampaignResponseStatus2NullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.StopCampaignResponseStatus3))
+                {
+                    return new global::RetellAI.JsonConverters.StopCampaignResponseStatus3JsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.StopCampaignResponseStatus3?))
+                {
+                    return new global::RetellAI.JsonConverters.StopCampaignResponseStatus3NullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.StopCampaignResponseStatus4))
+                {
+                    return new global::RetellAI.JsonConverters.StopCampaignResponseStatus4JsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.StopCampaignResponseStatus4?))
+                {
+                    return new global::RetellAI.JsonConverters.StopCampaignResponseStatus4NullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.StopCampaignResponseStatus5))
+                {
+                    return new global::RetellAI.JsonConverters.StopCampaignResponseStatus5JsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.StopCampaignResponseStatus5?))
+                {
+                    return new global::RetellAI.JsonConverters.StopCampaignResponseStatus5NullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.StopCampaignResponseStatus6))
+                {
+                    return new global::RetellAI.JsonConverters.StopCampaignResponseStatus6JsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.StopCampaignResponseStatus6?))
+                {
+                    return new global::RetellAI.JsonConverters.StopCampaignResponseStatus6NullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.StopCampaignResponseStatus7))
+                {
+                    return new global::RetellAI.JsonConverters.StopCampaignResponseStatus7JsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.StopCampaignResponseStatus7?))
+                {
+                    return new global::RetellAI.JsonConverters.StopCampaignResponseStatus7NullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.ListCampaignsResponseStatus))
+                {
+                    return new global::RetellAI.JsonConverters.ListCampaignsResponseStatusJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.ListCampaignsResponseStatus?))
+                {
+                    return new global::RetellAI.JsonConverters.ListCampaignsResponseStatusNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.UpdateCampaignResponseStatus))
+                {
+                    return new global::RetellAI.JsonConverters.UpdateCampaignResponseStatusJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.UpdateCampaignResponseStatus?))
+                {
+                    return new global::RetellAI.JsonConverters.UpdateCampaignResponseStatusNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.DeleteCampaignResponseStatus))
+                {
+                    return new global::RetellAI.JsonConverters.DeleteCampaignResponseStatusJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::RetellAI.DeleteCampaignResponseStatus?))
+                {
+                    return new global::RetellAI.JsonConverters.DeleteCampaignResponseStatusNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::RetellAI.CreateTestCaseDefinitionResponseStatus))
@@ -9374,16 +10809,6 @@ namespace RetellAI
                     return new global::RetellAI.JsonConverters.CreateContactImportResponseStatusNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::RetellAI.GetContactImportResponseStatus))
-                {
-                    return new global::RetellAI.JsonConverters.GetContactImportResponseStatusJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::RetellAI.GetContactImportResponseStatus?))
-                {
-                    return new global::RetellAI.JsonConverters.GetContactImportResponseStatusNullableJsonConverter();
-                }
-
                 if (typeToConvert == typeof(global::RetellAI.GetContactResponseStatus))
                 {
                     return new global::RetellAI.JsonConverters.GetContactResponseStatusJsonConverter();
@@ -9610,7 +11035,7 @@ namespace RetellAI
         private sealed class LazyChunkResolver : global::System.Text.Json.Serialization.Metadata.IJsonTypeInfoResolver
         {
             private readonly object _gate = new();
-            private readonly global::System.Text.Json.Serialization.Metadata.IJsonTypeInfoResolver?[] _resolvers = new global::System.Text.Json.Serialization.Metadata.IJsonTypeInfoResolver?[5];
+            private readonly global::System.Text.Json.Serialization.Metadata.IJsonTypeInfoResolver?[] _resolvers = new global::System.Text.Json.Serialization.Metadata.IJsonTypeInfoResolver?[6];
 
             public global::System.Text.Json.Serialization.Metadata.JsonTypeInfo? GetTypeInfo(
                 global::System.Type type,
@@ -9655,6 +11080,8 @@ namespace RetellAI
                     3 => new SourceGenerationContextChunk3(new global::System.Text.Json.JsonSerializerOptions()),
 
                     4 => new SourceGenerationContextChunk4(new global::System.Text.Json.JsonSerializerOptions()),
+
+                    5 => new SourceGenerationContextChunk5(new global::System.Text.Json.JsonSerializerOptions()),
                     _ => throw new global::System.ArgumentOutOfRangeException(nameof(index)),
                 };
             }

@@ -4,7 +4,7 @@
 namespace RetellAI
 {
     /// <summary>
-    /// Independently selectable handbook prompts for chat agents. Only the listed chat-supported handbooks are accepted. Phase 1 accepts legacy booleans in requests, but responses return supported chat handbooks in object form.
+    /// Independently selectable handbook prompts for chat agents. Only the listed chat-supported handbooks are accepted. An empty object enables the Retell-provided prompt. Set custom_prompt to use custom instructions, or omit a handbook to disable it.
     /// </summary>
     public sealed partial class ChatHandbookConfig
     {
@@ -21,37 +21,22 @@ namespace RetellAI
         public global::RetellAI.HandbookEntryConfig? Conversational { get; set; }
 
         /// <summary>
-        /// Legacy name for customer_support. Cannot be sent together with customer_support.
-        /// </summary>
-        [global::System.Text.Json.Serialization.JsonPropertyName("default_personality")]
-        public bool? DefaultPersonality { get; set; }
-
-        /// <summary>
-        /// Legacy name for conversational. Cannot be sent together with conversational. Colloquial rewriting is not available for chat.
-        /// </summary>
-        [global::System.Text.Json.Serialization.JsonPropertyName("conversational_personality")]
-        public bool? ConversationalPersonality { get; set; }
-
-        /// <summary>
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("high_empathy")]
-        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::RetellAI.JsonConverters.LegacyBooleanOrHandbookEntryConfigJsonConverter))]
-        public global::RetellAI.LegacyBooleanOrHandbookEntryConfig? HighEmpathy { get; set; }
+        public global::RetellAI.HandbookEntryConfig? HighEmpathy { get; set; }
 
         /// <summary>
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("ai_disclosure")]
-        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::RetellAI.JsonConverters.LegacyBooleanOrHandbookEntryConfigJsonConverter))]
-        public global::RetellAI.LegacyBooleanOrHandbookEntryConfig? AiDisclosure { get; set; }
+        public global::RetellAI.HandbookEntryConfig? AiDisclosure { get; set; }
 
         /// <summary>
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("scope_boundaries")]
-        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::RetellAI.JsonConverters.LegacyBooleanOrHandbookEntryConfigJsonConverter))]
-        public global::RetellAI.LegacyBooleanOrHandbookEntryConfig? ScopeBoundaries { get; set; }
+        public global::RetellAI.HandbookEntryConfig? ScopeBoundaries { get; set; }
 
         /// <summary>
         /// Additional properties that are not explicitly defined in the schema
@@ -68,12 +53,6 @@ namespace RetellAI
         /// <param name="conversational">
         /// Configuration for an enabled handbook. Omit custom_prompt or set it to null to use the Retell-provided prompt. An empty string intentionally injects no prompt for this handbook.
         /// </param>
-        /// <param name="defaultPersonality">
-        /// Legacy name for customer_support. Cannot be sent together with customer_support.
-        /// </param>
-        /// <param name="conversationalPersonality">
-        /// Legacy name for conversational. Cannot be sent together with conversational. Colloquial rewriting is not available for chat.
-        /// </param>
         /// <param name="highEmpathy"></param>
         /// <param name="aiDisclosure"></param>
         /// <param name="scopeBoundaries"></param>
@@ -83,16 +62,12 @@ namespace RetellAI
         public ChatHandbookConfig(
             global::RetellAI.HandbookEntryConfig? customerSupport,
             global::RetellAI.HandbookEntryConfig? conversational,
-            bool? defaultPersonality,
-            bool? conversationalPersonality,
-            global::RetellAI.LegacyBooleanOrHandbookEntryConfig? highEmpathy,
-            global::RetellAI.LegacyBooleanOrHandbookEntryConfig? aiDisclosure,
-            global::RetellAI.LegacyBooleanOrHandbookEntryConfig? scopeBoundaries)
+            global::RetellAI.HandbookEntryConfig? highEmpathy,
+            global::RetellAI.HandbookEntryConfig? aiDisclosure,
+            global::RetellAI.HandbookEntryConfig? scopeBoundaries)
         {
             this.CustomerSupport = customerSupport;
             this.Conversational = conversational;
-            this.DefaultPersonality = defaultPersonality;
-            this.ConversationalPersonality = conversationalPersonality;
             this.HighEmpathy = highEmpathy;
             this.AiDisclosure = aiDisclosure;
             this.ScopeBoundaries = scopeBoundaries;

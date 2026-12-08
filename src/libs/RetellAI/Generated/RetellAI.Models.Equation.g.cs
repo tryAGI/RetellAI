@@ -4,7 +4,7 @@
 namespace RetellAI
 {
     /// <summary>
-    ///
+    /// Deterministic comparison of dynamic variables.
     /// </summary>
     public sealed partial class Equation
     {

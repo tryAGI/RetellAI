@@ -28,37 +28,15 @@ namespace RetellAI.JsonConverters
             }
 
             var __score0 = 0;
-            var __score1 = 0;
-            if (__jsonProps.Contains("custom_prompt")) __score1++;
+            if (__jsonProps.Contains("custom_prompt")) __score0++;
             var __bestScore = 0;
             var __bestIndex = -1;
             if (__score0 > __bestScore) { __bestScore = __score0; __bestIndex = 0; }
-            if (__score1 > __bestScore) { __bestScore = __score1; __bestIndex = 1; }
 
-            bool? legacyBooleanOrHandbookEntryConfigVariant1 = default;
             global::RetellAI.HandbookEntryConfig? handbookEntryConfig = default;
             if (__bestIndex >= 0)
             {
                 if (__bestIndex == 0)
-                {
-                    try
-                    {
-                        var typeInfo = typeInfoResolver.GetTypeInfo(typeof(bool), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<bool> ??
-                                       throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(bool).Name}");
-                        legacyBooleanOrHandbookEntryConfigVariant1 = global::System.Text.Json.JsonSerializer.Deserialize(__rawJson, typeInfo);
-                    }
-                    catch (global::System.Text.Json.JsonException)
-                    {
-                    }
-                    catch (global::System.InvalidOperationException)
-                    {
-                    }
-                    catch (global::System.ArgumentOutOfRangeException __enumTokenException) when (__enumTokenException.ParamName == "reader")
-                    {
-                        // Legacy enum converters signal an incompatible JSON token with this exception.
-                    }
-                }
-                else if (__bestIndex == 1)
                 {
                     try
                     {
@@ -79,28 +57,7 @@ namespace RetellAI.JsonConverters
                 }
             }
 
-            if (legacyBooleanOrHandbookEntryConfigVariant1 == null && handbookEntryConfig == null)
-            {
-                try
-                {
-
-                    var typeInfo = typeInfoResolver.GetTypeInfo(typeof(bool), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<bool> ??
-                                   throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(bool).Name}");
-                    legacyBooleanOrHandbookEntryConfigVariant1 = global::System.Text.Json.JsonSerializer.Deserialize(__rawJson, typeInfo);
-                }
-                catch (global::System.Text.Json.JsonException)
-                {
-                }
-                catch (global::System.InvalidOperationException)
-                {
-                }
-                catch (global::System.ArgumentOutOfRangeException __enumTokenException) when (__enumTokenException.ParamName == "reader")
-                {
-                    // Legacy enum converters signal an incompatible JSON token with this exception.
-                }
-            }
-
-            if (legacyBooleanOrHandbookEntryConfigVariant1 == null && handbookEntryConfig == null)
+            if (handbookEntryConfig == null)
             {
                 try
                 {
@@ -122,8 +79,6 @@ namespace RetellAI.JsonConverters
             }
 
             var __value = new global::RetellAI.LegacyBooleanOrHandbookEntryConfig(
-                legacyBooleanOrHandbookEntryConfigVariant1,
-
                 handbookEntryConfig
                 );
 
@@ -139,13 +94,7 @@ namespace RetellAI.JsonConverters
             options = options ?? throw new global::System.ArgumentNullException(nameof(options));
             var typeInfoResolver = options.TypeInfoResolver ?? throw new global::System.InvalidOperationException("TypeInfoResolver is not set.");
 
-            if (value.IsLegacyBooleanOrHandbookEntryConfigVariant1)
-            {
-                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(bool), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<bool> ??
-                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(bool).Name}");
-                global::System.Text.Json.JsonSerializer.Serialize(writer, value.PickLegacyBooleanOrHandbookEntryConfigVariant1(), typeInfo);
-            }
-            else if (value.IsHandbookEntryConfig)
+            if (value.IsHandbookEntryConfig)
             {
                 var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::RetellAI.HandbookEntryConfig), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::RetellAI.HandbookEntryConfig?> ??
                                throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::RetellAI.HandbookEntryConfig).Name}");
