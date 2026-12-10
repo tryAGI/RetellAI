@@ -5,7 +5,7 @@ namespace RetellAI
     public partial interface IRetellAiClient
     {
         /// <summary>
-        /// Create a dialer campaign with the sequence the request carries, or the default sequence when it carries none. Without schedule_type the campaign is created in draft, which launch-campaign launches later. With schedule_type it is created launching, as launch-campaign would leave it, and becomes running or scheduled once its contacts have enrolled asynchronously; the request then needs everything a launch needs, such as contact_source and number_config's number_pool and number_rotation_mode, and fails with 422 when the campaign is not ready to launch.
+        /// Create an outbound campaign that calls or texts contacts through a sequence of steps. Without schedule_type it is only a draft and places no calls until launch-campaign launches it. For a one-off list of calls use create-batch-call. The campaign uses the sequence the request carries, or the default sequence when it carries none. With schedule_type it is created launching, as launch-campaign would leave it, and becomes running or scheduled once its contacts have enrolled asynchronously; the request then needs everything a launch needs, such as contact_source, a sequence whose every node has an outbound_agent (the default sequence has none), and number_config's number_pool and number_rotation_mode, and fails with 422 when the campaign is not ready to launch.
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -17,7 +17,7 @@ namespace RetellAI
             global::RetellAI.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
-        /// Create a dialer campaign with the sequence the request carries, or the default sequence when it carries none. Without schedule_type the campaign is created in draft, which launch-campaign launches later. With schedule_type it is created launching, as launch-campaign would leave it, and becomes running or scheduled once its contacts have enrolled asynchronously; the request then needs everything a launch needs, such as contact_source and number_config's number_pool and number_rotation_mode, and fails with 422 when the campaign is not ready to launch.
+        /// Create an outbound campaign that calls or texts contacts through a sequence of steps. Without schedule_type it is only a draft and places no calls until launch-campaign launches it. For a one-off list of calls use create-batch-call. The campaign uses the sequence the request carries, or the default sequence when it carries none. With schedule_type it is created launching, as launch-campaign would leave it, and becomes running or scheduled once its contacts have enrolled asynchronously; the request then needs everything a launch needs, such as contact_source, a sequence whose every node has an outbound_agent (the default sequence has none), and number_config's number_pool and number_rotation_mode, and fails with 422 when the campaign is not ready to launch.
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -29,7 +29,7 @@ namespace RetellAI
             global::RetellAI.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
-        /// Create a dialer campaign with the sequence the request carries, or the default sequence when it carries none. Without schedule_type the campaign is created in draft, which launch-campaign launches later. With schedule_type it is created launching, as launch-campaign would leave it, and becomes running or scheduled once its contacts have enrolled asynchronously; the request then needs everything a launch needs, such as contact_source and number_config's number_pool and number_rotation_mode, and fails with 422 when the campaign is not ready to launch.
+        /// Create an outbound campaign that calls or texts contacts through a sequence of steps. Without schedule_type it is only a draft and places no calls until launch-campaign launches it. For a one-off list of calls use create-batch-call. The campaign uses the sequence the request carries, or the default sequence when it carries none. With schedule_type it is created launching, as launch-campaign would leave it, and becomes running or scheduled once its contacts have enrolled asynchronously; the request then needs everything a launch needs, such as contact_source, a sequence whose every node has an outbound_agent (the default sequence has none), and number_config's number_pool and number_rotation_mode, and fails with 422 when the campaign is not ready to launch.
         /// </summary>
         /// <param name="name">
         /// Name of the campaign. Only used for your own reference.<br/>
@@ -52,7 +52,7 @@ namespace RetellAI
         /// Sequence fields, all optional. Omitted fields stay unchanged, null clears an optional field.
         /// </param>
         /// <param name="scheduleType">
-        /// Launch the campaign in this request, now or at schedule_timestamp. Omit to create a draft.
+        /// Launch the campaign in this request, now or at schedule_timestamp. Omit to create a draft, which places no calls until launch-campaign launches it.
         /// </param>
         /// <param name="scheduleTimestamp">
         /// Unix timestamp in milliseconds. Required when schedule_type is scheduled; must be in the future.<br/>

@@ -37,7 +37,7 @@ namespace RetellAI
             global::System.Net.Http.HttpResponseMessage httpResponseMessage);
 
         /// <summary>
-        /// Delete an existing chat
+        /// Delete an existing chat and its messages. An ongoing chat cannot be deleted; end it first with end-chat.
         /// </summary>
         /// <param name="chatId">
         /// Example: 16b980523634a6dc504898cda492e939
@@ -57,7 +57,7 @@ namespace RetellAI
             ).ConfigureAwait(false);
         }
         /// <summary>
-        /// Delete an existing chat
+        /// Delete an existing chat and its messages. An ongoing chat cannot be deleted; end it first with end-chat.
         /// </summary>
         /// <param name="chatId">
         /// Example: 16b980523634a6dc504898cda492e939

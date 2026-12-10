@@ -9,6 +9,7 @@ namespace RetellAI
     public sealed partial class AgentWeight
     {
         /// <summary>
+        /// Id of the agent to bind. Voice agents go in `inbound_agents` and `outbound_agents`, chat agents in `inbound_sms_agents` and `outbound_sms_agents`.<br/>
         /// Example: oBeDLoLOeuAbiuaMFXRtDOLriTJ5tSxD
         /// </summary>
         /// <example>oBeDLoLOeuAbiuaMFXRtDOLriTJ5tSxD</example>
@@ -42,6 +43,7 @@ namespace RetellAI
         /// Initializes a new instance of the <see cref="AgentWeight" /> class.
         /// </summary>
         /// <param name="agentId">
+        /// Id of the agent to bind. Voice agents go in `inbound_agents` and `outbound_agents`, chat agents in `inbound_sms_agents` and `outbound_sms_agents`.<br/>
         /// Example: oBeDLoLOeuAbiuaMFXRtDOLriTJ5tSxD
         /// </param>
         /// <param name="weight">

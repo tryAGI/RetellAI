@@ -93,7 +93,7 @@ namespace RetellAI
         public string? PhoneNumber { get; set; }
 
         /// <summary>
-        /// Outbound transport protocol to use for the phone number. Valid values are "TLS", "TCP" and "UDP". Default is "TCP". Bandwidth numbers only support "UDP".<br/>
+        /// Outbound transport protocol to use for the phone number. Valid values are "TLS", "TCP" and "UDP". Default is "TCP". For managed Twilio numbers, "TLS" enables TLS signaling and SRTP media in both directions. Telnyx numbers support "TCP" and "UDP". Bandwidth numbers only support "UDP".<br/>
         /// Example: TCP
         /// </summary>
         /// <example>TCP</example>
@@ -159,7 +159,7 @@ namespace RetellAI
         /// Example: +14157774444
         /// </param>
         /// <param name="transport">
-        /// Outbound transport protocol to use for the phone number. Valid values are "TLS", "TCP" and "UDP". Default is "TCP". Bandwidth numbers only support "UDP".<br/>
+        /// Outbound transport protocol to use for the phone number. Valid values are "TLS", "TCP" and "UDP". Default is "TCP". For managed Twilio numbers, "TLS" enables TLS signaling and SRTP media in both directions. Telnyx numbers support "TCP" and "UDP". Bandwidth numbers only support "UDP".<br/>
         /// Example: TCP
         /// </param>
         /// <param name="fallbackNumber">

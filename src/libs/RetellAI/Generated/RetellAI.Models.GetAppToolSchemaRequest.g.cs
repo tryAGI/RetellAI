@@ -16,7 +16,7 @@ namespace RetellAI
         public required string AppToolTemplateName { get; set; }
 
         /// <summary>
-        /// The input parameters resolved so far; empty on the first call.
+        /// The filled-in input schemas from earlier rounds, in order; empty on the first call.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("parameters")]
         public global::System.Collections.Generic.IList<global::RetellAI.ToolParameter>? Parameters { get; set; }
@@ -34,7 +34,7 @@ namespace RetellAI
         /// The app tool template name (the provider's catalog tool name).
         /// </param>
         /// <param name="parameters">
-        /// The input parameters resolved so far; empty on the first call.
+        /// The filled-in input schemas from earlier rounds, in order; empty on the first call.
         /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]

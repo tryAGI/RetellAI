@@ -5,7 +5,7 @@ namespace RetellAI
     public partial interface IRetellAiClient
     {
         /// <summary>
-        /// Get MCP tools for a specific agent
+        /// List the tools exposed by an MCP server in the `mcps` of the agent's Retell LLM or conversation flow. Use it to find tool names when adding MCP tools.
         /// </summary>
         /// <param name="agentId">
         /// Example: oBeDLoLOeuAbiuaMFXRtDOLriTJ5tSxD
@@ -30,7 +30,7 @@ namespace RetellAI
             global::RetellAI.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
-        /// Get MCP tools for a specific agent
+        /// List the tools exposed by an MCP server in the `mcps` of the agent's Retell LLM or conversation flow. Use it to find tool names when adding MCP tools.
         /// </summary>
         /// <param name="agentId">
         /// Example: oBeDLoLOeuAbiuaMFXRtDOLriTJ5tSxD

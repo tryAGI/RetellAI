@@ -5,7 +5,7 @@ namespace RetellAI
     public partial interface IRetellAiClient
     {
         /// <summary>
-        /// List the static catalog of available integration apps — provider, display name, description, and the tools each exposes. Not the organization's connected Apps.
+        /// Start here to give an agent an integration tool (a CRM, calendar, support desk and so on). Lists the static catalog of providers and the tools each offers; a tool's `name` is the `app_tool_template_name` for get-app-tool-schema. Not the organization's connected Apps (list-apps).
         /// </summary>
         /// <param name="privacyScope">
         /// Privacy scope of an integration function.
@@ -24,7 +24,7 @@ namespace RetellAI
             global::RetellAI.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
-        /// List the static catalog of available integration apps — provider, display name, description, and the tools each exposes. Not the organization's connected Apps.
+        /// Start here to give an agent an integration tool (a CRM, calendar, support desk and so on). Lists the static catalog of providers and the tools each offers; a tool's `name` is the `app_tool_template_name` for get-app-tool-schema. Not the organization's connected Apps (list-apps).
         /// </summary>
         /// <param name="privacyScope">
         /// Privacy scope of an integration function.

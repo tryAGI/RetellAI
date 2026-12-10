@@ -42,7 +42,7 @@ namespace RetellAI
             ref string content);
 
         /// <summary>
-        /// Create a batch call
+        /// Create a batch call, placing one outbound call per task from one number, now or at `trigger_timestamp`. For a single call use create-phone-call; for retries, SMS steps or follow-ups by outcome use create-campaign. `from_number` must have an outbound agent bound; a task's `override_agent_id` replaces it for that call.
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -64,7 +64,7 @@ namespace RetellAI
             return __response.Body;
         }
         /// <summary>
-        /// Create a batch call
+        /// Create a batch call, placing one outbound call per task from one number, now or at `trigger_timestamp`. For a single call use create-phone-call; for retries, SMS steps or follow-ups by outcome use create-campaign. `from_number` must have an outbound agent bound; a task's `override_agent_id` replaces it for that call.
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -580,7 +580,7 @@ namespace RetellAI
             }
         }
         /// <summary>
-        /// Create a batch call
+        /// Create a batch call, placing one outbound call per task from one number, now or at `trigger_timestamp`. For a single call use create-phone-call; for retries, SMS steps or follow-ups by outcome use create-campaign. `from_number` must have an outbound agent bound; a task's `override_agent_id` replaces it for that call.
         /// </summary>
         /// <param name="name">
         /// The name of the batch call. Only used for your own reference.<br/>

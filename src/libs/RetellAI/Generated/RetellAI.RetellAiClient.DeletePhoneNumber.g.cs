@@ -37,7 +37,7 @@ namespace RetellAI
             global::System.Net.Http.HttpResponseMessage httpResponseMessage);
 
         /// <summary>
-        /// Delete an existing phone number
+        /// Delete an existing phone number. A number bought from Retell is released back to its carrier, and you may not be able to buy it again.
         /// </summary>
         /// <param name="phoneNumber">
         /// Example: +14157774444
@@ -57,7 +57,7 @@ namespace RetellAI
             ).ConfigureAwait(false);
         }
         /// <summary>
-        /// Delete an existing phone number
+        /// Delete an existing phone number. A number bought from Retell is released back to its carrier, and you may not be able to buy it again.
         /// </summary>
         /// <param name="phoneNumber">
         /// Example: +14157774444

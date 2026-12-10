@@ -42,7 +42,7 @@ namespace RetellAI
             ref string content);
 
         /// <summary>
-        /// Create a chat completion message
+        /// Send a user message to an ongoing chat started by create-chat and get the agent's reply. Fails once the chat has ended. To test an agent without a chat, use agent-playground-completion.
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -64,7 +64,7 @@ namespace RetellAI
             return __response.Body;
         }
         /// <summary>
-        /// Create a chat completion message
+        /// Send a user message to an ongoing chat started by create-chat and get the agent's reply. Fails once the chat has ended. To test an agent without a chat, use agent-playground-completion.
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -691,7 +691,7 @@ namespace RetellAI
             }
         }
         /// <summary>
-        /// Create a chat completion message
+        /// Send a user message to an ongoing chat started by create-chat and get the agent's reply. Fails once the chat has ended. To test an agent without a chat, use agent-playground-completion.
         /// </summary>
         /// <param name="chatId">
         /// Unique id of the chat to create completion.<br/>

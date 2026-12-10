@@ -79,6 +79,13 @@ namespace RetellAI
         public global::System.Collections.Generic.Dictionary<string, string>? ResponseVariables { get; set; }
 
         /// <summary>
+        /// During voice calls, finish speaking before starting this function. If the caller interrupts the speech, start the function when playback stops. Cannot be enabled with speak_during_execution. Ignored for chat and pre/post-session tools.<br/>
+        /// Default Value: false
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("speak_before_execution")]
+        public bool? SpeakBeforeExecution { get; set; }
+
+        /// <summary>
         /// Determines whether the agent would say sentence like "One moment, let me check that." when executing the function. Recommend to turn on if your function call takes over 1s (including network) to complete, so that your agent remains responsive.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("speak_during_execution")]
@@ -91,7 +98,7 @@ namespace RetellAI
         public bool? SpeakAfterExecution { get; set; }
 
         /// <summary>
-        /// The description for the sentence agent say during execution. Only applicable when speak_during_execution is true. Can write what to say or even provide examples. The default is "The message you will say to callee when calling this tool. Make sure it fits into the conversation smoothly.".
+        /// The description for the sentence agent say during execution. Only applicable when speak_during_execution or speak_before_execution is true. Can write what to say or even provide examples. The default is "The message you will say to callee when calling this tool. Make sure it fits into the conversation smoothly.".
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("execution_message_description")]
         public string? ExecutionMessageDescription { get; set; }
@@ -174,6 +181,10 @@ namespace RetellAI
         /// A mapping of variable names to JSON paths in the response body. These values will be extracted from the response and made available as dynamic variables for use.<br/>
         /// Example: {"user_name":"data.user.name"}
         /// </param>
+        /// <param name="speakBeforeExecution">
+        /// During voice calls, finish speaking before starting this function. If the caller interrupts the speech, start the function when playback stops. Cannot be enabled with speak_during_execution. Ignored for chat and pre/post-session tools.<br/>
+        /// Default Value: false
+        /// </param>
         /// <param name="speakDuringExecution">
         /// Determines whether the agent would say sentence like "One moment, let me check that." when executing the function. Recommend to turn on if your function call takes over 1s (including network) to complete, so that your agent remains responsive.
         /// </param>
@@ -181,7 +192,7 @@ namespace RetellAI
         /// Determines whether the agent would call LLM another time and speak when the result of function is obtained. Usually this needs to get turned on so user can get update for the function call.
         /// </param>
         /// <param name="executionMessageDescription">
-        /// The description for the sentence agent say during execution. Only applicable when speak_during_execution is true. Can write what to say or even provide examples. The default is "The message you will say to callee when calling this tool. Make sure it fits into the conversation smoothly.".
+        /// The description for the sentence agent say during execution. Only applicable when speak_during_execution or speak_before_execution is true. Can write what to say or even provide examples. The default is "The message you will say to callee when calling this tool. Make sure it fits into the conversation smoothly.".
         /// </param>
         /// <param name="executionMessageType">
         /// Type of execution message. "prompt" means the agent will use execution_message_description as a prompt to generate the message. "static_text" means the agent will speak the execution_message_description directly. Defaults to "prompt".
@@ -215,6 +226,7 @@ namespace RetellAI
             global::RetellAI.ToolParameter? parameters,
             string? executionStatusVariable,
             global::System.Collections.Generic.Dictionary<string, string>? responseVariables,
+            bool? speakBeforeExecution,
             bool? speakDuringExecution,
             bool? speakAfterExecution,
             string? executionMessageDescription,
@@ -235,6 +247,7 @@ namespace RetellAI
             this.Parameters = parameters;
             this.ExecutionStatusVariable = executionStatusVariable;
             this.ResponseVariables = responseVariables;
+            this.SpeakBeforeExecution = speakBeforeExecution;
             this.SpeakDuringExecution = speakDuringExecution;
             this.SpeakAfterExecution = speakAfterExecution;
             this.ExecutionMessageDescription = executionMessageDescription;

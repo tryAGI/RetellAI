@@ -42,7 +42,7 @@ namespace RetellAI
             ref string content);
 
         /// <summary>
-        /// Add a community voice to the voice library
+        /// Add a voice found with search-community-voice to your voice library, passing the same `voice_provider` and the result's `provider_voice_id` (plus `public_user_id` for ElevenLabs). Returns the `voice_id` to set on an agent.
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -64,7 +64,7 @@ namespace RetellAI
             return __response.Body;
         }
         /// <summary>
-        /// Add a community voice to the voice library
+        /// Add a voice found with search-community-voice to your voice library, passing the same `voice_provider` and the result's `provider_voice_id` (plus `public_user_id` for ElevenLabs). Returns the `voice_id` to set on an agent.
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -580,7 +580,7 @@ namespace RetellAI
             }
         }
         /// <summary>
-        /// Add a community voice to the voice library
+        /// Add a voice found with search-community-voice to your voice library, passing the same `voice_provider` and the result's `provider_voice_id` (plus `public_user_id` for ElevenLabs). Returns the `voice_id` to set on an agent.
         /// </summary>
         /// <param name="voiceProvider">
         /// Voice provider to add the voice from.

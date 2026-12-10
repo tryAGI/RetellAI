@@ -5,7 +5,7 @@ namespace RetellAI
     public partial interface IRetellAiClient
     {
         /// <summary>
-        /// Update settings for a phone number. SIP codec preferences apply only to custom phone numbers.
+        /// Update settings for a phone number, such as the agents bound to it for inbound and outbound calls and SMS. SIP codec preferences apply only to custom phone numbers.
         /// </summary>
         /// <param name="phoneNumber">
         /// Example: +14157774444
@@ -21,7 +21,7 @@ namespace RetellAI
             global::RetellAI.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
-        /// Update settings for a phone number. SIP codec preferences apply only to custom phone numbers.
+        /// Update settings for a phone number, such as the agents bound to it for inbound and outbound calls and SMS. SIP codec preferences apply only to custom phone numbers.
         /// </summary>
         /// <param name="phoneNumber">
         /// Example: +14157774444
@@ -37,7 +37,7 @@ namespace RetellAI
             global::RetellAI.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
-        /// Update settings for a phone number. SIP codec preferences apply only to custom phone numbers.
+        /// Update settings for a phone number, such as the agents bound to it for inbound and outbound calls and SMS. SIP codec preferences apply only to custom phone numbers.
         /// </summary>
         /// <param name="phoneNumber">
         /// Example: +14157774444
@@ -91,7 +91,7 @@ namespace RetellAI
         /// Example: 123456
         /// </param>
         /// <param name="transport">
-        /// Outbound transport protocol to update for the phone number. Valid values are "TLS", "TCP" and "UDP". Default is "TCP".<br/>
+        /// Outbound transport protocol to update for the phone number. Valid values are "TLS", "TCP" and "UDP". Default is "TCP". For managed Twilio numbers, selecting "TLS" moves this number to a secure trunk for inbound and outbound calls. Selecting "TCP" or "UDP" moves it back to the default trunk.<br/>
         /// Example: TCP
         /// </param>
         /// <param name="fallbackNumber">

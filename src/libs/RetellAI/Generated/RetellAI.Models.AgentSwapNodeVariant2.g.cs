@@ -16,7 +16,7 @@ namespace RetellAI
         public global::RetellAI.AgentSwapNodeVariant2Type Type { get; set; }
 
         /// <summary>
-        /// The ID of the agent to swap to
+        /// The ID of the agent to swap to, or a dynamic variable like {{target_agent_id}}.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("agent_id")]
         [global::System.Text.Json.Serialization.JsonRequired]
@@ -93,7 +93,7 @@ namespace RetellAI
         /// Initializes a new instance of the <see cref="AgentSwapNodeVariant2" /> class.
         /// </summary>
         /// <param name="agentId">
-        /// The ID of the agent to swap to
+        /// The ID of the agent to swap to, or a dynamic variable like {{target_agent_id}}.
         /// </param>
         /// <param name="postCallAnalysisSetting"></param>
         /// <param name="edge">

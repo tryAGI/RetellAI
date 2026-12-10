@@ -5,7 +5,7 @@ namespace RetellAI
     public partial interface IRetellAiClient
     {
         /// <summary>
-        /// Create a chat session
+        /// Create a chat session with a chat agent, for a text chat in your own app. Send each user message with create-chat-completion, which returns the agent's reply, and end the chat with end-chat. For SMS use create-sms-chat.
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -17,7 +17,7 @@ namespace RetellAI
             global::RetellAI.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
-        /// Create a chat session
+        /// Create a chat session with a chat agent, for a text chat in your own app. Send each user message with create-chat-completion, which returns the agent's reply, and end the chat with end-chat. For SMS use create-sms-chat.
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -29,7 +29,7 @@ namespace RetellAI
             global::RetellAI.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
-        /// Create a chat session
+        /// Create a chat session with a chat agent, for a text chat in your own app. Send each user message with create-chat-completion, which returns the agent's reply, and end the chat with end-chat. For SMS use create-sms-chat.
         /// </summary>
         /// <param name="agentId">
         /// The chat agent to use for the chat.<br/>

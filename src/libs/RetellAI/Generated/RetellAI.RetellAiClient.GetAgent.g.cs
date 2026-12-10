@@ -44,7 +44,7 @@ namespace RetellAI
             ref string content);
 
         /// <summary>
-        /// Retrieve details of a specific agent
+        /// Retrieve details of a voice agent; for chat agents use get-chat-agent. Its prompt and the tools used during the conversation are on the Retell LLM or conversation flow named in `response_engine`; read them with get-retell-llm or get-conversation-flow, passing `response_engine.version`.
         /// </summary>
         /// <param name="agentId">
         /// Example: 16b980523634a6dc504898cda492e939
@@ -71,7 +71,7 @@ namespace RetellAI
             return __response.Body;
         }
         /// <summary>
-        /// Retrieve details of a specific agent
+        /// Retrieve details of a voice agent; for chat agents use get-chat-agent. Its prompt and the tools used during the conversation are on the Retell LLM or conversation flow named in `response_engine`; read them with get-retell-llm or get-conversation-flow, passing `response_engine.version`.
         /// </summary>
         /// <param name="agentId">
         /// Example: 16b980523634a6dc504898cda492e939

@@ -46,7 +46,7 @@ namespace RetellAI
             ref string content);
 
         /// <summary>
-        /// Update an existing conversation flow
+        /// Update a conversation flow's nodes, prompts, tools or knowledge bases; this is how to change what a flow agent says. Without `version` it edits the latest version. A published version cannot be edited, so create a new draft with create-agent-version first. A list you send, such as `nodes` or `tools`, replaces the stored list, so to change one node or tool send the full list from get-conversation-flow. Build App tools with get-app-tool-schema first.
         /// </summary>
         /// <param name="conversationFlowId"></param>
         /// <param name="version">
@@ -76,7 +76,7 @@ namespace RetellAI
             return __response.Body;
         }
         /// <summary>
-        /// Update an existing conversation flow
+        /// Update a conversation flow's nodes, prompts, tools or knowledge bases; this is how to change what a flow agent says. Without `version` it edits the latest version. A published version cannot be edited, so create a new draft with create-agent-version first. A list you send, such as `nodes` or `tools`, replaces the stored list, so to change one node or tool send the full list from get-conversation-flow. Build App tools with get-app-tool-schema first.
         /// </summary>
         /// <param name="conversationFlowId"></param>
         /// <param name="version">
@@ -677,7 +677,7 @@ namespace RetellAI
             }
         }
         /// <summary>
-        /// Update an existing conversation flow
+        /// Update a conversation flow's nodes, prompts, tools or knowledge bases; this is how to change what a flow agent says. Without `version` it edits the latest version. A published version cannot be edited, so create a new draft with create-agent-version first. A list you send, such as `nodes` or `tools`, replaces the stored list, so to change one node or tool send the full list from get-conversation-flow. Build App tools with get-app-tool-schema first.
         /// </summary>
         /// <param name="conversationFlowId"></param>
         /// <param name="version">

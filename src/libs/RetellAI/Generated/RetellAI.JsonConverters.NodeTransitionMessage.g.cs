@@ -36,11 +36,11 @@ namespace RetellAI.JsonConverters
                 // Legacy enum converters signal an incompatible JSON token with this exception.
             }
 
-            object? nodeTransitionMessageVariant2 = default;
+            global::RetellAI.NodeTransitionMessageVariant2? nodeTransitionMessageVariant2 = default;
             try
             {
-                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(object), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<object> ??
-                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(object).Name}");
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::RetellAI.NodeTransitionMessageVariant2), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::RetellAI.NodeTransitionMessageVariant2> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::RetellAI.NodeTransitionMessageVariant2).Name}");
                 nodeTransitionMessageVariant2 = global::System.Text.Json.JsonSerializer.Deserialize(__rawJson, typeInfo);
             }
             catch (global::System.Text.Json.JsonException)
@@ -94,8 +94,8 @@ namespace RetellAI.JsonConverters
             }
             if (value.IsNodeTransitionMessageVariant2)
             {
-                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(object), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<object?> ??
-                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(object).Name}");
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::RetellAI.NodeTransitionMessageVariant2), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::RetellAI.NodeTransitionMessageVariant2?> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::RetellAI.NodeTransitionMessageVariant2).Name}");
                 var __element1 = global::System.Text.Json.JsonSerializer.SerializeToElement(value.PickNodeTransitionMessageVariant2(), typeInfo);
                 if (__element1.ValueKind != global::System.Text.Json.JsonValueKind.Object)
                 {

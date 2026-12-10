@@ -105,7 +105,7 @@ namespace RetellAI
         public string? AuthPassword { get; set; }
 
         /// <summary>
-        /// Outbound transport protocol to update for the phone number. Valid values are "TLS", "TCP" and "UDP". Default is "TCP".<br/>
+        /// Outbound transport protocol to update for the phone number. Valid values are "TLS", "TCP" and "UDP". Default is "TCP". For managed Twilio numbers, selecting "TLS" moves this number to a secure trunk for inbound and outbound calls. Selecting "TCP" or "UDP" moves it back to the default trunk.<br/>
         /// Example: TCP
         /// </summary>
         /// <example>TCP</example>
@@ -186,7 +186,7 @@ namespace RetellAI
         /// Example: 123456
         /// </param>
         /// <param name="transport">
-        /// Outbound transport protocol to update for the phone number. Valid values are "TLS", "TCP" and "UDP". Default is "TCP".<br/>
+        /// Outbound transport protocol to update for the phone number. Valid values are "TLS", "TCP" and "UDP". Default is "TCP". For managed Twilio numbers, selecting "TLS" moves this number to a secure trunk for inbound and outbound calls. Selecting "TCP" or "UDP" moves it back to the default trunk.<br/>
         /// Example: TCP
         /// </param>
         /// <param name="fallbackNumber">

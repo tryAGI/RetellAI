@@ -29,7 +29,7 @@ namespace RetellAI
         public string? Description { get; set; }
 
         /// <summary>
-        /// The id of the agent to swap to.
+        /// The id of the agent to swap to, or a dynamic variable like {{target_agent_id}}.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("agent_id")]
         [global::System.Text.Json.Serialization.JsonRequired]
@@ -107,7 +107,7 @@ namespace RetellAI
         /// Name of the tool. Must be unique within all tools available to LLM at any given time (general tools + state tools + state edges).
         /// </param>
         /// <param name="agentId">
-        /// The id of the agent to swap to.
+        /// The id of the agent to swap to, or a dynamic variable like {{target_agent_id}}.
         /// </param>
         /// <param name="postCallAnalysisSetting"></param>
         /// <param name="type"></param>

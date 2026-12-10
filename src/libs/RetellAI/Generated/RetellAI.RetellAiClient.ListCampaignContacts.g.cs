@@ -44,7 +44,7 @@ namespace RetellAI
             ref string content);
 
         /// <summary>
-        /// List campaign contacts matched and ordered by the ClickHouse search index, then hydrated from DynamoDB.
+        /// List a campaign's enrolled contacts and where each is in its sequence, with filters and pagination. Use get-campaign-contact for one contact.
         /// </summary>
         /// <param name="campaignId"></param>
         /// <param name="request"></param>
@@ -69,7 +69,7 @@ namespace RetellAI
             return __response.Body;
         }
         /// <summary>
-        /// List campaign contacts matched and ordered by the ClickHouse search index, then hydrated from DynamoDB.
+        /// List a campaign's enrolled contacts and where each is in its sequence, with filters and pagination. Use get-campaign-contact for one contact.
         /// </summary>
         /// <param name="campaignId"></param>
         /// <param name="request"></param>
@@ -626,7 +626,7 @@ namespace RetellAI
             }
         }
         /// <summary>
-        /// List campaign contacts matched and ordered by the ClickHouse search index, then hydrated from DynamoDB.
+        /// List a campaign's enrolled contacts and where each is in its sequence, with filters and pagination. Use get-campaign-contact for one contact.
         /// </summary>
         /// <param name="campaignId"></param>
         /// <param name="limit">

@@ -44,7 +44,7 @@ namespace RetellAI
             ref string content);
 
         /// <summary>
-        /// Update an existing shared conversation flow component
+        /// Update an existing shared conversation flow component. Shared components have no versions, so the change applies at once to every flow that uses it, published versions included.
         /// </summary>
         /// <param name="conversationFlowComponentId"></param>
         /// <param name="request"></param>
@@ -69,7 +69,7 @@ namespace RetellAI
             return __response.Body;
         }
         /// <summary>
-        /// Update an existing shared conversation flow component
+        /// Update an existing shared conversation flow component. Shared components have no versions, so the change applies at once to every flow that uses it, published versions included.
         /// </summary>
         /// <param name="conversationFlowComponentId"></param>
         /// <param name="request"></param>
@@ -663,7 +663,7 @@ namespace RetellAI
             }
         }
         /// <summary>
-        /// Update an existing shared conversation flow component
+        /// Update an existing shared conversation flow component. Shared components have no versions, so the change applies at once to every flow that uses it, published versions included.
         /// </summary>
         /// <param name="conversationFlowComponentId"></param>
         /// <param name="name">

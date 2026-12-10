@@ -4,7 +4,7 @@
 namespace RetellAI
 {
     /// <summary>
-    /// Launch the campaign in this request, now or at schedule_timestamp. Omit to create a draft.
+    /// Launch the campaign in this request, now or at schedule_timestamp. Omit to create a draft, which places no calls until launch-campaign launches it.
     /// </summary>
     public enum CreateCampaignRequestScheduleType
     {

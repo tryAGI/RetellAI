@@ -50,9 +50,9 @@ namespace RetellAI
         ///
         /// </summary>
 #if NET6_0_OR_GREATER
-        public object? NodeTransitionMessageVariant2 { get; init; }
+        public global::RetellAI.NodeTransitionMessageVariant2? NodeTransitionMessageVariant2 { get; init; }
 #else
-        public object? NodeTransitionMessageVariant2 { get; }
+        public global::RetellAI.NodeTransitionMessageVariant2? NodeTransitionMessageVariant2 { get; }
 #endif
 
         /// <summary>
@@ -70,7 +70,7 @@ namespace RetellAI
 #if NET6_0_OR_GREATER
             [global::System.Diagnostics.CodeAnalysis.NotNullWhen(true)]
 #endif
-            out object? value)
+            out global::RetellAI.NodeTransitionMessageVariant2? value)
         {
             value = NodeTransitionMessageVariant2;
             return IsNodeTransitionMessageVariant2;
@@ -79,7 +79,7 @@ namespace RetellAI
         /// <summary>
         ///
         /// </summary>
-        public object PickNodeTransitionMessageVariant2() => NodeTransitionMessageVariant2 is { } value
+        public global::RetellAI.NodeTransitionMessageVariant2 PickNodeTransitionMessageVariant2() => NodeTransitionMessageVariant2 is { } value
             ? value
             : throw new global::System.InvalidOperationException($"Expected union variant 'NodeTransitionMessageVariant2' but the value was {ToString()}.");
         /// <summary>
@@ -108,9 +108,32 @@ namespace RetellAI
         /// <summary>
         ///
         /// </summary>
+        public static implicit operator NodeTransitionMessage(global::RetellAI.NodeTransitionMessageVariant2 value) => new NodeTransitionMessage((global::RetellAI.NodeTransitionMessageVariant2?)value);
+
+        /// <summary>
+        ///
+        /// </summary>
+        public static implicit operator global::RetellAI.NodeTransitionMessageVariant2?(NodeTransitionMessage @this) => @this.NodeTransitionMessageVariant2;
+
+        /// <summary>
+        ///
+        /// </summary>
+        public NodeTransitionMessage(global::RetellAI.NodeTransitionMessageVariant2? value)
+        {
+            NodeTransitionMessageVariant2 = value;
+        }
+
+        /// <summary>
+        ///
+        /// </summary>
+        public static NodeTransitionMessage FromNodeTransitionMessageVariant2(global::RetellAI.NodeTransitionMessageVariant2? value) => new NodeTransitionMessage(value);
+
+        /// <summary>
+        ///
+        /// </summary>
         public NodeTransitionMessage(
             global::RetellAI.NodeTransitionMessageBase? @base,
-            object? nodeTransitionMessageVariant2
+            global::RetellAI.NodeTransitionMessageVariant2? nodeTransitionMessageVariant2
             )
         {
             Base = @base;
@@ -146,7 +169,7 @@ namespace RetellAI
         /// </summary>
         public TResult? Match<TResult>(
             global::System.Func<global::RetellAI.NodeTransitionMessageBase, TResult>? @base = null,
-            global::System.Func<object, TResult>? nodeTransitionMessageVariant2 = null,
+            global::System.Func<global::RetellAI.NodeTransitionMessageVariant2, TResult>? nodeTransitionMessageVariant2 = null,
             bool validate = true)
         {
             if (validate)
@@ -172,7 +195,7 @@ namespace RetellAI
         public void Match(
             global::System.Action<global::RetellAI.NodeTransitionMessageBase>? @base = null,
 
-            global::System.Action<object>? nodeTransitionMessageVariant2 = null,
+            global::System.Action<global::RetellAI.NodeTransitionMessageVariant2>? nodeTransitionMessageVariant2 = null,
             bool validate = true)
         {
             if (validate)
@@ -195,7 +218,7 @@ namespace RetellAI
         /// </summary>
         public void Switch(
             global::System.Action<global::RetellAI.NodeTransitionMessageBase>? @base = null,
-            global::System.Action<object>? nodeTransitionMessageVariant2 = null,
+            global::System.Action<global::RetellAI.NodeTransitionMessageVariant2>? nodeTransitionMessageVariant2 = null,
             bool validate = true)
         {
             if (validate)
@@ -223,7 +246,7 @@ namespace RetellAI
                 Base,
                 typeof(global::RetellAI.NodeTransitionMessageBase),
                 NodeTransitionMessageVariant2,
-                typeof(object),
+                typeof(global::RetellAI.NodeTransitionMessageVariant2),
             };
             const int offset = unchecked((int)2166136261);
             const int prime = 16777619;
@@ -241,7 +264,7 @@ namespace RetellAI
         {
             return
                 global::System.Collections.Generic.EqualityComparer<global::RetellAI.NodeTransitionMessageBase?>.Default.Equals(Base, other.Base) &&
-                global::System.Collections.Generic.EqualityComparer<object?>.Default.Equals(NodeTransitionMessageVariant2, other.NodeTransitionMessageVariant2)
+                global::System.Collections.Generic.EqualityComparer<global::RetellAI.NodeTransitionMessageVariant2?>.Default.Equals(NodeTransitionMessageVariant2, other.NodeTransitionMessageVariant2)
                 ;
         }
 

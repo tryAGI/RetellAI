@@ -46,7 +46,7 @@ namespace RetellAI
             ref string content);
 
         /// <summary>
-        /// Update an existing chat agent
+        /// Update a chat agent's own settings; for voice agents use update-agent. The prompt and the tools used during the conversation live on its response engine; change them with update-retell-llm or update-conversation-flow. Without `version` it edits the latest version. A published version cannot be edited, so create a new draft with create-agent-version first. New chats run the latest version unless the chat or its number names an agent version, so they pick up the change; chats in progress keep the old settings.
         /// </summary>
         /// <param name="agentId">
         /// Example: 16b980523634a6dc504898cda492e939
@@ -78,7 +78,7 @@ namespace RetellAI
             return __response.Body;
         }
         /// <summary>
-        /// Update an existing chat agent
+        /// Update a chat agent's own settings; for voice agents use update-agent. The prompt and the tools used during the conversation live on its response engine; change them with update-retell-llm or update-conversation-flow. Without `version` it edits the latest version. A published version cannot be edited, so create a new draft with create-agent-version first. New chats run the latest version unless the chat or its number names an agent version, so they pick up the change; chats in progress keep the old settings.
         /// </summary>
         /// <param name="agentId">
         /// Example: 16b980523634a6dc504898cda492e939
@@ -646,7 +646,7 @@ namespace RetellAI
             }
         }
         /// <summary>
-        /// Update an existing chat agent
+        /// Update a chat agent's own settings; for voice agents use update-agent. The prompt and the tools used during the conversation live on its response engine; change them with update-retell-llm or update-conversation-flow. Without `version` it edits the latest version. A published version cannot be edited, so create a new draft with create-agent-version first. New chats run the latest version unless the chat or its number names an agent version, so they pick up the change; chats in progress keep the old settings.
         /// </summary>
         /// <param name="agentId">
         /// Example: 16b980523634a6dc504898cda492e939

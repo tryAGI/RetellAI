@@ -42,7 +42,7 @@ namespace RetellAI
             ref string content);
 
         /// <summary>
-        /// Import a phone number from custom telephony &amp; Bind agents
+        /// Import a phone number you own from custom telephony (SIP trunk) and bind agents to it. To buy a number from Retell, use create-phone-number instead.
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -64,7 +64,7 @@ namespace RetellAI
             return __response.Body;
         }
         /// <summary>
-        /// Import a phone number from custom telephony &amp; Bind agents
+        /// Import a phone number you own from custom telephony (SIP trunk) and bind agents to it. To buy a number from Retell, use create-phone-number instead.
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -543,7 +543,7 @@ namespace RetellAI
             }
         }
         /// <summary>
-        /// Import a phone number from custom telephony &amp; Bind agents
+        /// Import a phone number you own from custom telephony (SIP trunk) and bind agents to it. To buy a number from Retell, use create-phone-number instead.
         /// </summary>
         /// <param name="phoneNumber">
         /// The number you are trying to import in E.164 format of the number (+country code, then number with no space, no special characters), used as the unique identifier for phone number APIs.<br/>
