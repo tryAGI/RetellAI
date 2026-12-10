@@ -57,7 +57,7 @@ namespace RetellAI
         public global::RetellAI.CampaignSequenceInput? Sequence { get; set; }
 
         /// <summary>
-        /// Launch the campaign in this request, now or at schedule_timestamp. Omit to create a draft.
+        /// Launch the campaign in this request, now or at schedule_timestamp. Omit to create a draft, which places no calls until launch-campaign launches it.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("schedule_type")]
         [global::System.Text.Json.Serialization.JsonConverter(typeof(global::RetellAI.JsonConverters.CreateCampaignRequestScheduleTypeJsonConverter))]
@@ -101,7 +101,7 @@ namespace RetellAI
         /// Sequence fields, all optional. Omitted fields stay unchanged, null clears an optional field.
         /// </param>
         /// <param name="scheduleType">
-        /// Launch the campaign in this request, now or at schedule_timestamp. Omit to create a draft.
+        /// Launch the campaign in this request, now or at schedule_timestamp. Omit to create a draft, which places no calls until launch-campaign launches it.
         /// </param>
         /// <param name="scheduleTimestamp">
         /// Unix timestamp in milliseconds. Required when schedule_type is scheduled; must be in the future.<br/>

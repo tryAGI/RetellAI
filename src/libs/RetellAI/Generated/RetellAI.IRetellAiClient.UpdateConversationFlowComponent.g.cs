@@ -5,7 +5,7 @@ namespace RetellAI
     public partial interface IRetellAiClient
     {
         /// <summary>
-        /// Update an existing shared conversation flow component
+        /// Update an existing shared conversation flow component. Shared components have no versions, so the change applies at once to every flow that uses it, published versions included.
         /// </summary>
         /// <param name="conversationFlowComponentId"></param>
         /// <param name="request"></param>
@@ -19,7 +19,7 @@ namespace RetellAI
             global::RetellAI.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
-        /// Update an existing shared conversation flow component
+        /// Update an existing shared conversation flow component. Shared components have no versions, so the change applies at once to every flow that uses it, published versions included.
         /// </summary>
         /// <param name="conversationFlowComponentId"></param>
         /// <param name="request"></param>
@@ -33,7 +33,7 @@ namespace RetellAI
             global::RetellAI.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
-        /// Update an existing shared conversation flow component
+        /// Update an existing shared conversation flow component. Shared components have no versions, so the change applies at once to every flow that uses it, published versions included.
         /// </summary>
         /// <param name="conversationFlowComponentId"></param>
         /// <param name="name">

@@ -42,7 +42,7 @@ namespace RetellAI
             ref string content);
 
         /// <summary>
-        /// Create a batch test to run multiple test cases
+        /// Create a batch test that runs test case definitions from create-test-case-definition against a Retell LLM or conversation flow version that an agent uses, as in that agent's `response_engine`. Poll get-batch-test for its status and read each run with list-test-runs.
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -64,7 +64,7 @@ namespace RetellAI
             return __response.Body;
         }
         /// <summary>
-        /// Create a batch test to run multiple test cases
+        /// Create a batch test that runs test case definitions from create-test-case-definition against a Retell LLM or conversation flow version that an agent uses, as in that agent's `response_engine`. Poll get-batch-test for its status and read each run with list-test-runs.
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -617,7 +617,7 @@ namespace RetellAI
             }
         }
         /// <summary>
-        /// Create a batch test to run multiple test cases
+        /// Create a batch test that runs test case definitions from create-test-case-definition against a Retell LLM or conversation flow version that an agent uses, as in that agent's `response_engine`. Poll get-batch-test for its status and read each run with list-test-runs.
         /// </summary>
         /// <param name="testCaseDefinitionIds">
         /// Array of test case definition IDs to run

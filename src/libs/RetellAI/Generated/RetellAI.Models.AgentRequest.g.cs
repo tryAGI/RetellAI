@@ -40,7 +40,7 @@ namespace RetellAI
         public string? VersionTitle { get; set; }
 
         /// <summary>
-        /// Unique voice id used for the agent. Find list of available voices and their preview in Dashboard.<br/>
+        /// Unique voice id used for the agent. Use a `voice_id` from list-voices, or one returned by clone-voice or add-community-voice.<br/>
         /// Example: retell-Cimo
         /// </summary>
         /// <example>retell-Cimo</example>
@@ -496,7 +496,7 @@ namespace RetellAI
         /// Example: Production hotfix
         /// </param>
         /// <param name="voiceId">
-        /// Unique voice id used for the agent. Find list of available voices and their preview in Dashboard.<br/>
+        /// Unique voice id used for the agent. Use a `voice_id` from list-voices, or one returned by clone-voice or add-community-voice.<br/>
         /// Example: retell-Cimo
         /// </param>
         /// <param name="voiceModel">

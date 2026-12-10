@@ -9,7 +9,7 @@ namespace RetellAI
     public sealed partial class CpsConfig
     {
         /// <summary>
-        /// CPS limit for Twilio provider (1-5)<br/>
+        /// Outbound CPS for the standard Twilio trunk (TCP or UDP, 1-5). The Twilio TLS trunk is limited to 1 CPS.<br/>
         /// Example: 3
         /// </summary>
         /// <example>3</example>
@@ -42,7 +42,7 @@ namespace RetellAI
         /// Initializes a new instance of the <see cref="CpsConfig" /> class.
         /// </summary>
         /// <param name="twilio">
-        /// CPS limit for Twilio provider (1-5)<br/>
+        /// Outbound CPS for the standard Twilio trunk (TCP or UDP, 1-5). The Twilio TLS trunk is limited to 1 CPS.<br/>
         /// Example: 3
         /// </param>
         /// <param name="telnyx">

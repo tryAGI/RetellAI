@@ -5,7 +5,7 @@ namespace RetellAI
     public partial interface IRetellAiClient
     {
         /// <summary>
-        /// Create a new Retell LLM Response Engine that can be attached to an agent. This is used to generate response output for the agent.
+        /// Create a Retell LLM, the single-prompt response engine that holds an agent's prompt, first message and tools. Create it before the agent, then pass the returned `llm_id` in the `response_engine` of create-agent or create-chat-agent. For a node-based flow use create-conversation-flow instead.
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -17,7 +17,7 @@ namespace RetellAI
             global::RetellAI.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
-        /// Create a new Retell LLM Response Engine that can be attached to an agent. This is used to generate response output for the agent.
+        /// Create a Retell LLM, the single-prompt response engine that holds an agent's prompt, first message and tools. Create it before the agent, then pass the returned `llm_id` in the `response_engine` of create-agent or create-chat-agent. For a node-based flow use create-conversation-flow instead.
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -29,7 +29,7 @@ namespace RetellAI
             global::RetellAI.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
-        /// Create a new Retell LLM Response Engine that can be attached to an agent. This is used to generate response output for the agent.
+        /// Create a Retell LLM, the single-prompt response engine that holds an agent's prompt, first message and tools. Create it before the agent, then pass the returned `llm_id` in the `response_engine` of create-agent or create-chat-agent. For a node-based flow use create-conversation-flow instead.
         /// </summary>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>

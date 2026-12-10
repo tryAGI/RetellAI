@@ -5,7 +5,7 @@ namespace RetellAI
     public partial interface IRetellAiClient
     {
         /// <summary>
-        /// Delete an existing chat
+        /// Delete an existing chat and its messages. An ongoing chat cannot be deleted; end it first with end-chat.
         /// </summary>
         /// <param name="chatId">
         /// Example: 16b980523634a6dc504898cda492e939
@@ -18,7 +18,7 @@ namespace RetellAI
             global::RetellAI.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
-        /// Delete an existing chat
+        /// Delete an existing chat and its messages. An ongoing chat cannot be deleted; end it first with end-chat.
         /// </summary>
         /// <param name="chatId">
         /// Example: 16b980523634a6dc504898cda492e939

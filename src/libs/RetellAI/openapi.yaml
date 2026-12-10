@@ -2,7 +2,7 @@ openapi: 3.0.3
 info:
   title: Retell SDK
   version: 3.0.0
-  x-retell-spec-revision: 2026-12-07-83a2dd5
+  x-retell-spec-revision: 2026-12-10-c4a2b5c
   contact:
     name: Retell Support
     url: https://www.retellai.com/
@@ -907,6 +907,7 @@ components:
           type: string
           minLength: 1
           example: oBeDLoLOeuAbiuaMFXRtDOLriTJ5tSxD
+          description: Id of the agent to bind. Voice agents go in `inbound_agents` and `outbound_agents`, chat agents in `inbound_sms_agents` and `outbound_sms_agents`.
         agent_version:
           $ref: '#/components/schemas/AgentVersionReference'
         weight:
@@ -1098,7 +1099,7 @@ components:
         voice_id:
           type: string
           example: retell-Cimo
-          description: Unique voice id used for the agent. Find list of available voices and their preview in Dashboard.
+          description: Unique voice id used for the agent. Use a `voice_id` from list-voices, or one returned by clone-voice or add-community-voice.
         voice_model:
           type: string
           enum:
@@ -1730,7 +1731,7 @@ components:
             description: Type of the node
           agent_id:
             type: string
-            description: The ID of the agent to swap to
+            description: The ID of the agent to swap to, or a dynamic variable like {{target_agent_id}}.
           agent_version:
             $ref: '#/components/schemas/AgentVersionReference'
             description: The version of the agent to swap to. If not specified, will use the latest version
@@ -1775,7 +1776,7 @@ components:
         agent_id:
           type: string
           minLength: 1
-          description: The id of the agent to swap to.
+          description: The id of the agent to swap to, or a dynamic variable like {{target_agent_id}}.
         agent_version:
           $ref: '#/components/schemas/AgentVersionReference'
           description: The version of the agent to swap to. If not specified, will use the latest version.
@@ -4157,7 +4158,7 @@ components:
           nullable: true
           minimum: 1
           maximum: 5
-          description: CPS limit for Twilio provider (1-5)
+          description: Outbound CPS for the standard Twilio trunk (TCP or UDP, 1-5). The Twilio TLS trunk is limited to 1 CPS.
           example: 3
         telnyx:
           type: integer
@@ -4324,6 +4325,11 @@ components:
           example:
             user_name: data.user.name
           description: A mapping of variable names to JSON paths in the response body. These values will be extracted from the response and made available as dynamic variables for use.
+        speak_before_execution:
+          type: boolean
+          default: false
+          description: During voice calls, finish speaking before starting this function. If the caller interrupts the speech, start the function when playback stops. Cannot be enabled with speak_during_execution.
+            Ignored for chat and pre/post-session tools.
         speak_during_execution:
           type: boolean
           description: Determines whether the agent would say sentence like "One moment, let me check that." when executing the function. Recommend to turn on if your function call takes over 1s (including
@@ -4334,8 +4340,8 @@ components:
             call.
         execution_message_description:
           type: string
-          description: The description for the sentence agent say during execution. Only applicable when speak_during_execution is true. Can write what to say or even provide examples. The default is "The
-            message you will say to callee when calling this tool. Make sure it fits into the conversation smoothly.".
+          description: The description for the sentence agent say during execution. Only applicable when speak_during_execution or speak_before_execution is true. Can write what to say or even provide examples.
+            The default is "The message you will say to callee when calling this tool. Make sure it fits into the conversation smoothly.".
         execution_message_type:
           type: string
           enum:
@@ -4479,6 +4485,11 @@ components:
         description:
           type: string
           description: Only applies to during conversation functions; ignored by the pre/post conversation. Overrides the catalog template's LLM-facing description.
+        speak_before_execution:
+          type: boolean
+          default: false
+          description: During voice calls, finish speaking before starting this function. If the caller interrupts the speech, start the function when playback stops. Cannot be enabled with speak_during_execution.
+            Ignored for chat and pre/post-session tools.
         speak_during_execution:
           type: boolean
           description: Only applies to during conversation functions; ignored by the pre/post conversation. If true, will speak during execution.
@@ -4490,7 +4501,7 @@ components:
         execution_message_description:
           type: string
           description: Only applies to during conversation functions; ignored by the pre/post conversation. The message for the agent to speak when executing the tool. Only applicable when speak_during_execution
-            is true.
+            or speak_before_execution is true.
         execution_message_type:
           type: string
           enum:
@@ -5568,6 +5579,11 @@ components:
             - local
             - shared
             description: Tool type for function nodes
+          speak_before_execution:
+            type: boolean
+            default: false
+            description: During voice calls, finish speaking before starting this function. If the caller interrupts the speech, start the function when playback stops. Cannot be enabled with speak_during_execution.
+              Ignored for chat and pre/post-session tools.
           speak_during_execution:
             type: boolean
             description: Whether to speak during tool execution
@@ -6929,6 +6945,13 @@ components:
       - required:
         - message_id
         - created_timestamp
+        properties:
+          edge_id:
+            type: string
+            description: Id of the edge that this transition followed. Set only on normal transitions.
+          go_back_condition_id:
+            type: string
+            description: Id of the go-back condition that this transition met. Set only on global_go_back transitions.
     NodeTransitionUtterance:
       type: object
       required:
@@ -6964,6 +6987,12 @@ components:
           - normal
           description: How this node was reached. "global" means a global node transition, "global_go_back" means returning from a global node, "interrupt_go_back" means going back due to user interruption,
             and "normal" means a regular edge transition.
+        edge_id:
+          type: string
+          description: Id of the edge that this transition followed. Set only on normal transitions.
+        go_back_condition_id:
+          type: string
+          description: Id of the go-back condition that this transition met. Set only on global_go_back transitions.
     NullableLLMModel:
       type: string
       enum:
@@ -13028,7 +13057,7 @@ paths:
           type: string
           example: kb_1234567890
         required: true
-        description: The knowledge base id to delete source from.
+        description: The knowledge base id to add sources to.
       requestBody:
         required: true
         content:
@@ -13054,7 +13083,8 @@ paths:
           $ref: '#/components/responses/InternalServerError'
   /create-agent:
     post:
-      description: Create a new agent
+      description: Create a voice agent, for phone and web calls; for chat or SMS use create-chat-agent. Create its response engine first, usually a Retell LLM (create-retell-llm) or conversation flow (create-conversation-flow),
+        and pass its id in `response_engine`. The prompt and the tools used during the conversation live on the response engine; the voice (`voice_id`) and call settings live on the agent.
       operationId: createAgent
       requestBody:
         required: true
@@ -13089,7 +13119,8 @@ paths:
           $ref: '#/components/responses/InternalServerError'
   /create-batch-call:
     post:
-      description: Create a batch call
+      description: Create a batch call, placing one outbound call per task from one number, now or at `trigger_timestamp`. For a single call use create-phone-call; for retries, SMS steps or follow-ups by
+        outcome use create-campaign. `from_number` must have an outbound agent bound; a task's `override_agent_id` replaces it for that call.
       operationId: createBatchCall
       requestBody:
         required: true
@@ -13143,7 +13174,8 @@ paths:
           $ref: '#/components/responses/InternalServerError'
   /create-batch-test:
     post:
-      description: Create a batch test to run multiple test cases
+      description: Create a batch test that runs test case definitions from create-test-case-definition against a Retell LLM or conversation flow version that an agent uses, as in that agent's `response_engine`.
+        Poll get-batch-test for its status and read each run with list-test-runs.
       operationId: createBatchTest
       requestBody:
         required: true
@@ -13184,11 +13216,10 @@ paths:
           $ref: '#/components/responses/InternalServerError'
   /create-campaign:
     post:
-      description: 'Create a dialer campaign with the sequence the request carries, or the default sequence when it carries none. Without schedule_type the campaign is created in draft, which launch-campaign
-        launches later. With schedule_type it is created launching, as launch-campaign would leave it, and becomes running or scheduled once its contacts have enrolled asynchronously; the request then needs
-        everything a launch needs, such as contact_source and number_config''s number_pool and number_rotation_mode, and fails with 422 when the campaign is not ready to launch.
-
-        '
+      description: Create an outbound campaign that calls or texts contacts through a sequence of steps. Without schedule_type it is only a draft and places no calls until launch-campaign launches it. For
+        a one-off list of calls use create-batch-call. The campaign uses the sequence the request carries, or the default sequence when it carries none. With schedule_type it is created launching, as launch-campaign
+        would leave it, and becomes running or scheduled once its contacts have enrolled asynchronously; the request then needs everything a launch needs, such as contact_source, a sequence whose every
+        node has an outbound_agent (the default sequence has none), and number_config's number_pool and number_rotation_mode, and fails with 422 when the campaign is not ready to launch.
       operationId: createCampaign
       x-retell-sdk-resource: campaign
       x-retell-sdk-method: create
@@ -13236,7 +13267,7 @@ paths:
                   enum:
                   - now
                   - scheduled
-                  description: Launch the campaign in this request, now or at schedule_timestamp. Omit to create a draft.
+                  description: Launch the campaign in this request, now or at schedule_timestamp. Omit to create a draft, which places no calls until launch-campaign launches it.
                 schedule_timestamp:
                   type: number
                   example: 1735718400000
@@ -13383,6 +13414,7 @@ paths:
         required: true
         schema:
           type: string
+        description: Unique id of the contact's enrollment in the campaign, the `campaign_contact_id` returned by list-campaign-contacts.
       responses:
         '200':
           description: Successfully retrieved the campaign contact.
@@ -13402,7 +13434,7 @@ paths:
           $ref: '#/components/responses/InternalServerError'
   /list-campaign-contacts/{campaign_id}:
     post:
-      description: List campaign contacts matched and ordered by the ClickHouse search index, then hydrated from DynamoDB.
+      description: List a campaign's enrolled contacts and where each is in its sequence, with filters and pagination. Use get-campaign-contact for one contact.
       operationId: listCampaignContacts
       x-retell-sdk-resource: campaign_contact
       x-retell-sdk-method: list
@@ -13453,6 +13485,7 @@ paths:
         required: true
         schema:
           type: string
+        description: Unique id of the contact's enrollment in the campaign, the `campaign_contact_id` returned by list-campaign-contacts.
       responses:
         '200':
           description: The contact is stopped. Stopping a contact that is already stopped returns 200 as well.
@@ -14058,7 +14091,8 @@ paths:
           $ref: '#/components/responses/InternalServerError'
   /create-test-case-definition:
     post:
-      description: Create a new test case definition
+      description: Create a test case definition, a simulated conversation (a user prompt to play and metrics to evaluate) for a Retell LLM or conversation flow that an agent uses. Run definitions with
+        create-batch-test.
       operationId: createTestCaseDefinition
       requestBody:
         required: true
@@ -14319,7 +14353,7 @@ paths:
         schema:
           type: string
         required: true
-        description: ID of the test case job to retrieve
+        description: ID of the test case job to retrieve, the `test_case_job_id` returned by list-test-runs.
       responses:
         '200':
           description: Test case job retrieved successfully
@@ -14378,7 +14412,8 @@ paths:
           $ref: '#/components/responses/InternalServerError'
   /create-chat-agent:
     post:
-      description: Create a new chat agent
+      description: Create a chat agent, for create-chat and create-sms-chat; for phone or web calls use create-agent. Create its response engine first, usually a Retell LLM (create-retell-llm) or conversation
+        flow (create-conversation-flow), and pass its id in `response_engine`. The prompt and the tools used during the conversation live on the response engine.
       operationId: createChatAgent
       requestBody:
         required: true
@@ -14406,8 +14441,9 @@ paths:
           $ref: '#/components/responses/InternalServerError'
   /agent-playground-completion/{agent_id}:
     post:
-      description: Stateless playground completion. Send the full conversation history (same shape as chat completion messages) and receive only the newly generated messages. Nothing is persisted server-side
-        — the caller manages conversation state. Payment agents only support audio testing and cannot use this endpoint.
+      description: Test an agent's next reply to a conversation you supply, without starting a chat or call. Send the full conversation history (same shape as chat completion messages) and receive only
+        the newly generated messages. Nothing is persisted server-side — the caller manages conversation state. For a real chat session use create-chat. Payment agents only support audio testing and cannot
+        use this endpoint.
       operationId: agentPlaygroundCompletion
       parameters:
       - name: agent_id
@@ -14523,7 +14559,7 @@ paths:
           $ref: '#/components/responses/InternalServerError'
   /create-chat-completion:
     post:
-      description: Create a chat completion message
+      description: Send a user message to an ongoing chat started by create-chat and get the agent's reply. Fails once the chat has ended. To test an agent without a chat, use agent-playground-completion.
       operationId: createChatCompletion
       requestBody:
         required: true
@@ -14579,7 +14615,8 @@ paths:
           $ref: '#/components/responses/InternalServerError'
   /create-chat:
     post:
-      description: Create a chat session
+      description: Create a chat session with a chat agent, for a text chat in your own app. Send each user message with create-chat-completion, which returns the agent's reply, and end the chat with end-chat.
+        For SMS use create-sms-chat.
       operationId: createChat
       requestBody:
         required: true
@@ -14659,7 +14696,8 @@ paths:
           $ref: '#/components/responses/InternalServerError'
   /create-conversation-flow:
     post:
-      description: Create a new Conversation Flow that can be attached to an agent. This is used to generate response output for the agent.
+      description: Create a conversation flow, the node-based response engine that holds an agent's nodes, prompts and tools. Create it before the agent, then pass the returned `conversation_flow_id` in
+        the `response_engine` of create-agent or create-chat-agent. For a single prompt use create-retell-llm instead.
       operationId: createConversationFlow
       requestBody:
         required: true
@@ -14722,7 +14760,8 @@ paths:
           $ref: '#/components/responses/InternalServerError'
   /create-knowledge-base:
     post:
-      description: Create a new knowledge base
+      description: Create a new knowledge base from files, URLs or text. Indexing runs in the background; poll get-knowledge-base until its `status` is `complete` (or `error`). To let an agent use it, add
+        the returned `knowledge_base_id` to `knowledge_base_ids` on its Retell LLM (update-retell-llm) or conversation flow (update-conversation-flow).
       operationId: createKnowledgeBase
       requestBody:
         required: true
@@ -14749,7 +14788,7 @@ paths:
           $ref: '#/components/responses/InternalServerError'
   /create-phone-number:
     post:
-      description: Buy a new phone number & Bind agents
+      description: Buy a new phone number from Retell and bind agents to it. To use a number from your own carrier or SIP trunk, use import-phone-number instead.
       operationId: createPhoneNumber
       requestBody:
         required: true
@@ -14831,7 +14870,8 @@ paths:
                 transport:
                   type: string
                   example: TCP
-                  description: Outbound transport protocol to use for the phone number. Valid values are "TLS", "TCP" and "UDP". Default is "TCP". Bandwidth numbers only support "UDP".
+                  description: Outbound transport protocol to use for the phone number. Valid values are "TLS", "TCP" and "UDP". Default is "TCP". For managed Twilio numbers, "TLS" enables TLS signaling
+                    and SRTP media in both directions. Telnyx numbers support "TCP" and "UDP". Bandwidth numbers only support "UDP".
                   nullable: true
                 fallback_number:
                   type: string
@@ -14854,7 +14894,8 @@ paths:
           $ref: '#/components/responses/InternalServerError'
   /create-retell-llm:
     post:
-      description: Create a new Retell LLM Response Engine that can be attached to an agent. This is used to generate response output for the agent.
+      description: Create a Retell LLM, the single-prompt response engine that holds an agent's prompt, first message and tools. Create it before the agent, then pass the returned `llm_id` in the `response_engine`
+        of create-agent or create-chat-agent. For a node-based flow use create-conversation-flow instead.
       operationId: createRetellLLM
       requestBody:
         required: true
@@ -14877,8 +14918,8 @@ paths:
           $ref: '#/components/responses/InternalServerError'
   /create-sms-chat:
     post:
-      description: Start an outbound SMS chat conversation with a phone number using the specified agent. The agent must be configured for chat mode. The initial SMS message will be automatically generated
-        and sent based on the agent's configuration.
+      description: Start an outbound SMS chat conversation with a phone number. The agent is `override_agent_id`, or else the `from_number`'s outbound SMS agent, and must be a chat agent (create-chat-agent);
+        with neither, the request fails. The initial SMS message will be automatically generated and sent based on the agent's configuration.
       operationId: createSmsChat
       requestBody:
         required: true
@@ -14969,7 +15010,7 @@ paths:
           $ref: '#/components/responses/InternalServerError'
   /delete-chat/{chat_id}:
     delete:
-      description: Delete an existing chat
+      description: Delete an existing chat and its messages. An ongoing chat cannot be deleted; end it first with end-chat.
       operationId: deleteChat
       parameters:
       - in: path
@@ -15085,7 +15126,7 @@ paths:
           type: string
           example: source_1234567890
         required: true
-        description: The source id to delete.
+        description: The source id to delete, from the knowledge base's `knowledge_base_sources` in get-knowledge-base.
       responses:
         '200':
           description: Successfully deleted a source from a knowledge base.
@@ -15126,7 +15167,7 @@ paths:
           $ref: '#/components/responses/InternalServerError'
   /delete-phone-number/{phone_number}:
     delete:
-      description: Delete an existing phone number
+      description: Delete an existing phone number. A number bought from Retell is released back to its carrier, and you may not be able to buy it again.
       operationId: deletePhoneNumber
       parameters:
       - in: path
@@ -15245,7 +15286,8 @@ paths:
           $ref: '#/components/responses/InternalServerError'
   /get-agent/{agent_id}:
     get:
-      description: Retrieve details of a specific agent
+      description: Retrieve details of a voice agent; for chat agents use get-chat-agent. Its prompt and the tools used during the conversation are on the Retell LLM or conversation flow named in `response_engine`;
+        read them with get-retell-llm or get-conversation-flow, passing `response_engine.version`.
       operationId: getAgent
       parameters:
       - in: path
@@ -15261,7 +15303,7 @@ paths:
         schema:
           $ref: '#/components/schemas/AgentVersionReference'
         required: false
-        description: Optional version of the API to use for this request. If not provided, will default to latest version.
+        description: Agent version to retrieve. Accepts a version number from list-agent-versions, `latest`, `latest_published` or a version tag. Defaults to the latest version.
       responses:
         '200':
           description: Successfully retrieved an agent.
@@ -15298,7 +15340,8 @@ paths:
           $ref: '#/components/responses/InternalServerError'
   /get-chat-agent/{agent_id}:
     get:
-      description: Retrieve details of a specific chat agent
+      description: Retrieve details of a chat agent; for voice agents use get-agent. Its prompt and the tools used during the conversation are on the Retell LLM or conversation flow named in `response_engine`;
+        read them with get-retell-llm or get-conversation-flow, passing `response_engine.version`.
       operationId: getChatAgent
       parameters:
       - in: path
@@ -15314,7 +15357,7 @@ paths:
         schema:
           $ref: '#/components/schemas/AgentVersionReference'
         required: false
-        description: Optional version of the API to use for this request. If not provided, will default to latest version.
+        description: Chat agent version to retrieve. Accepts a version number from list-agent-versions, `latest`, `latest_published` or a version tag. Defaults to the latest version.
       responses:
         '200':
           description: Successfully retrieved the chat agent.
@@ -15619,7 +15662,7 @@ paths:
           $ref: '#/components/responses/InternalServerError'
   /get-mcp-tools/{agent_id}:
     get:
-      description: Get MCP tools for a specific agent
+      description: List the tools exposed by an MCP server in the `mcps` of the agent's Retell LLM or conversation flow. Use it to find tool names when adding MCP tools.
       operationId: getMCPTools
       parameters:
       - in: path
@@ -15713,7 +15756,7 @@ paths:
           type: integer
           example: 1
         required: false
-        description: Optional version of the API to use for this request. Default to latest version.
+        description: Retell LLM version to retrieve, such as the `version` in an agent's `response_engine`. Defaults to the latest version.
       responses:
         '200':
           description: Successfully retrieved an Retell LLM Response Engine.
@@ -15811,7 +15854,8 @@ paths:
           $ref: '#/components/responses/InternalServerError'
   /add-community-voice:
     post:
-      description: Add a community voice to the voice library
+      description: Add a voice found with search-community-voice to your voice library, passing the same `voice_provider` and the result's `provider_voice_id` (plus `public_user_id` for ElevenLabs). Returns
+        the `voice_id` to set on an agent.
       operationId: addCommunityVoice
       requestBody:
         required: true
@@ -15921,7 +15965,7 @@ paths:
           $ref: '#/components/responses/InternalServerError'
   /import-phone-number:
     post:
-      description: Import a phone number from custom telephony & Bind agents
+      description: Import a phone number you own from custom telephony (SIP trunk) and bind agents to it. To buy a number from Retell, use create-phone-number instead.
       operationId: importPhoneNumber
       requestBody:
         required: true
@@ -16312,7 +16356,8 @@ paths:
           $ref: '#/components/responses/InternalServerError'
   /create-agent-version/{agent_id}:
     post:
-      description: Create a new draft agent version from a base version.
+      description: Create a new draft agent version from a base version, to change an agent whose latest version is published. It also creates a draft of the agent's Retell LLM or conversation flow with
+        the same version number. Edit the drafts with update-agent or update-chat-agent and update-retell-llm or update-conversation-flow, then publish them with publish-agent-version.
       operationId: createAgentVersion
       parameters:
       - in: path
@@ -16350,7 +16395,8 @@ paths:
           $ref: '#/components/responses/InternalServerError'
   /publish-agent-version/{agent_id}:
     post:
-      description: Publish an existing draft version in place.
+      description: Publish an existing draft version in place, together with its Retell LLM or conversation flow version. Published versions cannot be edited. Calls and numbers bound to `latest_published`
+        switch to it; those bound to a version number do not.
       operationId: publishAgentVersion
       parameters:
       - in: path
@@ -16592,7 +16638,9 @@ paths:
           $ref: '#/components/responses/InternalServerError'
   /update-agent/{agent_id}:
     patch:
-      description: Update an existing agent's latest draft version
+      description: Update a voice agent's own settings, such as voice, language and webhook; for chat agents use update-chat-agent. The prompt and the tools used during the conversation live on its response
+        engine; change them with update-retell-llm or update-conversation-flow. Without `version` it edits the latest version. A published version cannot be edited, so create a new draft with create-agent-version
+        first. New calls run the latest version unless the call or its number names an agent version, so they pick up the change; calls in progress keep the old settings.
       operationId: updateAgent
       parameters:
       - in: path
@@ -16608,7 +16656,7 @@ paths:
         schema:
           $ref: '#/components/schemas/AgentVersionReference'
         required: false
-        description: Optional version of the API to use for this request. Default to latest version.
+        description: Agent version to update. Defaults to the latest version.
       requestBody:
         required: true
         content:
@@ -16677,7 +16725,9 @@ paths:
           $ref: '#/components/responses/InternalServerError'
   /update-chat-agent/{agent_id}:
     patch:
-      description: Update an existing chat agent
+      description: Update a chat agent's own settings; for voice agents use update-agent. The prompt and the tools used during the conversation live on its response engine; change them with update-retell-llm
+        or update-conversation-flow. Without `version` it edits the latest version. A published version cannot be edited, so create a new draft with create-agent-version first. New chats run the latest
+        version unless the chat or its number names an agent version, so they pick up the change; chats in progress keep the old settings.
       operationId: updateChatAgent
       parameters:
       - in: path
@@ -16693,7 +16743,7 @@ paths:
         schema:
           $ref: '#/components/schemas/AgentVersionReference'
         required: false
-        description: Optional version of the API to use for this request. Default to latest version.
+        description: Chat agent version to update. Defaults to the latest version.
       requestBody:
         required: true
         content:
@@ -16795,7 +16845,7 @@ paths:
           $ref: '#/components/responses/InternalServerError'
   /update-conversation-flow-component/{conversation_flow_component_id}:
     patch:
-      description: Update an existing shared conversation flow component
+      description: Update an existing shared conversation flow component. Shared components have no versions, so the change applies at once to every flow that uses it, published versions included.
       operationId: updateConversationFlowComponent
       parameters:
       - in: path
@@ -16831,7 +16881,9 @@ paths:
           $ref: '#/components/responses/InternalServerError'
   /update-conversation-flow/{conversation_flow_id}:
     patch:
-      description: Update an existing conversation flow
+      description: Update a conversation flow's nodes, prompts, tools or knowledge bases; this is how to change what a flow agent says. Without `version` it edits the latest version. A published version
+        cannot be edited, so create a new draft with create-agent-version first. A list you send, such as `nodes` or `tools`, replaces the stored list, so to change one node or tool send the full list from
+        get-conversation-flow. Build App tools with get-app-tool-schema first.
       operationId: updateConversationFlow
       parameters:
       - in: path
@@ -16874,7 +16926,7 @@ paths:
           $ref: '#/components/responses/InternalServerError'
   /update-phone-number/{phone_number}:
     patch:
-      description: Update settings for a phone number. SIP codec preferences apply only to custom phone numbers.
+      description: Update settings for a phone number, such as the agents bound to it for inbound and outbound calls and SMS. SIP codec preferences apply only to custom phone numbers.
       operationId: updatePhoneNumber
       parameters:
       - in: path
@@ -16973,7 +17025,8 @@ paths:
                 transport:
                   type: string
                   example: TCP
-                  description: Outbound transport protocol to update for the phone number. Valid values are "TLS", "TCP" and "UDP". Default is "TCP".
+                  description: Outbound transport protocol to update for the phone number. Valid values are "TLS", "TCP" and "UDP". Default is "TCP". For managed Twilio numbers, selecting "TLS" moves this
+                    number to a secure trunk for inbound and outbound calls. Selecting "TCP" or "UDP" moves it back to the default trunk.
                   nullable: true
                 fallback_number:
                   type: string
@@ -17012,7 +17065,9 @@ paths:
           $ref: '#/components/responses/InternalServerError'
   /update-retell-llm/{llm_id}:
     patch:
-      description: Update an existing Retell LLM Response Engine
+      description: Update a Retell LLM's prompt, tools, knowledge bases or model; this is how to change what an agent says. Without `version` it edits the latest version. A published version cannot be edited,
+        so create a new draft with create-agent-version first. A list you send, such as `general_tools`, replaces the stored list, so to add or change one tool send the full list from get-retell-llm. Build
+        App tools with get-app-tool-schema first.
       operationId: updateRetellLLM
       parameters:
       - in: path
@@ -17028,7 +17083,7 @@ paths:
           type: integer
           example: 1
         required: false
-        description: Optional version of the API to use for this request. Default to latest version.
+        description: Retell LLM version to update, such as the `version` in an agent's `response_engine`. Defaults to the latest version.
       requestBody:
         required: true
         content:
@@ -17056,7 +17111,8 @@ paths:
           $ref: '#/components/responses/InternalServerError'
   /v2/create-phone-call:
     post:
-      description: Create a new outbound phone call.
+      description: Create a new outbound phone call. For many calls at once use create-batch-call, for multi-step outreach create-campaign, and for a browser call create-web-call. The call uses the outbound
+        agent bound to `from_number` (see list-phone-numbers), or the voice agent in `override_agent_id`; with neither, the request fails.
       operationId: createPhoneCall
       requestBody:
         required: true
@@ -17159,8 +17215,7 @@ paths:
                   type: string
                   minLength: 1
                   example: oBeDLoLOeuAbiuaMFXRtDOLriTJ5tSxD
-                  description: Unique id of agent used for the call. Your agent would contain the LLM Websocket url used for this call. A payment agent starts an isolated PCI test call that ends when payment
-                    completes.
+                  description: Unique id of the voice agent used for the call. A payment agent starts an isolated PCI test call that ends when payment completes.
                 agent_version:
                   $ref: '#/components/schemas/AgentVersionReference'
                   description: The version of the agent to use for the call.
@@ -17211,7 +17266,7 @@ paths:
           $ref: '#/components/responses/InternalServerError'
   /v2/delete-call/{call_id}:
     delete:
-      description: Delete a specific call and its associated data
+      description: Delete a specific call and its associated data, such as transcript and recording. This cannot be undone. A call that has not ended cannot be deleted; end an ongoing call first with stop-call.
       operationId: deleteCall
       parameters:
       - in: path
@@ -17433,7 +17488,8 @@ paths:
           $ref: '#/components/responses/InternalServerError'
   /v2/register-phone-call:
     post:
-      description: Register a new phone call for custom telephony
+      description: Register a phone call for custom telephony, where your own telephony system connects the call to Retell; it returns the `call_id` for that connection. To place a call from a number bought
+        or imported in Retell, use create-phone-call instead.
       operationId: registerPhoneCall
       requestBody:
         required: true
@@ -18328,7 +18384,8 @@ paths:
           $ref: '#/components/responses/InternalServerError'
   /list-app-templates:
     get:
-      description: List the static catalog of available integration apps — provider, display name, description, and the tools each exposes. Not the organization's connected Apps.
+      description: Start here to give an agent an integration tool (a CRM, calendar, support desk and so on). Lists the static catalog of providers and the tools each offers; a tool's `name` is the `app_tool_template_name`
+        for get-app-tool-schema. Not the organization's connected Apps (list-apps).
       operationId: listAppTemplates
       parameters:
       - $ref: '#/components/parameters/PrivacyScopeParam'
@@ -18358,11 +18415,14 @@ paths:
           $ref: '#/components/responses/InternalServerError'
   /get-app-tool-schema/{app_id}:
     post:
-      description: One round of multi-step schema resolution for an app tool template against a connected App. parameters is the input parameters resolved so far, with properties configured by const or
-        description, and is empty on the first call. Returns the next input_schema to fill; complete marks the last round (it may accompany the final input_schema) and may include an optional response_schema.
-        Input-schema property descriptions provide the default text for LLM inference, and each property's default_input_mode ("const" or "description") is the input mode to preselect for it. A property
-        may also carry extra_info ({ text?, link? }), guidance to render under its editor, e.g. a docs link on how to find an id. Used by the tool config UI. enum_labels maps enum values to display labels;
-        forbid_literal_const allows only description or a {{variable}}.
+      description: Build the `parameters` of an App tool, one round per call, after picking a tool from list-app-templates and an App of its provider from list-apps or create-app. Start with `parameters`
+        empty. Fill each `input_schema` a response returns by giving every required property, and any optional one you want, either `const` (a fixed value or a {{variable}}) or a `description` the agent's
+        LLM uses to infer the value; keep its `required` list and append it to `parameters`. Call again until a response has `complete` true; that response may also include a `response_schema` of the tool's
+        output. Then save the tool with `type` integration_app, a `name`, `app_id`, `provider`, `app_tool_template_name` and these `parameters`, in `general_tools` (update-retell-llm), in a conversation
+        flow's `tools` with a `tool_id` (update-conversation-flow), or in `pre_session_tools` / `post_session_tools` (update-agent or update-chat-agent). Saving replays these rounds and rejects parameters
+        that do not match. Input-schema property descriptions provide the default text for LLM inference, and each property's default_input_mode ("const" or "description") is the input mode to preselect
+        for it. A property may also carry extra_info ({ text?, link? }), guidance on how to fill it, e.g. a docs link on how to find an id. enum_labels maps enum values to display labels; forbid_literal_const
+        allows only description or a {{variable}}.
       operationId: getAppToolSchema
       parameters:
       - in: path
@@ -18385,7 +18445,7 @@ paths:
                 parameters:
                   type: array
                   maxItems: 5
-                  description: The input parameters resolved so far; empty on the first call.
+                  description: The filled-in input schemas from earlier rounds, in order; empty on the first call.
                   items:
                     $ref: '#/components/schemas/ToolParameter'
       responses:

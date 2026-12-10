@@ -77,6 +77,13 @@ namespace RetellAI
         public string? Description { get; set; }
 
         /// <summary>
+        /// During voice calls, finish speaking before starting this function. If the caller interrupts the speech, start the function when playback stops. Cannot be enabled with speak_during_execution. Ignored for chat and pre/post-session tools.<br/>
+        /// Default Value: false
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("speak_before_execution")]
+        public bool? SpeakBeforeExecution { get; set; }
+
+        /// <summary>
         /// Only applies to during conversation functions; ignored by the pre/post conversation. If true, will speak during execution.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("speak_during_execution")]
@@ -90,7 +97,7 @@ namespace RetellAI
         public bool? SpeakAfterExecution { get; set; }
 
         /// <summary>
-        /// Only applies to during conversation functions; ignored by the pre/post conversation. The message for the agent to speak when executing the tool. Only applicable when speak_during_execution is true.
+        /// Only applies to during conversation functions; ignored by the pre/post conversation. The message for the agent to speak when executing the tool. Only applicable when speak_during_execution or speak_before_execution is true.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("execution_message_description")]
         public string? ExecutionMessageDescription { get; set; }
@@ -146,6 +153,10 @@ namespace RetellAI
         /// <param name="description">
         /// Only applies to during conversation functions; ignored by the pre/post conversation. Overrides the catalog template's LLM-facing description.
         /// </param>
+        /// <param name="speakBeforeExecution">
+        /// During voice calls, finish speaking before starting this function. If the caller interrupts the speech, start the function when playback stops. Cannot be enabled with speak_during_execution. Ignored for chat and pre/post-session tools.<br/>
+        /// Default Value: false
+        /// </param>
         /// <param name="speakDuringExecution">
         /// Only applies to during conversation functions; ignored by the pre/post conversation. If true, will speak during execution.
         /// </param>
@@ -154,7 +165,7 @@ namespace RetellAI
         /// Default Value: true
         /// </param>
         /// <param name="executionMessageDescription">
-        /// Only applies to during conversation functions; ignored by the pre/post conversation. The message for the agent to speak when executing the tool. Only applicable when speak_during_execution is true.
+        /// Only applies to during conversation functions; ignored by the pre/post conversation. The message for the agent to speak when executing the tool. Only applicable when speak_during_execution or speak_before_execution is true.
         /// </param>
         /// <param name="executionMessageType">
         /// Only applies to during conversation functions; ignored by the pre/post conversation. Type of execution message. "prompt" means the agent will use execution_message_description as a prompt to generate the message. "static_text" means the agent will speak the execution_message_description directly. Defaults to "prompt".
@@ -176,6 +187,7 @@ namespace RetellAI
             global::System.Collections.Generic.Dictionary<string, string>? responseVariables,
             global::RetellAI.OutputSelection? outputSelection,
             string? description,
+            bool? speakBeforeExecution,
             bool? speakDuringExecution,
             bool? speakAfterExecution,
             string? executionMessageDescription,
@@ -192,6 +204,7 @@ namespace RetellAI
             this.ResponseVariables = responseVariables;
             this.OutputSelection = outputSelection;
             this.Description = description;
+            this.SpeakBeforeExecution = speakBeforeExecution;
             this.SpeakDuringExecution = speakDuringExecution;
             this.SpeakAfterExecution = speakAfterExecution;
             this.ExecutionMessageDescription = executionMessageDescription;

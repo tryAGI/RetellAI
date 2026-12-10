@@ -5,7 +5,7 @@ namespace RetellAI
     public partial interface IRetellAiClient
     {
         /// <summary>
-        /// Create a new knowledge base
+        /// Create a new knowledge base from files, URLs or text. Indexing runs in the background; poll get-knowledge-base until its `status` is `complete` (or `error`). To let an agent use it, add the returned `knowledge_base_id` to `knowledge_base_ids` on its Retell LLM (update-retell-llm) or conversation flow (update-conversation-flow).
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -17,7 +17,7 @@ namespace RetellAI
             global::RetellAI.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
-        /// Create a new knowledge base
+        /// Create a new knowledge base from files, URLs or text. Indexing runs in the background; poll get-knowledge-base until its `status` is `complete` (or `error`). To let an agent use it, add the returned `knowledge_base_id` to `knowledge_base_ids` on its Retell LLM (update-retell-llm) or conversation flow (update-conversation-flow).
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -29,7 +29,7 @@ namespace RetellAI
             global::RetellAI.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
-        /// Create a new knowledge base
+        /// Create a new knowledge base from files, URLs or text. Indexing runs in the background; poll get-knowledge-base until its `status` is `complete` (or `error`). To let an agent use it, add the returned `knowledge_base_id` to `knowledge_base_ids` on its Retell LLM (update-retell-llm) or conversation flow (update-conversation-flow).
         /// </summary>
         /// <param name="knowledgeBaseName">
         /// Name of the knowledge base. Must be less than 40 characters.<br/>

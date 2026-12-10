@@ -42,7 +42,7 @@ namespace RetellAI
             ref string content);
 
         /// <summary>
-        /// Start an outbound SMS chat conversation with a phone number using the specified agent. The agent must be configured for chat mode. The initial SMS message will be automatically generated and sent based on the agent's configuration.
+        /// Start an outbound SMS chat conversation with a phone number. The agent is `override_agent_id`, or else the `from_number`'s outbound SMS agent, and must be a chat agent (create-chat-agent); with neither, the request fails. The initial SMS message will be automatically generated and sent based on the agent's configuration.
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -64,7 +64,7 @@ namespace RetellAI
             return __response.Body;
         }
         /// <summary>
-        /// Start an outbound SMS chat conversation with a phone number using the specified agent. The agent must be configured for chat mode. The initial SMS message will be automatically generated and sent based on the agent's configuration.
+        /// Start an outbound SMS chat conversation with a phone number. The agent is `override_agent_id`, or else the `from_number`'s outbound SMS agent, and must be a chat agent (create-chat-agent); with neither, the request fails. The initial SMS message will be automatically generated and sent based on the agent's configuration.
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -654,7 +654,7 @@ namespace RetellAI
             }
         }
         /// <summary>
-        /// Start an outbound SMS chat conversation with a phone number using the specified agent. The agent must be configured for chat mode. The initial SMS message will be automatically generated and sent based on the agent's configuration.
+        /// Start an outbound SMS chat conversation with a phone number. The agent is `override_agent_id`, or else the `from_number`'s outbound SMS agent, and must be a chat agent (create-chat-agent); with neither, the request fails. The initial SMS message will be automatically generated and sent based on the agent's configuration.
         /// </summary>
         /// <param name="fromNumber">
         /// The phone number to send SMS from in E.164 format. Must be a number purchased from Retell or imported to Retell with SMS capability.<br/>

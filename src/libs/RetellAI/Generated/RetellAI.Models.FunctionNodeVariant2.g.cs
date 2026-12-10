@@ -31,6 +31,13 @@ namespace RetellAI
         public required global::RetellAI.FunctionNodeVariant2ToolType ToolType { get; set; }
 
         /// <summary>
+        /// During voice calls, finish speaking before starting this function. If the caller interrupts the speech, start the function when playback stops. Cannot be enabled with speak_during_execution. Ignored for chat and pre/post-session tools.<br/>
+        /// Default Value: false
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("speak_before_execution")]
+        public bool? SpeakBeforeExecution { get; set; }
+
+        /// <summary>
         /// Whether to speak during tool execution
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("speak_during_execution")]
@@ -96,6 +103,10 @@ namespace RetellAI
         /// <param name="type">
         /// Type of the node
         /// </param>
+        /// <param name="speakBeforeExecution">
+        /// During voice calls, finish speaking before starting this function. If the caller interrupts the speech, start the function when playback stops. Cannot be enabled with speak_during_execution. Ignored for chat and pre/post-session tools.<br/>
+        /// Default Value: false
+        /// </param>
         /// <param name="speakDuringExecution">
         /// Whether to speak during tool execution
         /// </param>
@@ -116,6 +127,7 @@ namespace RetellAI
             global::RetellAI.FunctionNodeVariant2ToolType toolType,
             bool waitForResult,
             global::RetellAI.FunctionNodeVariant2Type type,
+            bool? speakBeforeExecution,
             bool? speakDuringExecution,
             global::RetellAI.NodeInstruction? instruction,
             bool? enableTypingSound,
@@ -126,6 +138,7 @@ namespace RetellAI
             this.Type = type;
             this.ToolId = toolId ?? throw new global::System.ArgumentNullException(nameof(toolId));
             this.ToolType = toolType;
+            this.SpeakBeforeExecution = speakBeforeExecution;
             this.SpeakDuringExecution = speakDuringExecution;
             this.Instruction = instruction;
             this.WaitForResult = waitForResult;

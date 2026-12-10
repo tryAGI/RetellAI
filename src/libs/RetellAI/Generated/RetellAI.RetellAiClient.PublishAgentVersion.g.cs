@@ -39,7 +39,7 @@ namespace RetellAI
             global::System.Net.Http.HttpResponseMessage httpResponseMessage);
 
         /// <summary>
-        /// Publish an existing draft version in place.
+        /// Publish an existing draft version in place, together with its Retell LLM or conversation flow version. Published versions cannot be edited. Calls and numbers bound to `latest_published` switch to it; those bound to a version number do not.
         /// </summary>
         /// <param name="agentId">
         /// Example: agent_xxx
@@ -64,7 +64,7 @@ namespace RetellAI
             ).ConfigureAwait(false);
         }
         /// <summary>
-        /// Publish an existing draft version in place.
+        /// Publish an existing draft version in place, together with its Retell LLM or conversation flow version. Published versions cannot be edited. Calls and numbers bound to `latest_published` switch to it; those bound to a version number do not.
         /// </summary>
         /// <param name="agentId">
         /// Example: agent_xxx
@@ -607,7 +607,7 @@ namespace RetellAI
             }
         }
         /// <summary>
-        /// Publish an existing draft version in place.
+        /// Publish an existing draft version in place, together with its Retell LLM or conversation flow version. Published versions cannot be edited. Calls and numbers bound to `latest_published` switch to it; those bound to a version number do not.
         /// </summary>
         /// <param name="agentId">
         /// Example: agent_xxx

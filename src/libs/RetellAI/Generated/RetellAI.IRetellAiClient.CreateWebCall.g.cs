@@ -32,7 +32,7 @@ namespace RetellAI
         /// Create a new web call and return browser connection details.
         /// </summary>
         /// <param name="agentId">
-        /// Unique id of agent used for the call. Your agent would contain the LLM Websocket url used for this call. A payment agent starts an isolated PCI test call that ends when payment completes.<br/>
+        /// Unique id of the voice agent used for the call. A payment agent starts an isolated PCI test call that ends when payment completes.<br/>
         /// Example: oBeDLoLOeuAbiuaMFXRtDOLriTJ5tSxD
         /// </param>
         /// <param name="agentVersion">

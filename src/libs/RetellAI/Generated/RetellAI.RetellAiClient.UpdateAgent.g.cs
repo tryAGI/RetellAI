@@ -46,7 +46,7 @@ namespace RetellAI
             ref string content);
 
         /// <summary>
-        /// Update an existing agent's latest draft version
+        /// Update a voice agent's own settings, such as voice, language and webhook; for chat agents use update-chat-agent. The prompt and the tools used during the conversation live on its response engine; change them with update-retell-llm or update-conversation-flow. Without `version` it edits the latest version. A published version cannot be edited, so create a new draft with create-agent-version first. New calls run the latest version unless the call or its number names an agent version, so they pick up the change; calls in progress keep the old settings.
         /// </summary>
         /// <param name="agentId">
         /// Example: 16b980523634a6dc504898cda492e939
@@ -78,7 +78,7 @@ namespace RetellAI
             return __response.Body;
         }
         /// <summary>
-        /// Update an existing agent's latest draft version
+        /// Update a voice agent's own settings, such as voice, language and webhook; for chat agents use update-chat-agent. The prompt and the tools used during the conversation live on its response engine; change them with update-retell-llm or update-conversation-flow. Without `version` it edits the latest version. A published version cannot be edited, so create a new draft with create-agent-version first. New calls run the latest version unless the call or its number names an agent version, so they pick up the change; calls in progress keep the old settings.
         /// </summary>
         /// <param name="agentId">
         /// Example: 16b980523634a6dc504898cda492e939
@@ -644,7 +644,7 @@ namespace RetellAI
             }
         }
         /// <summary>
-        /// Update an existing agent's latest draft version
+        /// Update a voice agent's own settings, such as voice, language and webhook; for chat agents use update-chat-agent. The prompt and the tools used during the conversation live on its response engine; change them with update-retell-llm or update-conversation-flow. Without `version` it edits the latest version. A published version cannot be edited, so create a new draft with create-agent-version first. New calls run the latest version unless the call or its number names an agent version, so they pick up the change; calls in progress keep the old settings.
         /// </summary>
         /// <param name="agentId">
         /// Example: 16b980523634a6dc504898cda492e939
@@ -666,7 +666,7 @@ namespace RetellAI
         /// Example: Production hotfix
         /// </param>
         /// <param name="voiceId">
-        /// Unique voice id used for the agent. Find list of available voices and their preview in Dashboard.<br/>
+        /// Unique voice id used for the agent. Use a `voice_id` from list-voices, or one returned by clone-voice or add-community-voice.<br/>
         /// Example: retell-Cimo
         /// </param>
         /// <param name="voiceModel">

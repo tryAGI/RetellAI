@@ -5,7 +5,7 @@ namespace RetellAI
     public partial interface IRetellAiClient
     {
         /// <summary>
-        /// Update an existing Retell LLM Response Engine
+        /// Update a Retell LLM's prompt, tools, knowledge bases or model; this is how to change what an agent says. Without `version` it edits the latest version. A published version cannot be edited, so create a new draft with create-agent-version first. A list you send, such as `general_tools`, replaces the stored list, so to add or change one tool send the full list from get-retell-llm. Build App tools with get-app-tool-schema first.
         /// </summary>
         /// <param name="llmId">
         /// Example: 16b980523634a6dc504898cda492e939
@@ -25,7 +25,7 @@ namespace RetellAI
             global::RetellAI.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
-        /// Update an existing Retell LLM Response Engine
+        /// Update a Retell LLM's prompt, tools, knowledge bases or model; this is how to change what an agent says. Without `version` it edits the latest version. A published version cannot be edited, so create a new draft with create-agent-version first. A list you send, such as `general_tools`, replaces the stored list, so to add or change one tool send the full list from get-retell-llm. Build App tools with get-app-tool-schema first.
         /// </summary>
         /// <param name="llmId">
         /// Example: 16b980523634a6dc504898cda492e939
@@ -45,7 +45,7 @@ namespace RetellAI
             global::RetellAI.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
-        /// Update an existing Retell LLM Response Engine
+        /// Update a Retell LLM's prompt, tools, knowledge bases or model; this is how to change what an agent says. Without `version` it edits the latest version. A published version cannot be edited, so create a new draft with create-agent-version first. A list you send, such as `general_tools`, replaces the stored list, so to add or change one tool send the full list from get-retell-llm. Build App tools with get-app-tool-schema first.
         /// </summary>
         /// <param name="llmId">
         /// Example: 16b980523634a6dc504898cda492e939

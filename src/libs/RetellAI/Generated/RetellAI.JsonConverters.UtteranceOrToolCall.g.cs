@@ -42,8 +42,10 @@ namespace RetellAI.JsonConverters
             if (__jsonProps.Contains("successful")) __score2++;
             if (__jsonProps.Contains("tool_call_id")) __score2++;
             var __score3 = 0;
+            if (__jsonProps.Contains("edge_id")) __score3++;
             if (__jsonProps.Contains("former_node_id")) __score3++;
             if (__jsonProps.Contains("former_node_name")) __score3++;
+            if (__jsonProps.Contains("go_back_condition_id")) __score3++;
             if (__jsonProps.Contains("new_node_id")) __score3++;
             if (__jsonProps.Contains("new_node_name")) __score3++;
             if (__jsonProps.Contains("role")) __score3++;

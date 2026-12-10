@@ -111,6 +111,7 @@ namespace RetellAI.JsonConverters
             if (__jsonProps.Contains("query_params")) __score6++;
             if (__jsonProps.Contains("response_variables")) __score6++;
             if (__jsonProps.Contains("speak_after_execution")) __score6++;
+            if (__jsonProps.Contains("speak_before_execution")) __score6++;
             if (__jsonProps.Contains("speak_during_execution")) __score6++;
             if (__jsonProps.Contains("timeout_ms")) __score6++;
             if (__jsonProps.Contains("type")) __score6++;
@@ -175,6 +176,7 @@ namespace RetellAI.JsonConverters
             if (__jsonProps.Contains("provider")) __score12++;
             if (__jsonProps.Contains("response_variables")) __score12++;
             if (__jsonProps.Contains("speak_after_execution")) __score12++;
+            if (__jsonProps.Contains("speak_before_execution")) __score12++;
             if (__jsonProps.Contains("speak_during_execution")) __score12++;
             if (__jsonProps.Contains("type")) __score12++;
             var __bestScore = 0;

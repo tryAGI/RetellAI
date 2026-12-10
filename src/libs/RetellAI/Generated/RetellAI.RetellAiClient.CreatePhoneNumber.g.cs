@@ -42,7 +42,7 @@ namespace RetellAI
             ref string content);
 
         /// <summary>
-        /// Buy a new phone number &amp; Bind agents
+        /// Buy a new phone number from Retell and bind agents to it. To use a number from your own carrier or SIP trunk, use import-phone-number instead.
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -64,7 +64,7 @@ namespace RetellAI
             return __response.Body;
         }
         /// <summary>
-        /// Buy a new phone number &amp; Bind agents
+        /// Buy a new phone number from Retell and bind agents to it. To use a number from your own carrier or SIP trunk, use import-phone-number instead.
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -543,7 +543,7 @@ namespace RetellAI
             }
         }
         /// <summary>
-        /// Buy a new phone number &amp; Bind agents
+        /// Buy a new phone number from Retell and bind agents to it. To use a number from your own carrier or SIP trunk, use import-phone-number instead.
         /// </summary>
         /// <param name="inboundAgents">
         /// Inbound agents to bind to the number with weights. If set and non-empty, one agent will be picked randomly for each inbound call, with probability proportional to the weight. Total weights must add up to 1.
@@ -587,7 +587,7 @@ namespace RetellAI
         /// Example: +14157774444
         /// </param>
         /// <param name="transport">
-        /// Outbound transport protocol to use for the phone number. Valid values are "TLS", "TCP" and "UDP". Default is "TCP". Bandwidth numbers only support "UDP".<br/>
+        /// Outbound transport protocol to use for the phone number. Valid values are "TLS", "TCP" and "UDP". Default is "TCP". For managed Twilio numbers, "TLS" enables TLS signaling and SRTP media in both directions. Telnyx numbers support "TCP" and "UDP". Bandwidth numbers only support "UDP".<br/>
         /// Example: TCP
         /// </param>
         /// <param name="fallbackNumber">

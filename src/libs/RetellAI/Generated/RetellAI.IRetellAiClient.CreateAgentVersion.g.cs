@@ -5,7 +5,7 @@ namespace RetellAI
     public partial interface IRetellAiClient
     {
         /// <summary>
-        /// Create a new draft agent version from a base version.
+        /// Create a new draft agent version from a base version, to change an agent whose latest version is published. It also creates a draft of the agent's Retell LLM or conversation flow with the same version number. Edit the drafts with update-agent or update-chat-agent and update-retell-llm or update-conversation-flow, then publish them with publish-agent-version.
         /// </summary>
         /// <param name="agentId">
         /// Example: agent_xxx
@@ -21,7 +21,7 @@ namespace RetellAI
             global::RetellAI.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
-        /// Create a new draft agent version from a base version.
+        /// Create a new draft agent version from a base version, to change an agent whose latest version is published. It also creates a draft of the agent's Retell LLM or conversation flow with the same version number. Edit the drafts with update-agent or update-chat-agent and update-retell-llm or update-conversation-flow, then publish them with publish-agent-version.
         /// </summary>
         /// <param name="agentId">
         /// Example: agent_xxx
@@ -37,7 +37,7 @@ namespace RetellAI
             global::RetellAI.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
-        /// Create a new draft agent version from a base version.
+        /// Create a new draft agent version from a base version, to change an agent whose latest version is published. It also creates a draft of the agent's Retell LLM or conversation flow with the same version number. Edit the drafts with update-agent or update-chat-agent and update-retell-llm or update-conversation-flow, then publish them with publish-agent-version.
         /// </summary>
         /// <param name="agentId">
         /// Example: agent_xxx

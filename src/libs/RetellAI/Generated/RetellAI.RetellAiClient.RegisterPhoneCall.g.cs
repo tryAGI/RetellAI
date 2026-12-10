@@ -42,7 +42,7 @@ namespace RetellAI
             ref string content);
 
         /// <summary>
-        /// Register a new phone call for custom telephony
+        /// Register a phone call for custom telephony, where your own telephony system connects the call to Retell; it returns the `call_id` for that connection. To place a call from a number bought or imported in Retell, use create-phone-call instead.
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -64,7 +64,7 @@ namespace RetellAI
             return __response.Body;
         }
         /// <summary>
-        /// Register a new phone call for custom telephony
+        /// Register a phone call for custom telephony, where your own telephony system connects the call to Retell; it returns the `call_id` for that connection. To place a call from a number bought or imported in Retell, use create-phone-call instead.
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -654,7 +654,7 @@ namespace RetellAI
             }
         }
         /// <summary>
-        /// Register a new phone call for custom telephony
+        /// Register a phone call for custom telephony, where your own telephony system connects the call to Retell; it returns the `call_id` for that connection. To place a call from a number bought or imported in Retell, use create-phone-call instead.
         /// </summary>
         /// <param name="agentId">
         /// The agent to use for the call.<br/>
