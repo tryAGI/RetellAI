@@ -35,7 +35,7 @@ namespace RetellAI
         public required double Cost { get; set; }
 
         /// <summary>
-        /// True if this cost item is for a transfer segment.
+        /// True if this cost item uses transfer-leg telephony pricing.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("is_transfer_leg_cost")]
         public bool? IsTransferLegCost { get; set; }
@@ -62,7 +62,7 @@ namespace RetellAI
         /// Example: 1
         /// </param>
         /// <param name="isTransferLegCost">
-        /// True if this cost item is for a transfer segment.
+        /// True if this cost item uses transfer-leg telephony pricing.
         /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
