@@ -163,6 +163,10 @@ namespace RetellAI
         /// <summary>
         ///
         /// </summary>
+        Gpt63Astra,
+        /// <summary>
+        ///
+        /// </summary>
         Tell1,
     }
 
@@ -216,6 +220,7 @@ namespace RetellAI
                 LLMModel.Gpt61Terra => "gpt-6.1-terra",
                 LLMModel.Gpt62Astra => "gpt-6.2-astra",
                 LLMModel.Gpt62Sol => "gpt-6.2-sol",
+                LLMModel.Gpt63Astra => "gpt-6.3-astra",
                 LLMModel.Tell1 => "tell-1",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
@@ -265,6 +270,7 @@ namespace RetellAI
                 "gpt-6.1-terra" => LLMModel.Gpt61Terra,
                 "gpt-6.2-astra" => LLMModel.Gpt62Astra,
                 "gpt-6.2-sol" => LLMModel.Gpt62Sol,
+                "gpt-6.3-astra" => LLMModel.Gpt63Astra,
                 "tell-1" => LLMModel.Tell1,
                 _ => null,
             };

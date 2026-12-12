@@ -69,7 +69,7 @@ namespace RetellAI
         public global::RetellAI.WarmTransferPrompt? IvrOption { get; set; }
 
         /// <summary>
-        /// If set to true, will not perform human detection for the transfer. Default to false.
+        /// If true, skips human detection during the transfer. Defaults to false.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("opt_out_human_detection")]
         public bool? OptOutHumanDetection { get; set; }
@@ -117,7 +117,7 @@ namespace RetellAI
         /// </param>
         /// <param name="ivrOption"></param>
         /// <param name="optOutHumanDetection">
-        /// If set to true, will not perform human detection for the transfer. Default to false.
+        /// If true, skips human detection during the transfer. Defaults to false.
         /// </param>
         /// <param name="enableBridgeAudioCue">
         /// Whether to play an audio cue when bridging the call. Defaults to true.<br/>
