@@ -44,7 +44,7 @@ namespace RetellAI
         /// Sub-account id, for providers that scope requests by a sub-account id on a shared host.
         /// </param>
         /// <param name="authConfig">
-        /// Caller-managed credentials. Providers using the OAuth callback reject auth_config and must be authorized through connect-app.
+        /// Caller-managed credentials or connection settings. Providers using the OAuth callback reject auth_config and must be authorized through connect-app.
         /// </param>
         /// <param name="crmConfig"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
