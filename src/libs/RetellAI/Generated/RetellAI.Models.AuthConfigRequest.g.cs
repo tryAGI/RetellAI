@@ -5,7 +5,7 @@
 namespace RetellAI
 {
     /// <summary>
-    /// Caller-managed credentials. Providers using the OAuth callback reject auth_config and must be authorized through connect-app.
+    /// Caller-managed credentials or connection settings. Providers using the OAuth callback reject auth_config and must be authorized through connect-app.
     /// </summary>
     public readonly partial struct AuthConfigRequest : global::System.IEquatable<AuthConfigRequest>
     {
