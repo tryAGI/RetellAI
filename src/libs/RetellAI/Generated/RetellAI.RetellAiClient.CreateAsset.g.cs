@@ -179,6 +179,15 @@ namespace RetellAI
                                 __contentFile.Headers.ContentDisposition.FileNameStar = null;
                             }
 
+                            if (request.IdempotencyKey != default)
+                            {
+
+                                __httpRequestContent.Add(
+                                    content: new global::System.Net.Http.StringContent(request.IdempotencyKey ?? string.Empty),
+                                    name: "\"idempotency_key\"");
+
+                            }
+
                             __httpRequest.Content = __httpRequestContent;
 
                 global::RetellAI.AutoSDKRequestOptionsSupport.ApplyHeaders(
@@ -624,12 +633,16 @@ namespace RetellAI
         /// <param name="filename">
         /// Image or audio file to upload. Images support PNG, JPEG, GIF, WebP, and SVG. Audio supports MP3, WAV, WebM, OGG, M4A, AAC, and FLAC. Maximum size is 10 MB; audio is limited to 210 seconds.
         /// </param>
+        /// <param name="idempotencyKey">
+        /// Reuse this key when retrying an upload within one hour. The same caller in the same organization receives the first successful asset, even if the file changes. Use a new key for each new upload. Omitting the key creates a new asset.
+        /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::System.InvalidOperationException"></exception>
         public async global::System.Threading.Tasks.Task<global::RetellAI.Asset> CreateAssetAsync(
             byte[] file,
             string filename,
+            string? idempotencyKey = default,
             global::RetellAI.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
@@ -637,6 +650,7 @@ namespace RetellAI
             {
                 File = file,
                 Filename = filename,
+                IdempotencyKey = idempotencyKey,
             };
 
             return await CreateAssetAsync(
@@ -654,12 +668,16 @@ namespace RetellAI
         /// <param name="filename">
         /// Image or audio file to upload. Images support PNG, JPEG, GIF, WebP, and SVG. Audio supports MP3, WAV, WebM, OGG, M4A, AAC, and FLAC. Maximum size is 10 MB; audio is limited to 210 seconds.
         /// </param>
+        /// <param name="idempotencyKey">
+        /// Reuse this key when retrying an upload within one hour. The same caller in the same organization receives the first successful asset, even if the file changes. Use a new key for each new upload. Omitting the key creates a new asset.
+        /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::RetellAI.ApiException"></exception>
         public async global::System.Threading.Tasks.Task<global::RetellAI.Asset> CreateAssetAsync(
             global::System.IO.Stream file,
             string filename,
+            string? idempotencyKey = default,
             global::RetellAI.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
@@ -669,6 +687,7 @@ namespace RetellAI
             {
                 File = global::System.Array.Empty<byte>(),
                 Filename = filename,
+                IdempotencyKey = idempotencyKey,
             };
             PrepareArguments(
                 client: HttpClient);
@@ -769,6 +788,15 @@ namespace RetellAI
                             if (__contentFile.Headers.ContentDisposition != null)
                             {
                                 __contentFile.Headers.ContentDisposition.FileNameStar = null;
+                            }
+
+                            if (request.IdempotencyKey != default)
+                            {
+
+                                __httpRequestContent.Add(
+                                    content: new global::System.Net.Http.StringContent(request.IdempotencyKey ?? string.Empty),
+                                    name: "\"idempotency_key\"");
+
                             }
 
                             __httpRequest.Content = __httpRequestContent;
@@ -1208,12 +1236,16 @@ namespace RetellAI
         /// <param name="filename">
         /// Image or audio file to upload. Images support PNG, JPEG, GIF, WebP, and SVG. Audio supports MP3, WAV, WebM, OGG, M4A, AAC, and FLAC. Maximum size is 10 MB; audio is limited to 210 seconds.
         /// </param>
+        /// <param name="idempotencyKey">
+        /// Reuse this key when retrying an upload within one hour. The same caller in the same organization receives the first successful asset, even if the file changes. Use a new key for each new upload. Omitting the key creates a new asset.
+        /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::RetellAI.ApiException"></exception>
         public async global::System.Threading.Tasks.Task<global::RetellAI.AutoSDKHttpResponse<global::RetellAI.Asset>> CreateAssetAsResponseAsync(
             global::System.IO.Stream file,
             string filename,
+            string? idempotencyKey = default,
             global::RetellAI.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
@@ -1223,6 +1255,7 @@ namespace RetellAI
             {
                 File = global::System.Array.Empty<byte>(),
                 Filename = filename,
+                IdempotencyKey = idempotencyKey,
             };
             PrepareArguments(
                 client: HttpClient);
@@ -1323,6 +1356,15 @@ namespace RetellAI
                             if (__contentFile.Headers.ContentDisposition != null)
                             {
                                 __contentFile.Headers.ContentDisposition.FileNameStar = null;
+                            }
+
+                            if (request.IdempotencyKey != default)
+                            {
+
+                                __httpRequestContent.Add(
+                                    content: new global::System.Net.Http.StringContent(request.IdempotencyKey ?? string.Empty),
+                                    name: "\"idempotency_key\"");
+
                             }
 
                             __httpRequest.Content = __httpRequestContent;

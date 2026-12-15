@@ -2,7 +2,7 @@ openapi: 3.0.3
 info:
   title: Retell SDK
   version: 3.0.0
-  x-retell-spec-revision: 2026-12-14-75455c6
+  x-retell-spec-revision: 2026-12-15-ec5aac8
   contact:
     name: Retell Support
     url: https://www.retellai.com/
@@ -7505,8 +7505,9 @@ components:
       - PCMU
       - PCMA
       - G.722
-      description: SIP codec preferences for custom phone numbers only, used for inbound and outbound gateway calls. Retell-managed Twilio and Telnyx phone numbers do not support this setting. An empty
-        list uses the gateway's default codecs. Codec names are extensible and are not limited to the examples.
+      description: SIP codec preferences for custom phone numbers and enterprise Bandwidth phone numbers, used for inbound and outbound gateway calls. Include AMR-WB first to prefer HD Voice, with standard
+        codecs after it for fallback. Retell-managed Twilio and Telnyx phone numbers do not support this setting. An empty list uses the gateway's default codecs. Codec names are extensible and are not
+        limited to the examples.
     PhoneNumberSpamStatus:
       type: string
       enum:
@@ -11215,6 +11216,9 @@ components:
             - outbound
             example: inbound
             description: Direction of the phone call.
+          hd_voice:
+            type: boolean
+            description: Whether the initial SIP negotiation selected AMR-WB for this phone call. Populated after media setup.
           telephony_identifier:
             type: object
             description: Telephony identifier of the call, populated when available. Tracking purposes only.
@@ -11306,6 +11310,9 @@ components:
             - outbound
             example: inbound
             description: Direction of the phone call.
+          hd_voice:
+            type: boolean
+            description: Whether the initial SIP negotiation selected AMR-WB for this phone call. Populated after media setup.
           telephony_identifier:
             type: object
             description: Telephony identifier of the call, populated when available. Tracking purposes only.
@@ -14745,6 +14752,13 @@ paths:
                   format: binary
                   description: Image or audio file to upload. Images support PNG, JPEG, GIF, WebP, and SVG. Audio supports MP3, WAV, WebM, OGG, M4A, AAC, and FLAC. Maximum size is 10 MB; audio is limited
                     to 210 seconds.
+                idempotency_key:
+                  type: string
+                  minLength: 5
+                  maxLength: 255
+                  pattern: ^[A-Za-z0-9_-]+$
+                  description: Reuse this key when retrying an upload within one hour. The same caller in the same organization receives the first successful asset, even if the file changes. Use a new key
+                    for each new upload. Omitting the key creates a new asset.
       responses:
         '201':
           description: Successfully created asset.
