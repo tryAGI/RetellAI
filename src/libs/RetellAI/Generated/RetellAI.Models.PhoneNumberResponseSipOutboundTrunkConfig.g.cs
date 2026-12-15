@@ -33,7 +33,7 @@ namespace RetellAI
         public string? Transport { get; set; }
 
         /// <summary>
-        /// SIP codec preferences for custom phone numbers only, used for inbound and outbound gateway calls. Retell-managed Twilio and Telnyx phone numbers do not support this setting. An empty list uses the gateway's default codecs. Codec names are extensible and are not limited to the examples.<br/>
+        /// SIP codec preferences for custom phone numbers and enterprise Bandwidth phone numbers, used for inbound and outbound gateway calls. Include AMR-WB first to prefer HD Voice, with standard codecs after it for fallback. Retell-managed Twilio and Telnyx phone numbers do not support this setting. An empty list uses the gateway's default codecs. Codec names are extensible and are not limited to the examples.<br/>
         /// Example: [PCMU, PCMA, G.722]
         /// </summary>
         /// <example>[PCMU, PCMA, G.722]</example>
@@ -62,7 +62,7 @@ namespace RetellAI
         /// Example: TCP
         /// </param>
         /// <param name="codecs">
-        /// SIP codec preferences for custom phone numbers only, used for inbound and outbound gateway calls. Retell-managed Twilio and Telnyx phone numbers do not support this setting. An empty list uses the gateway's default codecs. Codec names are extensible and are not limited to the examples.<br/>
+        /// SIP codec preferences for custom phone numbers and enterprise Bandwidth phone numbers, used for inbound and outbound gateway calls. Include AMR-WB first to prefer HD Voice, with standard codecs after it for fallback. Retell-managed Twilio and Telnyx phone numbers do not support this setting. An empty list uses the gateway's default codecs. Codec names are extensible and are not limited to the examples.<br/>
         /// Example: [PCMU, PCMA, G.722]
         /// </param>
 #if NET7_0_OR_GREATER
