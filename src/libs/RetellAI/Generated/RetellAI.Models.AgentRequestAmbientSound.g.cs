@@ -11,6 +11,7 @@ namespace RetellAI
     /// - `mountain-outdoor`: Mountain outdoor ambience with birds singing. [Listen to Ambience](https://retell-utils-public.s3.us-west-2.amazonaws.com/mountain-outdoor.wav)<br/>
     /// - `static-noise`: Constant static noise. [Listen to Ambience](https://retell-utils-public.s3.us-west-2.amazonaws.com/static-noise.wav)<br/>
     /// - `call-center`: Call center work noise. [Listen to Ambience](https://retell-utils-public.s3.us-west-2.amazonaws.com/call-center.wav)<br/>
+    /// - `custom`: Uploaded audio selected by `custom_ambient_sound_asset_id`, looped for the call.<br/>
     /// Set to `null` to remove ambient sound from this agent.
     /// </summary>
     public enum AgentRequestAmbientSound
@@ -27,6 +28,10 @@ namespace RetellAI
         /// Convention hall ambience, with some echo and people chatting in background. [Listen to Ambience](https://retell-utils-public.s3.us-west-2.amazonaws.com/convention-hall.wav)
         /// </summary>
         ConventionHall,
+        /// <summary>
+        /// Uploaded audio selected by `custom_ambient_sound_asset_id`, looped for the call.
+        /// </summary>
+        Custom,
         /// <summary>
         /// Mountain outdoor ambience with birds singing. [Listen to Ambience](https://retell-utils-public.s3.us-west-2.amazonaws.com/mountain-outdoor.wav)
         /// </summary>
@@ -60,6 +65,7 @@ namespace RetellAI
                 AgentRequestAmbientSound.CallCenter => "call-center",
                 AgentRequestAmbientSound.CoffeeShop => "coffee-shop",
                 AgentRequestAmbientSound.ConventionHall => "convention-hall",
+                AgentRequestAmbientSound.Custom => "custom",
                 AgentRequestAmbientSound.MountainOutdoor => "mountain-outdoor",
                 AgentRequestAmbientSound.OpenapiJsonNullSentinelValue2bf936000fe44250987aE5ddb203e464 => "openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464",
                 AgentRequestAmbientSound.StaticNoise => "static-noise",
@@ -77,6 +83,7 @@ namespace RetellAI
                 "call-center" => AgentRequestAmbientSound.CallCenter,
                 "coffee-shop" => AgentRequestAmbientSound.CoffeeShop,
                 "convention-hall" => AgentRequestAmbientSound.ConventionHall,
+                "custom" => AgentRequestAmbientSound.Custom,
                 "mountain-outdoor" => AgentRequestAmbientSound.MountainOutdoor,
                 "openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464" => AgentRequestAmbientSound.OpenapiJsonNullSentinelValue2bf936000fe44250987aE5ddb203e464,
                 "static-noise" => AgentRequestAmbientSound.StaticNoise,
