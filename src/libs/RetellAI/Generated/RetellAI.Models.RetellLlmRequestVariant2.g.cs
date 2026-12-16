@@ -29,16 +29,6 @@ namespace RetellAI
         public string? VoicePrompt { get; set; }
 
         /// <summary>
-        /// A list of tools the model may call (to get external knowledge, call API, etc). You can select from some common predefined tools like end call, transfer call, etc; or you can create your own custom tool for the LLM to use.<br/>
-        /// - Tools of LLM (with state) = general tools + state tools + state transitions<br/>
-        /// - Tools of LLM (no state) = general tools<br/>
-        /// Example: [{"type":"end_call","name":"end_call","description":"End the call with user."}]
-        /// </summary>
-        /// <example>[{"type":"end_call","name":"end_call","description":"End the call with user."}]</example>
-        [global::System.Text.Json.Serialization.JsonPropertyName("general_tools")]
-        public global::System.Collections.Generic.IList<global::RetellAI.Tool>? GeneralTools { get; set; }
-
-        /// <summary>
         /// States of the LLM. This is to help reduce prompt length and tool choices when the call can be broken into distinct states. With shorter prompts and less tools, the LLM can better focus and follow the rules, minimizing hallucination. If this field is not set, the agent would only have general prompt and general tools (essentially one state).<br/>
         /// Example: [{"name":"information_collection","state_prompt":"You will follow the steps below to collect information...","edges":[{"destination_state_name":"appointment_booking","description":"Transition to book an appointment."}],"tools":[{"type":"transfer_call","name":"transfer_to_support","description":"Transfer to the support team.","transfer_destination":{"type":"predefined","number":"16175551212","ignore_e164_validation":false},"transfer_option":{"type":"cold_transfer","show_transferee_as_caller":false}}]}, {"name":"appointment_booking","state_prompt":"You will follow the steps below to book an appointment...","tools":[{"type":"custom","name":"book_appointment","description":"Book an annual check up.","url":"https://api.example.com/book-appointment","method":"POST"}]}]
         /// </summary>
@@ -96,12 +86,6 @@ namespace RetellAI
         /// Prompt for the voice model when model_config.type is duplex: the agent's persona, speaking style, and when to hand a request to the backend. general_prompt is the backend's prompt, so put procedures, tool rules, and business facts there. At most 15,000 tokens. Required for duplex. Kept when you switch models.<br/>
         /// Example: You are a friendly voice assistant for ...
         /// </param>
-        /// <param name="generalTools">
-        /// A list of tools the model may call (to get external knowledge, call API, etc). You can select from some common predefined tools like end call, transfer call, etc; or you can create your own custom tool for the LLM to use.<br/>
-        /// - Tools of LLM (with state) = general tools + state tools + state transitions<br/>
-        /// - Tools of LLM (no state) = general tools<br/>
-        /// Example: [{"type":"end_call","name":"end_call","description":"End the call with user."}]
-        /// </param>
         /// <param name="startingState">
         /// Name of the starting state. Required if states is not empty.<br/>
         /// Example: information_collection
@@ -123,7 +107,6 @@ namespace RetellAI
         public RetellLlmRequestVariant2(
             string? generalPrompt,
             string? voicePrompt,
-            global::System.Collections.Generic.IList<global::RetellAI.Tool>? generalTools,
             string? startingState,
             global::System.Collections.Generic.Dictionary<string, string>? defaultDynamicVariables,
             global::System.Collections.Generic.IList<global::RetellAI.Mcp>? mcps,
@@ -131,7 +114,6 @@ namespace RetellAI
         {
             this.GeneralPrompt = generalPrompt;
             this.VoicePrompt = voicePrompt;
-            this.GeneralTools = generalTools;
             this.StartingState = startingState;
             this.DefaultDynamicVariables = defaultDynamicVariables;
             this.Mcps = mcps;

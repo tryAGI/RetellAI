@@ -9,6 +9,17 @@ namespace RetellAI
     public sealed partial class RetellLlmOverride
     {
         /// <summary>
+        /// A list of tools the model may call (to get external knowledge, call API, etc). You can select from some common predefined tools like end call, transfer call, etc; or you can create your own custom tool for the LLM to use.<br/>
+        /// - Tools of LLM (with state) = general tools + state tools + state transitions<br/>
+        /// - Tools of LLM (no state) = general tools<br/>
+        /// In agent_override.retell_llm, this replaces the saved general tools for that call only. Omit to keep the saved tools. Send [] or null to disable all general tools. To disable one tool, send the complete list of tools to keep. State tools and state transitions are unchanged. This override is not allowed when authenticating with a public key.<br/>
+        /// Example: [{"type":"end_call","name":"end_call","description":"End the call with user."}]
+        /// </summary>
+        /// <example>[{"type":"end_call","name":"end_call","description":"End the call with user."}]</example>
+        [global::System.Text.Json.Serialization.JsonPropertyName("general_tools")]
+        public global::System.Collections.Generic.IList<global::RetellAI.Tool>? GeneralTools { get; set; }
+
+        /// <summary>
         /// Model settings for the response engine. type decides which models primary and backup accept. On update, each top-level key replaces the current one and omitted keys are kept; set backup to null to remove it. Changing type requires primary and clears backup, while temperature carries over. In agent_override, type is required whenever primary is set; setting backup to null disables it for that call only.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("model_config")]
@@ -59,6 +70,13 @@ namespace RetellAI
         /// <summary>
         /// Initializes a new instance of the <see cref="RetellLlmOverride" /> class.
         /// </summary>
+        /// <param name="generalTools">
+        /// A list of tools the model may call (to get external knowledge, call API, etc). You can select from some common predefined tools like end call, transfer call, etc; or you can create your own custom tool for the LLM to use.<br/>
+        /// - Tools of LLM (with state) = general tools + state tools + state transitions<br/>
+        /// - Tools of LLM (no state) = general tools<br/>
+        /// In agent_override.retell_llm, this replaces the saved general tools for that call only. Omit to keep the saved tools. Send [] or null to disable all general tools. To disable one tool, send the complete list of tools to keep. State tools and state transitions are unchanged. This override is not allowed when authenticating with a public key.<br/>
+        /// Example: [{"type":"end_call","name":"end_call","description":"End the call with user."}]
+        /// </param>
         /// <param name="modelConfig">
         /// Model settings for the response engine. type decides which models primary and backup accept. On update, each top-level key replaces the current one and omitted keys are kept; set backup to null to remove it. Changing type requires primary and clears backup, while temperature carries over. In agent_override, type is required whenever primary is set; setting backup to null disables it for that call only.
         /// </param>
@@ -81,6 +99,7 @@ namespace RetellAI
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public RetellLlmOverride(
+            global::System.Collections.Generic.IList<global::RetellAI.Tool>? generalTools,
             global::RetellAI.ModelConfig? modelConfig,
             global::System.Collections.Generic.IList<string>? knowledgeBaseIds,
             global::RetellAI.KBConfig? kbConfig,
@@ -88,6 +107,7 @@ namespace RetellAI
             int? beginAfterUserSilenceMs,
             string? beginMessage)
         {
+            this.GeneralTools = generalTools;
             this.ModelConfig = modelConfig;
             this.KnowledgeBaseIds = knowledgeBaseIds;
             this.KbConfig = kbConfig;

@@ -190,11 +190,20 @@ namespace RetellAI
         /// - `mountain-outdoor`: Mountain outdoor ambience with birds singing. [Listen to Ambience](https://retell-utils-public.s3.us-west-2.amazonaws.com/mountain-outdoor.wav)<br/>
         /// - `static-noise`: Constant static noise. [Listen to Ambience](https://retell-utils-public.s3.us-west-2.amazonaws.com/static-noise.wav)<br/>
         /// - `call-center`: Call center work noise. [Listen to Ambience](https://retell-utils-public.s3.us-west-2.amazonaws.com/call-center.wav)<br/>
+        /// - `custom`: Uploaded audio selected by `custom_ambient_sound_asset_id`, looped for the call.<br/>
         /// Set to `null` to remove ambient sound from this agent.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("ambient_sound")]
         [global::System.Text.Json.Serialization.JsonConverter(typeof(global::RetellAI.JsonConverters.AgentRequestAmbientSoundJsonConverter))]
         public global::RetellAI.AgentRequestAmbientSound? AmbientSound { get; set; }
+
+        /// <summary>
+        /// Asset ID of the uploaded background audio. Required when `ambient_sound` is `custom`. Must reference an audio asset owned by the organization, uploaded through create-asset. Omitted fields preserve the existing selection. Switching to a preset or setting `ambient_sound` to null clears this reference.<br/>
+        /// Example: asset_abc123def456
+        /// </summary>
+        /// <example>asset_abc123def456</example>
+        [global::System.Text.Json.Serialization.JsonPropertyName("custom_ambient_sound_asset_id")]
+        public string? CustomAmbientSoundAssetId { get; set; }
 
         /// <summary>
         /// If set, will control the volume of the ambient sound. Value ranging from [0,2]. Lower value means quieter ambient sound, while higher value means louder ambient sound. If unset, default value 1 will apply.<br/>
@@ -574,7 +583,12 @@ namespace RetellAI
         /// - `mountain-outdoor`: Mountain outdoor ambience with birds singing. [Listen to Ambience](https://retell-utils-public.s3.us-west-2.amazonaws.com/mountain-outdoor.wav)<br/>
         /// - `static-noise`: Constant static noise. [Listen to Ambience](https://retell-utils-public.s3.us-west-2.amazonaws.com/static-noise.wav)<br/>
         /// - `call-center`: Call center work noise. [Listen to Ambience](https://retell-utils-public.s3.us-west-2.amazonaws.com/call-center.wav)<br/>
+        /// - `custom`: Uploaded audio selected by `custom_ambient_sound_asset_id`, looped for the call.<br/>
         /// Set to `null` to remove ambient sound from this agent.
+        /// </param>
+        /// <param name="customAmbientSoundAssetId">
+        /// Asset ID of the uploaded background audio. Required when `ambient_sound` is `custom`. Must reference an audio asset owned by the organization, uploaded through create-asset. Omitted fields preserve the existing selection. Switching to a preset or setting `ambient_sound` to null clears this reference.<br/>
+        /// Example: asset_abc123def456
         /// </param>
         /// <param name="ambientSoundVolume">
         /// If set, will control the volume of the ambient sound. Value ranging from [0,2]. Lower value means quieter ambient sound, while higher value means louder ambient sound. If unset, default value 1 will apply.<br/>
@@ -735,6 +749,7 @@ namespace RetellAI
             double? reminderTriggerMs,
             int? reminderMaxCount,
             global::RetellAI.AgentRequestAmbientSound? ambientSound,
+            string? customAmbientSoundAssetId,
             double? ambientSoundVolume,
             global::RetellAI.OneOf<global::RetellAI.Language?, global::System.Collections.Generic.IList<global::RetellAI.Language>>? language,
             string? webhookUrl,
@@ -796,6 +811,7 @@ namespace RetellAI
             this.ReminderTriggerMs = reminderTriggerMs;
             this.ReminderMaxCount = reminderMaxCount;
             this.AmbientSound = ambientSound;
+            this.CustomAmbientSoundAssetId = customAmbientSoundAssetId;
             this.AmbientSoundVolume = ambientSoundVolume;
             this.Language = language;
             this.WebhookUrl = webhookUrl;
