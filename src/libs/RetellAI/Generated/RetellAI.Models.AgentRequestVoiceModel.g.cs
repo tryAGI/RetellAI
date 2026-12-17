@@ -59,10 +59,6 @@ namespace RetellAI
         /// <summary>
         ///
         /// </summary>
-        S1,
-        /// <summary>
-        ///
-        /// </summary>
         S2Pro,
         /// <summary>
         ///
@@ -126,7 +122,6 @@ namespace RetellAI
                 AgentRequestVoiceModel.InworldTts2 => "inworld-tts-2",
                 AgentRequestVoiceModel.InworldTts2Flash => "inworld-tts-2-flash",
                 AgentRequestVoiceModel.OpenapiJsonNullSentinelValue2bf936000fe44250987aE5ddb203e464 => "openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464",
-                AgentRequestVoiceModel.S1 => "s1",
                 AgentRequestVoiceModel.S2Pro => "s2-pro",
                 AgentRequestVoiceModel.S21Pro => "s2.1-pro",
                 AgentRequestVoiceModel.S3Pro => "s3-pro",
@@ -159,7 +154,6 @@ namespace RetellAI
                 "inworld-tts-2" => AgentRequestVoiceModel.InworldTts2,
                 "inworld-tts-2-flash" => AgentRequestVoiceModel.InworldTts2Flash,
                 "openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464" => AgentRequestVoiceModel.OpenapiJsonNullSentinelValue2bf936000fe44250987aE5ddb203e464,
-                "s1" => AgentRequestVoiceModel.S1,
                 "s2-pro" => AgentRequestVoiceModel.S2Pro,
                 "s2.1-pro" => AgentRequestVoiceModel.S21Pro,
                 "s3-pro" => AgentRequestVoiceModel.S3Pro,
