@@ -2,7 +2,7 @@ openapi: 3.0.3
 info:
   title: Retell SDK
   version: 3.0.0
-  x-retell-spec-revision: 2026-12-16-1e3d6f7
+  x-retell-spec-revision: 2026-12-17-1ca03fb
   contact:
     name: Retell Support
     url: https://www.retellai.com/
@@ -1119,7 +1119,6 @@ components:
           - gpt-4o-mini-tts
           - speech-02-turbo
           - speech-2.8-turbo
-          - s1
           - s2-pro
           - s2.1-pro
           - drama-3
