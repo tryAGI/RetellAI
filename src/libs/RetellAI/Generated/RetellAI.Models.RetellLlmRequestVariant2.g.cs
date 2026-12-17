@@ -1,6 +1,4 @@
 
-#pragma warning disable CS0618 // Type or member is obsolete
-
 #nullable enable
 
 namespace RetellAI
@@ -27,15 +25,6 @@ namespace RetellAI
         /// <example>You are a friendly voice assistant for ...</example>
         [global::System.Text.Json.Serialization.JsonPropertyName("voice_prompt")]
         public string? VoicePrompt { get; set; }
-
-        /// <summary>
-        /// States of the LLM. This is to help reduce prompt length and tool choices when the call can be broken into distinct states. With shorter prompts and less tools, the LLM can better focus and follow the rules, minimizing hallucination. If this field is not set, the agent would only have general prompt and general tools (essentially one state).<br/>
-        /// Example: [{"name":"information_collection","state_prompt":"You will follow the steps below to collect information...","edges":[{"destination_state_name":"appointment_booking","description":"Transition to book an appointment."}],"tools":[{"type":"transfer_call","name":"transfer_to_support","description":"Transfer to the support team.","transfer_destination":{"type":"predefined","number":"16175551212","ignore_e164_validation":false},"transfer_option":{"type":"cold_transfer","show_transferee_as_caller":false}}]}, {"name":"appointment_booking","state_prompt":"You will follow the steps below to book an appointment...","tools":[{"type":"custom","name":"book_appointment","description":"Book an annual check up.","url":"https://api.example.com/book-appointment","method":"POST"}]}]
-        /// </summary>
-        /// <example>[{"name":"information_collection","state_prompt":"You will follow the steps below to collect information...","edges":[{"destination_state_name":"appointment_booking","description":"Transition to book an appointment."}],"tools":[{"type":"transfer_call","name":"transfer_to_support","description":"Transfer to the support team.","transfer_destination":{"type":"predefined","number":"16175551212","ignore_e164_validation":false},"transfer_option":{"type":"cold_transfer","show_transferee_as_caller":false}}]}, {"name":"appointment_booking","state_prompt":"You will follow the steps below to book an appointment...","tools":[{"type":"custom","name":"book_appointment","description":"Book an annual check up.","url":"https://api.example.com/book-appointment","method":"POST"}]}]</example>
-        [global::System.Text.Json.Serialization.JsonPropertyName("states")]
-        [global::System.Obsolete("This property marked as deprecated.")]
-        public global::System.Collections.Generic.IList<global::RetellAI.State>? States { get; set; }
 
         /// <summary>
         /// Name of the starting state. Required if states is not empty.<br/>
