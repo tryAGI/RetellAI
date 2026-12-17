@@ -40,6 +40,9 @@ namespace RetellAI
         /// <param name="voiceProvider">
         /// Voice provider to use for cloning.
         /// </param>
+        /// <param name="gender">
+        /// Gender of voice.
+        /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::System.InvalidOperationException"></exception>
@@ -47,6 +50,7 @@ namespace RetellAI
             global::System.Collections.Generic.IList<byte[]> files,
             string voiceName,
             global::RetellAI.CloneVoiceRequestVoiceProvider voiceProvider,
+            global::RetellAI.CloneVoiceRequestGender? gender = default,
             global::RetellAI.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
 
@@ -65,6 +69,9 @@ namespace RetellAI
         /// <param name="voiceProvider">
         /// Voice provider to use for cloning.
         /// </param>
+        /// <param name="gender">
+        /// Gender of voice.
+        /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::RetellAI.ApiException"></exception>
@@ -73,6 +80,7 @@ namespace RetellAI
             string voiceName,
             global::RetellAI.CloneVoiceRequestVoiceProvider voiceProvider,
             global::System.Collections.Generic.IReadOnlyList<string>? filesFileNames = default,
+            global::RetellAI.CloneVoiceRequestGender? gender = default,
             global::RetellAI.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
@@ -90,6 +98,9 @@ namespace RetellAI
         /// <param name="voiceProvider">
         /// Voice provider to use for cloning.
         /// </param>
+        /// <param name="gender">
+        /// Gender of voice.
+        /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::RetellAI.ApiException"></exception>
@@ -98,6 +109,7 @@ namespace RetellAI
             string voiceName,
             global::RetellAI.CloneVoiceRequestVoiceProvider voiceProvider,
             global::System.Collections.Generic.IReadOnlyList<string>? filesFileNames = default,
+            global::RetellAI.CloneVoiceRequestGender? gender = default,
             global::RetellAI.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
     }

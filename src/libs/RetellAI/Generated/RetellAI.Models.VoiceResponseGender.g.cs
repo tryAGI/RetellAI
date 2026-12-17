@@ -17,6 +17,10 @@ namespace RetellAI
         ///
         /// </summary>
         Male,
+        /// <summary>
+        ///
+        /// </summary>
+        Neutral,
     }
 
     /// <summary>
@@ -33,6 +37,7 @@ namespace RetellAI
             {
                 VoiceResponseGender.Female => "female",
                 VoiceResponseGender.Male => "male",
+                VoiceResponseGender.Neutral => "neutral",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
         }
@@ -45,6 +50,7 @@ namespace RetellAI
             {
                 "female" => VoiceResponseGender.Female,
                 "male" => VoiceResponseGender.Male,
+                "neutral" => VoiceResponseGender.Neutral,
                 _ => null,
             };
         }
