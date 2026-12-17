@@ -163,6 +163,15 @@ namespace RetellAI
                                 content: new global::System.Net.Http.StringContent(request.VoiceProvider.ToValueString()),
                                 name: "\"voice_provider\"");
 
+                            if (request.Gender != default)
+                            {
+
+                                __httpRequestContent.Add(
+                                    content: new global::System.Net.Http.StringContent((request.Gender).HasValue ? (request.Gender).GetValueOrDefault().ToValueString() : string.Empty),
+                                    name: "\"gender\"");
+
+                            }
+
                             __httpRequest.Content = __httpRequestContent;
 
                 global::RetellAI.AutoSDKRequestOptionsSupport.ApplyHeaders(
@@ -648,6 +657,9 @@ namespace RetellAI
         /// <param name="voiceProvider">
         /// Voice provider to use for cloning.
         /// </param>
+        /// <param name="gender">
+        /// Gender of voice.
+        /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::System.InvalidOperationException"></exception>
@@ -655,6 +667,7 @@ namespace RetellAI
             global::System.Collections.Generic.IList<byte[]> files,
             string voiceName,
             global::RetellAI.CloneVoiceRequestVoiceProvider voiceProvider,
+            global::RetellAI.CloneVoiceRequestGender? gender = default,
             global::RetellAI.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
@@ -663,6 +676,7 @@ namespace RetellAI
                 Files = files,
                 VoiceName = voiceName,
                 VoiceProvider = voiceProvider,
+                Gender = gender,
             };
 
             return await CloneVoiceAsync(
@@ -686,6 +700,9 @@ namespace RetellAI
         /// <param name="voiceProvider">
         /// Voice provider to use for cloning.
         /// </param>
+        /// <param name="gender">
+        /// Gender of voice.
+        /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::RetellAI.ApiException"></exception>
@@ -694,6 +711,7 @@ namespace RetellAI
             string voiceName,
             global::RetellAI.CloneVoiceRequestVoiceProvider voiceProvider,
             global::System.Collections.Generic.IReadOnlyList<string>? filesFileNames = default,
+            global::RetellAI.CloneVoiceRequestGender? gender = default,
             global::RetellAI.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
@@ -704,6 +722,7 @@ namespace RetellAI
                 Files = new global::System.Collections.Generic.List<byte[]>(),
                 VoiceName = voiceName,
                 VoiceProvider = voiceProvider,
+                Gender = gender,
             };
             PrepareArguments(
                 client: HttpClient);
@@ -821,6 +840,15 @@ namespace RetellAI
                             __httpRequestContent.Add(
                                 content: new global::System.Net.Http.StringContent(request.VoiceProvider.ToValueString()),
                                 name: "\"voice_provider\"");
+
+                            if (request.Gender != default)
+                            {
+
+                                __httpRequestContent.Add(
+                                    content: new global::System.Net.Http.StringContent((request.Gender).HasValue ? (request.Gender).GetValueOrDefault().ToValueString() : string.Empty),
+                                    name: "\"gender\"");
+
+                            }
 
                             __httpRequest.Content = __httpRequestContent;
 
@@ -1302,6 +1330,9 @@ namespace RetellAI
         /// <param name="voiceProvider">
         /// Voice provider to use for cloning.
         /// </param>
+        /// <param name="gender">
+        /// Gender of voice.
+        /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::RetellAI.ApiException"></exception>
@@ -1310,6 +1341,7 @@ namespace RetellAI
             string voiceName,
             global::RetellAI.CloneVoiceRequestVoiceProvider voiceProvider,
             global::System.Collections.Generic.IReadOnlyList<string>? filesFileNames = default,
+            global::RetellAI.CloneVoiceRequestGender? gender = default,
             global::RetellAI.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
@@ -1320,6 +1352,7 @@ namespace RetellAI
                 Files = new global::System.Collections.Generic.List<byte[]>(),
                 VoiceName = voiceName,
                 VoiceProvider = voiceProvider,
+                Gender = gender,
             };
             PrepareArguments(
                 client: HttpClient);
@@ -1437,6 +1470,15 @@ namespace RetellAI
                             __httpRequestContent.Add(
                                 content: new global::System.Net.Http.StringContent(request.VoiceProvider.ToValueString()),
                                 name: "\"voice_provider\"");
+
+                            if (request.Gender != default)
+                            {
+
+                                __httpRequestContent.Add(
+                                    content: new global::System.Net.Http.StringContent((request.Gender).HasValue ? (request.Gender).GetValueOrDefault().ToValueString() : string.Empty),
+                                    name: "\"gender\"");
+
+                            }
 
                             __httpRequest.Content = __httpRequestContent;
 

@@ -31,6 +31,13 @@ namespace RetellAI
         public required global::RetellAI.CloneVoiceRequestVoiceProvider VoiceProvider { get; set; }
 
         /// <summary>
+        /// Gender of voice.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("gender")]
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::RetellAI.JsonConverters.CloneVoiceRequestGenderJsonConverter))]
+        public global::RetellAI.CloneVoiceRequestGender? Gender { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -48,17 +55,22 @@ namespace RetellAI
         /// <param name="voiceProvider">
         /// Voice provider to use for cloning.
         /// </param>
+        /// <param name="gender">
+        /// Gender of voice.
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public CloneVoiceRequest(
             global::System.Collections.Generic.IList<byte[]> files,
             string voiceName,
-            global::RetellAI.CloneVoiceRequestVoiceProvider voiceProvider)
+            global::RetellAI.CloneVoiceRequestVoiceProvider voiceProvider,
+            global::RetellAI.CloneVoiceRequestGender? gender)
         {
             this.Files = files ?? throw new global::System.ArgumentNullException(nameof(files));
             this.VoiceName = voiceName ?? throw new global::System.ArgumentNullException(nameof(voiceName));
             this.VoiceProvider = voiceProvider;
+            this.Gender = gender;
         }
 
         /// <summary>
