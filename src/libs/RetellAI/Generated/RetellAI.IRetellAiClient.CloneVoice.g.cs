@@ -32,13 +32,19 @@ namespace RetellAI
         /// Clone a voice from audio files
         /// </summary>
         /// <param name="files">
-        /// Audio files to use for voice cloning. Up to 25 files allowed. For Cartesia and MiniMax, only 1 file is supported. For Inworld, up to 3 files are supported.
+        /// Audio files to use for voice cloning. Up to 25 files allowed. For Cartesia, MiniMax, OpenAI and xAI, only 1 file is supported. For Inworld, up to 3 files are supported.
+        /// </param>
+        /// <param name="consentRecording">
+        /// Required for OpenAI. A recording of the same speaker reading, word for word, "I am the owner of this voice and I consent to OpenAI using this voice to create a synthetic voice model."
+        /// </param>
+        /// <param name="consentRecordingname">
+        /// Required for OpenAI. A recording of the same speaker reading, word for word, "I am the owner of this voice and I consent to OpenAI using this voice to create a synthetic voice model."
         /// </param>
         /// <param name="voiceName">
         /// Name for the cloned voice
         /// </param>
         /// <param name="voiceProvider">
-        /// Voice provider to use for cloning.
+        /// Voice provider to use for cloning. `openai` and `xai` are available to Enterprise customers; other customers can contact support to enable them. An `openai` clone works only with GPT Live models, and an `xai` clone only with Grok speech-to-speech models.
         /// </param>
         /// <param name="gender">
         /// Gender of voice.
@@ -50,6 +56,8 @@ namespace RetellAI
             global::System.Collections.Generic.IList<byte[]> files,
             string voiceName,
             global::RetellAI.CloneVoiceRequestVoiceProvider voiceProvider,
+            byte[]? consentRecording = default,
+            string? consentRecordingname = default,
             global::RetellAI.CloneVoiceRequestGender? gender = default,
             global::RetellAI.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
@@ -58,16 +66,22 @@ namespace RetellAI
         /// Clone a voice from audio files
         /// </summary>
         /// <param name="files">
-        /// Audio files to use for voice cloning. Up to 25 files allowed. For Cartesia and MiniMax, only 1 file is supported. For Inworld, up to 3 files are supported.
+        /// Audio files to use for voice cloning. Up to 25 files allowed. For Cartesia, MiniMax, OpenAI and xAI, only 1 file is supported. For Inworld, up to 3 files are supported.
         /// </param>
         /// <param name="filesFileNames">
         /// Optional file names to use for the multipart 'files' file parts.
+        /// </param>
+        /// <param name="consentRecording">
+        /// Required for OpenAI. A recording of the same speaker reading, word for word, "I am the owner of this voice and I consent to OpenAI using this voice to create a synthetic voice model."
+        /// </param>
+        /// <param name="consentRecordingname">
+        /// Required for OpenAI. A recording of the same speaker reading, word for word, "I am the owner of this voice and I consent to OpenAI using this voice to create a synthetic voice model."
         /// </param>
         /// <param name="voiceName">
         /// Name for the cloned voice
         /// </param>
         /// <param name="voiceProvider">
-        /// Voice provider to use for cloning.
+        /// Voice provider to use for cloning. `openai` and `xai` are available to Enterprise customers; other customers can contact support to enable them. An `openai` clone works only with GPT Live models, and an `xai` clone only with Grok speech-to-speech models.
         /// </param>
         /// <param name="gender">
         /// Gender of voice.
@@ -80,6 +94,8 @@ namespace RetellAI
             string voiceName,
             global::RetellAI.CloneVoiceRequestVoiceProvider voiceProvider,
             global::System.Collections.Generic.IReadOnlyList<string>? filesFileNames = default,
+            global::System.IO.Stream? consentRecording = default,
+            string? consentRecordingname = default,
             global::RetellAI.CloneVoiceRequestGender? gender = default,
             global::RetellAI.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
@@ -87,16 +103,22 @@ namespace RetellAI
         /// Clone a voice from audio files
         /// </summary>
         /// <param name="files">
-        /// Audio files to use for voice cloning. Up to 25 files allowed. For Cartesia and MiniMax, only 1 file is supported. For Inworld, up to 3 files are supported.
+        /// Audio files to use for voice cloning. Up to 25 files allowed. For Cartesia, MiniMax, OpenAI and xAI, only 1 file is supported. For Inworld, up to 3 files are supported.
         /// </param>
         /// <param name="filesFileNames">
         /// Optional file names to use for the multipart 'files' file parts.
+        /// </param>
+        /// <param name="consentRecording">
+        /// Required for OpenAI. A recording of the same speaker reading, word for word, "I am the owner of this voice and I consent to OpenAI using this voice to create a synthetic voice model."
+        /// </param>
+        /// <param name="consentRecordingname">
+        /// Required for OpenAI. A recording of the same speaker reading, word for word, "I am the owner of this voice and I consent to OpenAI using this voice to create a synthetic voice model."
         /// </param>
         /// <param name="voiceName">
         /// Name for the cloned voice
         /// </param>
         /// <param name="voiceProvider">
-        /// Voice provider to use for cloning.
+        /// Voice provider to use for cloning. `openai` and `xai` are available to Enterprise customers; other customers can contact support to enable them. An `openai` clone works only with GPT Live models, and an `xai` clone only with Grok speech-to-speech models.
         /// </param>
         /// <param name="gender">
         /// Gender of voice.
@@ -109,6 +131,8 @@ namespace RetellAI
             string voiceName,
             global::RetellAI.CloneVoiceRequestVoiceProvider voiceProvider,
             global::System.Collections.Generic.IReadOnlyList<string>? filesFileNames = default,
+            global::System.IO.Stream? consentRecording = default,
+            string? consentRecordingname = default,
             global::RetellAI.CloneVoiceRequestGender? gender = default,
             global::RetellAI.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);

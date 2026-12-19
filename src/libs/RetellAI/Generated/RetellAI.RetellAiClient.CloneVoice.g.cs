@@ -155,6 +155,48 @@ namespace RetellAI
                                 }
                             }
 
+                            if (request.ConsentRecording != default)
+                            {
+
+                                var __contentConsentRecording = new global::System.Net.Http.ByteArrayContent(request.ConsentRecording ?? global::System.Array.Empty<byte>());
+                                __contentConsentRecording.Headers.ContentType = new global::System.Net.Http.Headers.MediaTypeHeaderValue(
+                                    request.ConsentRecordingname is null
+                                        ? "application/octet-stream"
+                                        : (global::System.IO.Path.GetExtension(request.ConsentRecordingname) ?? string.Empty).ToLowerInvariant() switch
+                                        {
+                                            ".aac" => "audio/aac",
+                                            ".flac" => "audio/flac",
+                                            ".gif" => "image/gif",
+                                            ".jpeg" => "image/jpeg",
+                                            ".jpg" => "image/jpeg",
+                                            ".json" => "application/json",
+                                            ".m4a" => "audio/mp4",
+                                            ".mp3" => "audio/mpeg",
+                                            ".mp4" => "video/mp4",
+                                            ".mpeg" => "audio/mpeg",
+                                            ".mpga" => "audio/mpeg",
+                                            ".oga" => "audio/ogg",
+                                            ".ogg" => "audio/ogg",
+                                            ".opus" => "audio/ogg",
+                                            ".pdf" => "application/pdf",
+                                            ".png" => "image/png",
+                                            ".txt" => "text/plain",
+                                            ".wav" => "audio/wav",
+                                            ".weba" => "audio/webm",
+                                            ".webm" => "video/webm",
+                                            ".webp" => "image/webp",
+                                            _ => "application/octet-stream",
+                                        });
+                                __httpRequestContent.Add(
+                                    content: __contentConsentRecording,
+                                    name: "\"consent_recording\"",
+                                    fileName: request.ConsentRecordingname != null ? $"\"{request.ConsentRecordingname}\"" : string.Empty);
+                                if (__contentConsentRecording.Headers.ContentDisposition != null)
+                                {
+                                    __contentConsentRecording.Headers.ContentDisposition.FileNameStar = null;
+                                }
+
+                            }
                             __httpRequestContent.Add(
                                 content: new global::System.Net.Http.StringContent(request.VoiceName ?? string.Empty),
                                 name: "\"voice_name\"");
@@ -470,6 +512,43 @@ namespace RetellAI
                                     innerException: __exception_402,
                                     responseBody: __content_402,
                                     responseObject: __value_402,
+                                    responseHeaders: global::System.Linq.Enumerable.ToDictionary(
+                                        __response.Headers,
+                                        h => h.Key,
+                                        h => h.Value));
+                            }
+                            // Forbidden
+                            if ((int)__response.StatusCode == 403)
+                            {
+                                string? __content_403 = null;
+                                global::System.Exception? __exception_403 = null;
+                                global::RetellAI.CloneVoiceResponse? __value_403 = null;
+                                try
+                                {
+                                    if (__effectiveReadResponseAsString)
+                                    {
+                                        __content_403 = await __response.Content.ReadAsStringAsync(__effectiveCancellationToken).ConfigureAwait(false);
+                                        __value_403 = __content_403 is not { Length: > 0 } ? null : global::RetellAI.CloneVoiceResponse.FromJson(__content_403, JsonSerializerContext);
+                                    }
+                                    else
+                                    {
+                                        __content_403 = await __response.Content.ReadAsStringAsync(__effectiveCancellationToken).ConfigureAwait(false);
+
+                                        __value_403 = __content_403 is not { Length: > 0 } ? null : global::RetellAI.CloneVoiceResponse.FromJson(__content_403, JsonSerializerContext);
+                                    }
+                                }
+                                catch (global::System.Exception __ex)
+                                {
+                                    __exception_403 = __ex;
+                                }
+
+
+                                throw global::RetellAI.ApiException<global::RetellAI.CloneVoiceResponse>.Create(
+                                    statusCode: __response.StatusCode,
+                                    message: __content_403 is { Length: > 0 } ? __content_403 : __response.ReasonPhrase ?? string.Empty,
+                                    innerException: __exception_403,
+                                    responseBody: __content_403,
+                                    responseObject: __value_403,
                                     responseHeaders: global::System.Linq.Enumerable.ToDictionary(
                                         __response.Headers,
                                         h => h.Key,
@@ -649,13 +728,19 @@ namespace RetellAI
         /// Clone a voice from audio files
         /// </summary>
         /// <param name="files">
-        /// Audio files to use for voice cloning. Up to 25 files allowed. For Cartesia and MiniMax, only 1 file is supported. For Inworld, up to 3 files are supported.
+        /// Audio files to use for voice cloning. Up to 25 files allowed. For Cartesia, MiniMax, OpenAI and xAI, only 1 file is supported. For Inworld, up to 3 files are supported.
+        /// </param>
+        /// <param name="consentRecording">
+        /// Required for OpenAI. A recording of the same speaker reading, word for word, "I am the owner of this voice and I consent to OpenAI using this voice to create a synthetic voice model."
+        /// </param>
+        /// <param name="consentRecordingname">
+        /// Required for OpenAI. A recording of the same speaker reading, word for word, "I am the owner of this voice and I consent to OpenAI using this voice to create a synthetic voice model."
         /// </param>
         /// <param name="voiceName">
         /// Name for the cloned voice
         /// </param>
         /// <param name="voiceProvider">
-        /// Voice provider to use for cloning.
+        /// Voice provider to use for cloning. `openai` and `xai` are available to Enterprise customers; other customers can contact support to enable them. An `openai` clone works only with GPT Live models, and an `xai` clone only with Grok speech-to-speech models.
         /// </param>
         /// <param name="gender">
         /// Gender of voice.
@@ -667,6 +752,8 @@ namespace RetellAI
             global::System.Collections.Generic.IList<byte[]> files,
             string voiceName,
             global::RetellAI.CloneVoiceRequestVoiceProvider voiceProvider,
+            byte[]? consentRecording = default,
+            string? consentRecordingname = default,
             global::RetellAI.CloneVoiceRequestGender? gender = default,
             global::RetellAI.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
@@ -674,6 +761,8 @@ namespace RetellAI
             var __request = new global::RetellAI.CloneVoiceRequest
             {
                 Files = files,
+                ConsentRecording = consentRecording,
+                ConsentRecordingname = consentRecordingname,
                 VoiceName = voiceName,
                 VoiceProvider = voiceProvider,
                 Gender = gender,
@@ -689,16 +778,22 @@ namespace RetellAI
         /// Clone a voice from audio files
         /// </summary>
         /// <param name="files">
-        /// Audio files to use for voice cloning. Up to 25 files allowed. For Cartesia and MiniMax, only 1 file is supported. For Inworld, up to 3 files are supported.
+        /// Audio files to use for voice cloning. Up to 25 files allowed. For Cartesia, MiniMax, OpenAI and xAI, only 1 file is supported. For Inworld, up to 3 files are supported.
         /// </param>
         /// <param name="filesFileNames">
         /// Optional file names to use for the multipart 'files' file parts.
+        /// </param>
+        /// <param name="consentRecording">
+        /// Required for OpenAI. A recording of the same speaker reading, word for word, "I am the owner of this voice and I consent to OpenAI using this voice to create a synthetic voice model."
+        /// </param>
+        /// <param name="consentRecordingname">
+        /// Required for OpenAI. A recording of the same speaker reading, word for word, "I am the owner of this voice and I consent to OpenAI using this voice to create a synthetic voice model."
         /// </param>
         /// <param name="voiceName">
         /// Name for the cloned voice
         /// </param>
         /// <param name="voiceProvider">
-        /// Voice provider to use for cloning.
+        /// Voice provider to use for cloning. `openai` and `xai` are available to Enterprise customers; other customers can contact support to enable them. An `openai` clone works only with GPT Live models, and an `xai` clone only with Grok speech-to-speech models.
         /// </param>
         /// <param name="gender">
         /// Gender of voice.
@@ -711,6 +806,8 @@ namespace RetellAI
             string voiceName,
             global::RetellAI.CloneVoiceRequestVoiceProvider voiceProvider,
             global::System.Collections.Generic.IReadOnlyList<string>? filesFileNames = default,
+            global::System.IO.Stream? consentRecording = default,
+            string? consentRecordingname = default,
             global::RetellAI.CloneVoiceRequestGender? gender = default,
             global::RetellAI.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
@@ -720,6 +817,8 @@ namespace RetellAI
             var request = new global::RetellAI.CloneVoiceRequest
             {
                 Files = new global::System.Collections.Generic.List<byte[]>(),
+                ConsentRecording = global::System.Array.Empty<byte>(),
+                ConsentRecordingname = consentRecordingname,
                 VoiceName = voiceName,
                 VoiceProvider = voiceProvider,
                 Gender = gender,
@@ -833,6 +932,48 @@ namespace RetellAI
                                 }
                             }
 
+                            if (consentRecording != default)
+                            {
+
+                                var __contentConsentRecording = new global::System.Net.Http.StreamContent(consentRecording);
+                                __contentConsentRecording.Headers.ContentType = new global::System.Net.Http.Headers.MediaTypeHeaderValue(
+                                    request.ConsentRecordingname is null
+                                        ? "application/octet-stream"
+                                        : (global::System.IO.Path.GetExtension(request.ConsentRecordingname) ?? string.Empty).ToLowerInvariant() switch
+                                        {
+                                            ".aac" => "audio/aac",
+                                            ".flac" => "audio/flac",
+                                            ".gif" => "image/gif",
+                                            ".jpeg" => "image/jpeg",
+                                            ".jpg" => "image/jpeg",
+                                            ".json" => "application/json",
+                                            ".m4a" => "audio/mp4",
+                                            ".mp3" => "audio/mpeg",
+                                            ".mp4" => "video/mp4",
+                                            ".mpeg" => "audio/mpeg",
+                                            ".mpga" => "audio/mpeg",
+                                            ".oga" => "audio/ogg",
+                                            ".ogg" => "audio/ogg",
+                                            ".opus" => "audio/ogg",
+                                            ".pdf" => "application/pdf",
+                                            ".png" => "image/png",
+                                            ".txt" => "text/plain",
+                                            ".wav" => "audio/wav",
+                                            ".weba" => "audio/webm",
+                                            ".webm" => "video/webm",
+                                            ".webp" => "image/webp",
+                                            _ => "application/octet-stream",
+                                        });
+                                __httpRequestContent.Add(
+                                    content: __contentConsentRecording,
+                                    name: "\"consent_recording\"",
+                                    fileName: request.ConsentRecordingname != null ? $"\"{request.ConsentRecordingname}\"" : string.Empty);
+                                if (__contentConsentRecording.Headers.ContentDisposition != null)
+                                {
+                                    __contentConsentRecording.Headers.ContentDisposition.FileNameStar = null;
+                                }
+
+                            }
                             __httpRequestContent.Add(
                                 content: new global::System.Net.Http.StringContent(request.VoiceName ?? string.Empty),
                                 name: "\"voice_name\"");
@@ -1148,6 +1289,43 @@ namespace RetellAI
                                     innerException: __exception_402,
                                     responseBody: __content_402,
                                     responseObject: __value_402,
+                                    responseHeaders: global::System.Linq.Enumerable.ToDictionary(
+                                        __response.Headers,
+                                        h => h.Key,
+                                        h => h.Value));
+                            }
+                            // Forbidden
+                            if ((int)__response.StatusCode == 403)
+                            {
+                                string? __content_403 = null;
+                                global::System.Exception? __exception_403 = null;
+                                global::RetellAI.CloneVoiceResponse? __value_403 = null;
+                                try
+                                {
+                                    if (__effectiveReadResponseAsString)
+                                    {
+                                        __content_403 = await __response.Content.ReadAsStringAsync(__effectiveCancellationToken).ConfigureAwait(false);
+                                        __value_403 = __content_403 is not { Length: > 0 } ? null : global::RetellAI.CloneVoiceResponse.FromJson(__content_403, JsonSerializerContext);
+                                    }
+                                    else
+                                    {
+                                        __content_403 = await __response.Content.ReadAsStringAsync(__effectiveCancellationToken).ConfigureAwait(false);
+
+                                        __value_403 = __content_403 is not { Length: > 0 } ? null : global::RetellAI.CloneVoiceResponse.FromJson(__content_403, JsonSerializerContext);
+                                    }
+                                }
+                                catch (global::System.Exception __ex)
+                                {
+                                    __exception_403 = __ex;
+                                }
+
+
+                                throw global::RetellAI.ApiException<global::RetellAI.CloneVoiceResponse>.Create(
+                                    statusCode: __response.StatusCode,
+                                    message: __content_403 is { Length: > 0 } ? __content_403 : __response.ReasonPhrase ?? string.Empty,
+                                    innerException: __exception_403,
+                                    responseBody: __content_403,
+                                    responseObject: __value_403,
                                     responseHeaders: global::System.Linq.Enumerable.ToDictionary(
                                         __response.Headers,
                                         h => h.Key,
@@ -1319,16 +1497,22 @@ namespace RetellAI
         /// Clone a voice from audio files
         /// </summary>
         /// <param name="files">
-        /// Audio files to use for voice cloning. Up to 25 files allowed. For Cartesia and MiniMax, only 1 file is supported. For Inworld, up to 3 files are supported.
+        /// Audio files to use for voice cloning. Up to 25 files allowed. For Cartesia, MiniMax, OpenAI and xAI, only 1 file is supported. For Inworld, up to 3 files are supported.
         /// </param>
         /// <param name="filesFileNames">
         /// Optional file names to use for the multipart 'files' file parts.
+        /// </param>
+        /// <param name="consentRecording">
+        /// Required for OpenAI. A recording of the same speaker reading, word for word, "I am the owner of this voice and I consent to OpenAI using this voice to create a synthetic voice model."
+        /// </param>
+        /// <param name="consentRecordingname">
+        /// Required for OpenAI. A recording of the same speaker reading, word for word, "I am the owner of this voice and I consent to OpenAI using this voice to create a synthetic voice model."
         /// </param>
         /// <param name="voiceName">
         /// Name for the cloned voice
         /// </param>
         /// <param name="voiceProvider">
-        /// Voice provider to use for cloning.
+        /// Voice provider to use for cloning. `openai` and `xai` are available to Enterprise customers; other customers can contact support to enable them. An `openai` clone works only with GPT Live models, and an `xai` clone only with Grok speech-to-speech models.
         /// </param>
         /// <param name="gender">
         /// Gender of voice.
@@ -1341,6 +1525,8 @@ namespace RetellAI
             string voiceName,
             global::RetellAI.CloneVoiceRequestVoiceProvider voiceProvider,
             global::System.Collections.Generic.IReadOnlyList<string>? filesFileNames = default,
+            global::System.IO.Stream? consentRecording = default,
+            string? consentRecordingname = default,
             global::RetellAI.CloneVoiceRequestGender? gender = default,
             global::RetellAI.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
@@ -1350,6 +1536,8 @@ namespace RetellAI
             var request = new global::RetellAI.CloneVoiceRequest
             {
                 Files = new global::System.Collections.Generic.List<byte[]>(),
+                ConsentRecording = global::System.Array.Empty<byte>(),
+                ConsentRecordingname = consentRecordingname,
                 VoiceName = voiceName,
                 VoiceProvider = voiceProvider,
                 Gender = gender,
@@ -1463,6 +1651,48 @@ namespace RetellAI
                                 }
                             }
 
+                            if (consentRecording != default)
+                            {
+
+                                var __contentConsentRecording = new global::System.Net.Http.StreamContent(consentRecording);
+                                __contentConsentRecording.Headers.ContentType = new global::System.Net.Http.Headers.MediaTypeHeaderValue(
+                                    request.ConsentRecordingname is null
+                                        ? "application/octet-stream"
+                                        : (global::System.IO.Path.GetExtension(request.ConsentRecordingname) ?? string.Empty).ToLowerInvariant() switch
+                                        {
+                                            ".aac" => "audio/aac",
+                                            ".flac" => "audio/flac",
+                                            ".gif" => "image/gif",
+                                            ".jpeg" => "image/jpeg",
+                                            ".jpg" => "image/jpeg",
+                                            ".json" => "application/json",
+                                            ".m4a" => "audio/mp4",
+                                            ".mp3" => "audio/mpeg",
+                                            ".mp4" => "video/mp4",
+                                            ".mpeg" => "audio/mpeg",
+                                            ".mpga" => "audio/mpeg",
+                                            ".oga" => "audio/ogg",
+                                            ".ogg" => "audio/ogg",
+                                            ".opus" => "audio/ogg",
+                                            ".pdf" => "application/pdf",
+                                            ".png" => "image/png",
+                                            ".txt" => "text/plain",
+                                            ".wav" => "audio/wav",
+                                            ".weba" => "audio/webm",
+                                            ".webm" => "video/webm",
+                                            ".webp" => "image/webp",
+                                            _ => "application/octet-stream",
+                                        });
+                                __httpRequestContent.Add(
+                                    content: __contentConsentRecording,
+                                    name: "\"consent_recording\"",
+                                    fileName: request.ConsentRecordingname != null ? $"\"{request.ConsentRecordingname}\"" : string.Empty);
+                                if (__contentConsentRecording.Headers.ContentDisposition != null)
+                                {
+                                    __contentConsentRecording.Headers.ContentDisposition.FileNameStar = null;
+                                }
+
+                            }
                             __httpRequestContent.Add(
                                 content: new global::System.Net.Http.StringContent(request.VoiceName ?? string.Empty),
                                 name: "\"voice_name\"");
@@ -1778,6 +2008,43 @@ namespace RetellAI
                                     innerException: __exception_402,
                                     responseBody: __content_402,
                                     responseObject: __value_402,
+                                    responseHeaders: global::System.Linq.Enumerable.ToDictionary(
+                                        __response.Headers,
+                                        h => h.Key,
+                                        h => h.Value));
+                            }
+                            // Forbidden
+                            if ((int)__response.StatusCode == 403)
+                            {
+                                string? __content_403 = null;
+                                global::System.Exception? __exception_403 = null;
+                                global::RetellAI.CloneVoiceResponse? __value_403 = null;
+                                try
+                                {
+                                    if (__effectiveReadResponseAsString)
+                                    {
+                                        __content_403 = await __response.Content.ReadAsStringAsync(__effectiveCancellationToken).ConfigureAwait(false);
+                                        __value_403 = __content_403 is not { Length: > 0 } ? null : global::RetellAI.CloneVoiceResponse.FromJson(__content_403, JsonSerializerContext);
+                                    }
+                                    else
+                                    {
+                                        __content_403 = await __response.Content.ReadAsStringAsync(__effectiveCancellationToken).ConfigureAwait(false);
+
+                                        __value_403 = __content_403 is not { Length: > 0 } ? null : global::RetellAI.CloneVoiceResponse.FromJson(__content_403, JsonSerializerContext);
+                                    }
+                                }
+                                catch (global::System.Exception __ex)
+                                {
+                                    __exception_403 = __ex;
+                                }
+
+
+                                throw global::RetellAI.ApiException<global::RetellAI.CloneVoiceResponse>.Create(
+                                    statusCode: __response.StatusCode,
+                                    message: __content_403 is { Length: > 0 } ? __content_403 : __response.ReasonPhrase ?? string.Empty,
+                                    innerException: __exception_403,
+                                    responseBody: __content_403,
+                                    responseObject: __value_403,
                                     responseHeaders: global::System.Linq.Enumerable.ToDictionary(
                                         __response.Headers,
                                         h => h.Key,

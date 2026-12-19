@@ -4,7 +4,7 @@
 namespace RetellAI
 {
     /// <summary>
-    /// Voice provider to use for cloning.
+    /// Voice provider to use for cloning. `openai` and `xai` are available to Enterprise customers; other customers can contact support to enable them. An `openai` clone works only with GPT Live models, and an `xai` clone only with Grok speech-to-speech models.
     /// </summary>
     public enum CloneVoiceRequestVoiceProvider
     {
@@ -31,7 +31,15 @@ namespace RetellAI
         /// <summary>
         ///
         /// </summary>
+        Openai,
+        /// <summary>
+        ///
+        /// </summary>
         Platform,
+        /// <summary>
+        ///
+        /// </summary>
+        Xai,
     }
 
     /// <summary>
@@ -51,7 +59,9 @@ namespace RetellAI
                 CloneVoiceRequestVoiceProvider.FishAudio => "fish_audio",
                 CloneVoiceRequestVoiceProvider.Inworld => "inworld",
                 CloneVoiceRequestVoiceProvider.Minimax => "minimax",
+                CloneVoiceRequestVoiceProvider.Openai => "openai",
                 CloneVoiceRequestVoiceProvider.Platform => "platform",
+                CloneVoiceRequestVoiceProvider.Xai => "xai",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
         }
@@ -67,7 +77,9 @@ namespace RetellAI
                 "fish_audio" => CloneVoiceRequestVoiceProvider.FishAudio,
                 "inworld" => CloneVoiceRequestVoiceProvider.Inworld,
                 "minimax" => CloneVoiceRequestVoiceProvider.Minimax,
+                "openai" => CloneVoiceRequestVoiceProvider.Openai,
                 "platform" => CloneVoiceRequestVoiceProvider.Platform,
+                "xai" => CloneVoiceRequestVoiceProvider.Xai,
                 _ => null,
             };
         }
