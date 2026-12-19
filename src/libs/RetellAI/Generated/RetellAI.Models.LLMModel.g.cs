@@ -83,6 +83,10 @@ namespace RetellAI
         /// <summary>
         ///
         /// </summary>
+        GeminiHelium,
+        /// <summary>
+        ///
+        /// </summary>
         Gpt41,
         /// <summary>
         ///
@@ -200,6 +204,7 @@ namespace RetellAI
                 LLMModel.Gemini4Carbon => "gemini-4-carbon",
                 LLMModel.Gemini4Hydrogen => "gemini-4-hydrogen",
                 LLMModel.Gemini4Neon => "gemini-4-neon",
+                LLMModel.GeminiHelium => "gemini-helium",
                 LLMModel.Gpt41 => "gpt-4.1",
                 LLMModel.Gpt41Mini => "gpt-4.1-mini",
                 LLMModel.Gpt5 => "gpt-5",
@@ -250,6 +255,7 @@ namespace RetellAI
                 "gemini-4-carbon" => LLMModel.Gemini4Carbon,
                 "gemini-4-hydrogen" => LLMModel.Gemini4Hydrogen,
                 "gemini-4-neon" => LLMModel.Gemini4Neon,
+                "gemini-helium" => LLMModel.GeminiHelium,
                 "gpt-4.1" => LLMModel.Gpt41,
                 "gpt-4.1-mini" => LLMModel.Gpt41Mini,
                 "gpt-5" => LLMModel.Gpt5,

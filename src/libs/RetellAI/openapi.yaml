@@ -2,7 +2,7 @@ openapi: 3.0.3
 info:
   title: Retell SDK
   version: 3.0.0
-  x-retell-spec-revision: 2026-12-17-d4b377a
+  x-retell-spec-revision: 2026-12-19-8ac34f0
   contact:
     name: Retell Support
     url: https://www.retellai.com/
@@ -6156,6 +6156,7 @@ components:
       - gemini-3.7-flash
       - gemini-3.8-flash
       - gemini-4-neon
+      - gemini-helium
       - gemini-4-hydrogen
       - gemini-4-carbon
       - gemini-4-argon
@@ -7043,6 +7044,7 @@ components:
       - gemini-3.7-flash
       - gemini-3.8-flash
       - gemini-4-neon
+      - gemini-helium
       - gemini-4-hydrogen
       - gemini-4-carbon
       - gemini-4-argon
@@ -11365,7 +11367,7 @@ components:
           - platform
           - xai
           example: elevenlabs
-          description: Indicates the provider of voice. `xai` voices can only be used with the `grok-voice-3.0` speech-to-speech model.
+          description: Indicates the provider of voice. `xai` voices can only be used with the `grok-voice-3.0` speech-to-speech model. `openai` custom voices can only be used with GPT Live models.
         accent:
           type: string
           example: American
@@ -15833,7 +15835,12 @@ paths:
                   items:
                     type: string
                     format: binary
-                  description: Audio files to use for voice cloning. Up to 25 files allowed. For Cartesia and MiniMax, only 1 file is supported. For Inworld, up to 3 files are supported.
+                  description: Audio files to use for voice cloning. Up to 25 files allowed. For Cartesia, MiniMax, OpenAI and xAI, only 1 file is supported. For Inworld, up to 3 files are supported.
+                consent_recording:
+                  type: string
+                  format: binary
+                  description: Required for OpenAI. A recording of the same speaker reading, word for word, "I am the owner of this voice and I consent to OpenAI using this voice to create a synthetic voice
+                    model."
                 voice_name:
                   type: string
                   minLength: 1
@@ -15848,7 +15855,10 @@ paths:
                   - fish_audio
                   - platform
                   - inworld
-                  description: Voice provider to use for cloning.
+                  - openai
+                  - xai
+                  description: Voice provider to use for cloning. `openai` and `xai` are available to Enterprise customers; other customers can contact support to enable them. An `openai` clone works only
+                    with GPT Live models, and an `xai` clone only with Grok speech-to-speech models.
                 gender:
                   type: string
                   enum:
@@ -15869,6 +15879,8 @@ paths:
           $ref: '#/components/responses/Unauthorized'
         '402':
           $ref: '#/components/responses/PaymentRequired'
+        '403':
+          $ref: '#/components/responses/Forbidden'
         '429':
           $ref: '#/components/responses/TooManyRequests'
         '500':

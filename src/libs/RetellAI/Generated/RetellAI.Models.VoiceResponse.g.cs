@@ -27,7 +27,7 @@ namespace RetellAI
         public required string VoiceName { get; set; }
 
         /// <summary>
-        /// Indicates the provider of voice. `xai` voices can only be used with the `grok-voice-3.0` speech-to-speech model.<br/>
+        /// Indicates the provider of voice. `xai` voices can only be used with the `grok-voice-3.0` speech-to-speech model. `openai` custom voices can only be used with GPT Live models.<br/>
         /// Example: elevenlabs
         /// </summary>
         /// <example>elevenlabs</example>
@@ -96,7 +96,7 @@ namespace RetellAI
         /// Example: Adrian
         /// </param>
         /// <param name="provider">
-        /// Indicates the provider of voice. `xai` voices can only be used with the `grok-voice-3.0` speech-to-speech model.<br/>
+        /// Indicates the provider of voice. `xai` voices can only be used with the `grok-voice-3.0` speech-to-speech model. `openai` custom voices can only be used with GPT Live models.<br/>
         /// Example: elevenlabs
         /// </param>
         /// <param name="gender">
