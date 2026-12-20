@@ -25,6 +25,12 @@ namespace RetellAI
         public global::RetellAI.AgentVersionReference? AgentVersion { get; set; }
 
         /// <summary>
+        /// Override settings for this chat session. Supplied overrides are saved when the chat is created and do not modify the saved agent or response engine. Swapped agents use their own settings.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("agent_override")]
+        public global::RetellAI.ChatAgentOverrideRequest? AgentOverride { get; set; }
+
+        /// <summary>
         /// An arbitrary object for storage purpose only. You can put anything here like your internal customer id associated with the chat. Not used for processing. You can later get this field from the chat object.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("metadata")]
@@ -54,6 +60,9 @@ namespace RetellAI
         /// <param name="agentVersion">
         /// Agent version reference. Supports a numeric version (for example 3) or a tag/environment name (for example "prod"). The string "latest" resolves to the most recently created version (the largest version number), and "latest_published" resolves to the most recently published version. When a tag is provided, resolution uses that exact tag assignment (including its dynamic variables). If the tag exists but is currently unassigned, it resolves to latest. When a numeric version, latest, or latest_published is provided, resolution applies dynamic variables from the preferred tag for that resolved version (most recently assigned), if any.
         /// </param>
+        /// <param name="agentOverride">
+        /// Override settings for this chat session. Supplied overrides are saved when the chat is created and do not modify the saved agent or response engine. Swapped agents use their own settings.
+        /// </param>
         /// <param name="metadata">
         /// An arbitrary object for storage purpose only. You can put anything here like your internal customer id associated with the chat. Not used for processing. You can later get this field from the chat object.
         /// </param>
@@ -67,11 +76,13 @@ namespace RetellAI
         public CreateChatRequest(
             string agentId,
             global::RetellAI.AgentVersionReference? agentVersion,
+            global::RetellAI.ChatAgentOverrideRequest? agentOverride,
             object? metadata,
             global::System.Collections.Generic.Dictionary<string, string>? retellLlmDynamicVariables)
         {
             this.AgentId = agentId ?? throw new global::System.ArgumentNullException(nameof(agentId));
             this.AgentVersion = agentVersion;
+            this.AgentOverride = agentOverride;
             this.Metadata = metadata;
             this.RetellLlmDynamicVariables = retellLlmDynamicVariables;
         }
