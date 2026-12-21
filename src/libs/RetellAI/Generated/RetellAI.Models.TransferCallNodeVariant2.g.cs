@@ -16,6 +16,18 @@ namespace RetellAI
         public global::RetellAI.TransferCallNodeVariant2Type Type { get; set; }
 
         /// <summary>
+        /// Overrides voice speed for this node's speech and warm-transfer handoff messages. Omit or set to null to inherit the agent setting. A configured transfer agent keeps its own settings. Not applied in Flex Mode.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("voice_speed")]
+        public double? VoiceSpeed { get; set; }
+
+        /// <summary>
+        /// Overrides interruption sensitivity for this node's speech before the transfer starts. Set to 0 to prevent speech interruptions. Omit or set to null to inherit the agent setting. Does not change interruption or cancellation during transfer. Not applied in Flex Mode.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("interruption_sensitivity")]
+        public double? InterruptionSensitivity { get; set; }
+
+        /// <summary>
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("transfer_destination")]
@@ -83,6 +95,12 @@ namespace RetellAI
         /// <param name="type">
         /// Type of the node
         /// </param>
+        /// <param name="voiceSpeed">
+        /// Overrides voice speed for this node's speech and warm-transfer handoff messages. Omit or set to null to inherit the agent setting. A configured transfer agent keeps its own settings. Not applied in Flex Mode.
+        /// </param>
+        /// <param name="interruptionSensitivity">
+        /// Overrides interruption sensitivity for this node's speech before the transfer starts. Set to 0 to prevent speech interruptions. Omit or set to null to inherit the agent setting. Does not change interruption or cancellation during transfer. Not applied in Flex Mode.
+        /// </param>
         /// <param name="ignoreE164Validation">
         /// If true, the e.164 validation will be ignored for the from_number. This can be useful when you want to dial to internal pseudo numbers. This only applies when you are using custom telephony and does not apply when you are using Retell Telephony. If omitted, the default value is false.<br/>
         /// Example: false
@@ -102,12 +120,16 @@ namespace RetellAI
             global::RetellAI.TransferOption transferOption,
             global::RetellAI.TransferFailedEdge edge,
             global::RetellAI.TransferCallNodeVariant2Type type,
+            double? voiceSpeed,
+            double? interruptionSensitivity,
             bool? ignoreE164Validation,
             global::System.Collections.Generic.Dictionary<string, string>? customSipHeaders,
             bool? speakDuringExecution,
             global::RetellAI.NodeInstruction? instruction)
         {
             this.Type = type;
+            this.VoiceSpeed = voiceSpeed;
+            this.InterruptionSensitivity = interruptionSensitivity;
             this.TransferDestination = transferDestination;
             this.IgnoreE164Validation = ignoreE164Validation;
             this.CustomSipHeaders = customSipHeaders;
