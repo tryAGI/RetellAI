@@ -2,7 +2,7 @@ openapi: 3.0.3
 info:
   title: Retell SDK
   version: 3.0.0
-  x-retell-spec-revision: 2026-12-20-3899c75
+  x-retell-spec-revision: 2026-12-21-bc11eac
   contact:
     name: Retell Support
     url: https://www.retellai.com/
@@ -5431,6 +5431,13 @@ components:
             enum:
             - end
             description: Type of the node
+          interruption_sensitivity:
+            type: number
+            minimum: 0
+            maximum: 1
+            nullable: true
+            description: Overrides the agent's interruption sensitivity while this node is active. Set to 0 to prevent speech interruptions. Omit or set to null to inherit the agent setting. Not applied
+              in Flex Mode.
           custom_sip_headers:
             type: object
             additionalProperties:
@@ -10117,6 +10124,20 @@ components:
             enum:
             - transfer_call
             description: Type of the node
+          voice_speed:
+            type: number
+            minimum: 0.5
+            maximum: 2
+            nullable: true
+            description: Overrides voice speed for this node's speech and warm-transfer handoff messages. Omit or set to null to inherit the agent setting. A configured transfer agent keeps its own settings.
+              Not applied in Flex Mode.
+          interruption_sensitivity:
+            type: number
+            minimum: 0
+            maximum: 1
+            nullable: true
+            description: Overrides interruption sensitivity for this node's speech before the transfer starts. Set to 0 to prevent speech interruptions. Omit or set to null to inherit the agent setting.
+              Does not change interruption or cancellation during transfer. Not applied in Flex Mode.
           transfer_destination:
             $ref: '#/components/schemas/TransferDestination'
           ignore_e164_validation:

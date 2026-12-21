@@ -16,6 +16,12 @@ namespace RetellAI
         public global::RetellAI.EndNodeVariant2Type Type { get; set; }
 
         /// <summary>
+        /// Overrides the agent's interruption sensitivity while this node is active. Set to 0 to prevent speech interruptions. Omit or set to null to inherit the agent setting. Not applied in Flex Mode.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("interruption_sensitivity")]
+        public double? InterruptionSensitivity { get; set; }
+
+        /// <summary>
         /// Custom SIP headers sent on the outgoing BYE when ending the call. Header names must start with X- or x-. Supports dynamic variables.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("custom_sip_headers")]
@@ -46,6 +52,9 @@ namespace RetellAI
         /// <param name="type">
         /// Type of the node
         /// </param>
+        /// <param name="interruptionSensitivity">
+        /// Overrides the agent's interruption sensitivity while this node is active. Set to 0 to prevent speech interruptions. Omit or set to null to inherit the agent setting. Not applied in Flex Mode.
+        /// </param>
         /// <param name="customSipHeaders">
         /// Custom SIP headers sent on the outgoing BYE when ending the call. Header names must start with X- or x-. Supports dynamic variables.
         /// </param>
@@ -58,11 +67,13 @@ namespace RetellAI
 #endif
         public EndNodeVariant2(
             global::RetellAI.EndNodeVariant2Type type,
+            double? interruptionSensitivity,
             global::System.Collections.Generic.Dictionary<string, string>? customSipHeaders,
             bool? speakDuringExecution,
             global::RetellAI.NodeInstruction? instruction)
         {
             this.Type = type;
+            this.InterruptionSensitivity = interruptionSensitivity;
             this.CustomSipHeaders = customSipHeaders;
             this.SpeakDuringExecution = speakDuringExecution;
             this.Instruction = instruction;
