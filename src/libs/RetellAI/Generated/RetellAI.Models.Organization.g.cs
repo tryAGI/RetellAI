@@ -136,7 +136,7 @@ namespace RetellAI
         public bool? UseStableServer { get; set; }
 
         /// <summary>
-        /// Conductor overage policy applied once the per-user/per-org daily free limits are exhausted. "off" rejects requests past the daily limit; "limited" allows up to `monthly_limit_usd` (USD) of metered overage per month; "unlimited" allows metered overage with no monthly cap.
+        /// Conductor overage policy applied once the per-user/per-org weekly free limits are exhausted. "off" rejects requests past the weekly limit; "limited" allows up to `monthly_limit_usd` (USD) of metered overage per month; "unlimited" allows metered overage with no monthly cap.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("conductor_overage")]
         [global::System.Text.Json.Serialization.JsonConverter(typeof(global::RetellAI.JsonConverters.ConductorOverageConfigJsonConverter))]
@@ -199,7 +199,7 @@ namespace RetellAI
         /// </param>
         /// <param name="useStableServer"></param>
         /// <param name="conductorOverage">
-        /// Conductor overage policy applied once the per-user/per-org daily free limits are exhausted. "off" rejects requests past the daily limit; "limited" allows up to `monthly_limit_usd` (USD) of metered overage per month; "unlimited" allows metered overage with no monthly cap.
+        /// Conductor overage policy applied once the per-user/per-org weekly free limits are exhausted. "off" rejects requests past the weekly limit; "limited" allows up to `monthly_limit_usd` (USD) of metered overage per month; "unlimited" allows metered overage with no monthly cap.
         /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
