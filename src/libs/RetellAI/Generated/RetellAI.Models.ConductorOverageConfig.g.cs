@@ -5,7 +5,7 @@
 namespace RetellAI
 {
     /// <summary>
-    /// Conductor overage policy applied once the per-user/per-org daily free limits are exhausted. "off" rejects requests past the daily limit; "limited" allows up to `monthly_limit_usd` (USD) of metered overage per month; "unlimited" allows metered overage with no monthly cap.
+    /// Conductor overage policy applied once the per-user/per-org weekly free limits are exhausted. "off" rejects requests past the weekly limit; "limited" allows up to `monthly_limit_usd` (USD) of metered overage per month; "unlimited" allows metered overage with no monthly cap.
     /// </summary>
     public readonly partial struct ConductorOverageConfig : global::System.IEquatable<ConductorOverageConfig>
     {

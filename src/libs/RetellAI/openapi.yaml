@@ -2,7 +2,7 @@ openapi: 3.0.3
 info:
   title: Retell SDK
   version: 3.0.0
-  x-retell-spec-revision: 2026-12-21-bc11eac
+  x-retell-spec-revision: 2026-12-21-6967f3e
   contact:
     name: Retell Support
     url: https://www.retellai.com/
@@ -11632,8 +11632,8 @@ components:
           example: You can take it from here.
           description: The static message to be used for warm handoff. Can contain dynamic variables.
     ConductorOverageConfig:
-      description: 'Conductor overage policy applied once the per-user/per-org daily free limits are exhausted. "off" rejects requests past the daily limit; "limited" allows up to `monthly_limit_usd` (USD)
-        of metered overage per month; "unlimited" allows metered overage with no monthly cap.
+      description: 'Conductor overage policy applied once the per-user/per-org weekly free limits are exhausted. "off" rejects requests past the weekly limit; "limited" allows up to `monthly_limit_usd`
+        (USD) of metered overage per month; "unlimited" allows metered overage with no monthly cap.
 
         '
       oneOf:
