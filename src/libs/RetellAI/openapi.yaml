@@ -2,7 +2,7 @@ openapi: 3.0.3
 info:
   title: Retell SDK
   version: 3.0.0
-  x-retell-spec-revision: 2026-12-21-6967f3e
+  x-retell-spec-revision: 2026-12-23-a8b1bea
   contact:
     name: Retell Support
     url: https://www.retellai.com/
@@ -6785,6 +6785,7 @@ components:
         model:
           type: string
           enum:
+          - gpt-live-1.2
           - gpt-live-1.1
           - gpt-live-1
     DuplexModelConfig:
@@ -12010,6 +12011,91 @@ components:
           type: string
         to:
           type: string
+    HillclimbingRunSettings:
+      type: object
+      required:
+      - agent_id
+      - agent_version
+      - picked_call_ids
+      - call_filter
+      - create_new_draft
+      - review_audio
+      - require_plan_approval
+      description: 'What the user picks on the start card or modal. Fixed once the hillclimbing run starts.
+
+        '
+      properties:
+        agent_id:
+          type: string
+        agent_version:
+          type: integer
+        picked_call_ids:
+          type: array
+          items:
+            type: string
+          description: Calls the user added by hand. They are always included.
+        call_filter:
+          $ref: '#/components/schemas/CallFilter'
+          description: The rest of the calls are sampled from this filter's matches.
+        business_goal_id:
+          type: string
+          description: 'Set when started from a business goal''s modal, or when the call filter is exactly one business goal verdict.
+
+            '
+        extra_instructions:
+          type: string
+          description: The user's free-text instructions for Conductor.
+        create_new_draft:
+          type: boolean
+          description: 'Put the result in a new draft, or edit `agent_version` in place.
+
+            '
+        review_audio:
+          type: boolean
+          description: 'Also review each call''s recording, for issues the transcript doesn''t show.
+
+            '
+        require_plan_approval:
+          type: boolean
+          description: Wait for the user to approve the plan before improving.
+    HillclimbingPlanGroup:
+      type: object
+      required:
+      - name
+      - definition
+      - category
+      - action
+      - issue_ids
+      description: 'One group of similar issues in a hillclimbing run''s plan, and what to do about it.
+
+        '
+      properties:
+        name:
+          type: string
+        definition:
+          type: string
+          description: What the issues in this group have in common.
+        category:
+          type: string
+          enum:
+          - fix_now
+          - fixable_later
+          - intentional
+          - outside_agent
+          - already_fixed
+          description: 'fix_now: a change to the agent would address it, and this hillclimbing run makes it. fixable_later: a change to the agent would address it, in a later hillclimbing run. intentional:
+            the agent''s setup tells it to behave this way. outside_agent: the cause is outside the agent, such as the user''s own systems or staff. already_fixed: the issues came from calls on another
+            version, and the version being improved already handles them.
+
+            '
+        action:
+          type: string
+          description: What Conductor will do, or what the user needs to do.
+        issue_ids:
+          type: array
+          items:
+            type: integer
+          description: The issues in this group.
     ContactTag:
       type: object
       required:

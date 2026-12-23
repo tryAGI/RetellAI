@@ -16,6 +16,10 @@ namespace RetellAI
         ///
         /// </summary>
         GptLive11,
+        /// <summary>
+        ///
+        /// </summary>
+        GptLive12,
     }
 
     /// <summary>
@@ -32,6 +36,7 @@ namespace RetellAI
             {
                 DuplexModelRefModel.GptLive1 => "gpt-live-1",
                 DuplexModelRefModel.GptLive11 => "gpt-live-1.1",
+                DuplexModelRefModel.GptLive12 => "gpt-live-1.2",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
         }
@@ -44,6 +49,7 @@ namespace RetellAI
             {
                 "gpt-live-1" => DuplexModelRefModel.GptLive1,
                 "gpt-live-1.1" => DuplexModelRefModel.GptLive11,
+                "gpt-live-1.2" => DuplexModelRefModel.GptLive12,
                 _ => null,
             };
         }
