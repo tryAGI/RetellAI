@@ -39,6 +39,10 @@ namespace RetellAI
         /// <summary>
         ///
         /// </summary>
+        Claude56Sonnet,
+        /// <summary>
+        ///
+        /// </summary>
         Gemini30Flash,
         /// <summary>
         ///
@@ -197,6 +201,7 @@ namespace RetellAI
                 NullableLLMModel.Claude55Haiku => "claude-5.5-haiku",
                 NullableLLMModel.Claude55Opus => "claude-5.5-opus",
                 NullableLLMModel.Claude55Sonnet => "claude-5.5-sonnet",
+                NullableLLMModel.Claude56Sonnet => "claude-5.6-sonnet",
                 NullableLLMModel.Gemini30Flash => "gemini-3.0-flash",
                 NullableLLMModel.Gemini31FlashLite => "gemini-3.1-flash-lite",
                 NullableLLMModel.Gemini35Flash => "gemini-3.5-flash",
@@ -249,6 +254,7 @@ namespace RetellAI
                 "claude-5.5-haiku" => NullableLLMModel.Claude55Haiku,
                 "claude-5.5-opus" => NullableLLMModel.Claude55Opus,
                 "claude-5.5-sonnet" => NullableLLMModel.Claude55Sonnet,
+                "claude-5.6-sonnet" => NullableLLMModel.Claude56Sonnet,
                 "gemini-3.0-flash" => NullableLLMModel.Gemini30Flash,
                 "gemini-3.1-flash-lite" => NullableLLMModel.Gemini31FlashLite,
                 "gemini-3.5-flash" => NullableLLMModel.Gemini35Flash,

@@ -2,7 +2,7 @@ openapi: 3.0.3
 info:
   title: Retell SDK
   version: 3.0.0
-  x-retell-spec-revision: 2026-12-23-a8b1bea
+  x-retell-spec-revision: 2026-12-23-0f7d7a3
   contact:
     name: Retell Support
     url: https://www.retellai.com/
@@ -6242,6 +6242,7 @@ components:
       - claude-5-opus
       - claude-5.5-opus
       - claude-5-sonnet
+      - claude-5.6-sonnet
       - claude-5.5-sonnet
       - claude-5.5-haiku
       - claude-4.5-haiku
@@ -7131,6 +7132,7 @@ components:
       - claude-5-opus
       - claude-5.5-opus
       - claude-5-sonnet
+      - claude-5.6-sonnet
       - claude-5.5-sonnet
       - claude-5.5-haiku
       - claude-4.5-haiku
