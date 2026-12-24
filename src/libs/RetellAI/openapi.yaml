@@ -2,7 +2,7 @@ openapi: 3.0.3
 info:
   title: Retell SDK
   version: 3.0.0
-  x-retell-spec-revision: 2026-12-23-94cd4ae
+  x-retell-spec-revision: 2026-12-24-12a32b3
   contact:
     name: Retell Support
     url: https://www.retellai.com/
@@ -7337,10 +7337,6 @@ components:
         max_call_duration_ms:
           type: integer
           description: Maximum call duration in milliseconds
-        custom_voice_ids:
-          type: array
-          items:
-            type: string
         twilio_subaccount_sid:
           type: string
         kyc_passed:
