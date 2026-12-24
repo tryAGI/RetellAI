@@ -69,12 +69,6 @@ namespace RetellAI
         /// <summary>
         ///
         /// </summary>
-        [global::System.Text.Json.Serialization.JsonPropertyName("custom_voice_ids")]
-        public global::System.Collections.Generic.IList<string>? CustomVoiceIds { get; set; }
-
-        /// <summary>
-        ///
-        /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("twilio_subaccount_sid")]
         public string? TwilioSubaccountSid { get; set; }
 
@@ -178,7 +172,6 @@ namespace RetellAI
         /// <param name="maxCallDurationMs">
         /// Maximum call duration in milliseconds
         /// </param>
-        /// <param name="customVoiceIds"></param>
         /// <param name="twilioSubaccountSid"></param>
         /// <param name="kycPassed">
         /// Whether KYC verification has been passed
@@ -214,7 +207,6 @@ namespace RetellAI
             bool? concurrencyBurstEnabled,
             int? maxTokenLength,
             int? maxCallDurationMs,
-            global::System.Collections.Generic.IList<string>? customVoiceIds,
             string? twilioSubaccountSid,
             bool? kycPassed,
             global::System.DateTimeOffset? createdTimestamp,
@@ -236,7 +228,6 @@ namespace RetellAI
             this.ConcurrencyBurstEnabled = concurrencyBurstEnabled;
             this.MaxTokenLength = maxTokenLength;
             this.MaxCallDurationMs = maxCallDurationMs;
-            this.CustomVoiceIds = customVoiceIds;
             this.TwilioSubaccountSid = twilioSubaccountSid;
             this.KycPassed = kycPassed;
             this.CreatedTimestamp = createdTimestamp;
