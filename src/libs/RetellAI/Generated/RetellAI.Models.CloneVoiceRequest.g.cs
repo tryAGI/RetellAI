@@ -50,6 +50,20 @@ namespace RetellAI
         public global::RetellAI.CloneVoiceRequestGender? Gender { get; set; }
 
         /// <summary>
+        /// Accent of voice.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("accent")]
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::RetellAI.JsonConverters.CloneVoiceRequestAccentJsonConverter))]
+        public global::RetellAI.CloneVoiceRequestAccent? Accent { get; set; }
+
+        /// <summary>
+        /// Age of voice.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("age")]
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::RetellAI.JsonConverters.CloneVoiceRequestAgeJsonConverter))]
+        public global::RetellAI.CloneVoiceRequestAge? Age { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -76,6 +90,12 @@ namespace RetellAI
         /// <param name="gender">
         /// Gender of voice.
         /// </param>
+        /// <param name="accent">
+        /// Accent of voice.
+        /// </param>
+        /// <param name="age">
+        /// Age of voice.
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -85,7 +105,9 @@ namespace RetellAI
             global::RetellAI.CloneVoiceRequestVoiceProvider voiceProvider,
             byte[]? consentRecording,
             string? consentRecordingname,
-            global::RetellAI.CloneVoiceRequestGender? gender)
+            global::RetellAI.CloneVoiceRequestGender? gender,
+            global::RetellAI.CloneVoiceRequestAccent? accent,
+            global::RetellAI.CloneVoiceRequestAge? age)
         {
             this.Files = files ?? throw new global::System.ArgumentNullException(nameof(files));
             this.ConsentRecording = consentRecording;
@@ -93,6 +115,8 @@ namespace RetellAI
             this.VoiceName = voiceName ?? throw new global::System.ArgumentNullException(nameof(voiceName));
             this.VoiceProvider = voiceProvider;
             this.Gender = gender;
+            this.Accent = accent;
+            this.Age = age;
         }
 
         /// <summary>

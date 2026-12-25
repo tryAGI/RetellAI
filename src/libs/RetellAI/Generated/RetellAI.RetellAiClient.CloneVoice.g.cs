@@ -213,6 +213,22 @@ namespace RetellAI
                                     name: "\"gender\"");
 
                             }
+                            if (request.Accent != default)
+                            {
+
+                                __httpRequestContent.Add(
+                                    content: new global::System.Net.Http.StringContent((request.Accent).HasValue ? (request.Accent).GetValueOrDefault().ToValueString() : string.Empty),
+                                    name: "\"accent\"");
+
+                            }
+                            if (request.Age != default)
+                            {
+
+                                __httpRequestContent.Add(
+                                    content: new global::System.Net.Http.StringContent((request.Age).HasValue ? (request.Age).GetValueOrDefault().ToValueString() : string.Empty),
+                                    name: "\"age\"");
+
+                            }
 
                             __httpRequest.Content = __httpRequestContent;
 
@@ -745,6 +761,12 @@ namespace RetellAI
         /// <param name="gender">
         /// Gender of voice.
         /// </param>
+        /// <param name="accent">
+        /// Accent of voice.
+        /// </param>
+        /// <param name="age">
+        /// Age of voice.
+        /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::System.InvalidOperationException"></exception>
@@ -755,6 +777,8 @@ namespace RetellAI
             byte[]? consentRecording = default,
             string? consentRecordingname = default,
             global::RetellAI.CloneVoiceRequestGender? gender = default,
+            global::RetellAI.CloneVoiceRequestAccent? accent = default,
+            global::RetellAI.CloneVoiceRequestAge? age = default,
             global::RetellAI.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
@@ -766,6 +790,8 @@ namespace RetellAI
                 VoiceName = voiceName,
                 VoiceProvider = voiceProvider,
                 Gender = gender,
+                Accent = accent,
+                Age = age,
             };
 
             return await CloneVoiceAsync(
@@ -798,6 +824,12 @@ namespace RetellAI
         /// <param name="gender">
         /// Gender of voice.
         /// </param>
+        /// <param name="accent">
+        /// Accent of voice.
+        /// </param>
+        /// <param name="age">
+        /// Age of voice.
+        /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::RetellAI.ApiException"></exception>
@@ -809,6 +841,8 @@ namespace RetellAI
             global::System.IO.Stream? consentRecording = default,
             string? consentRecordingname = default,
             global::RetellAI.CloneVoiceRequestGender? gender = default,
+            global::RetellAI.CloneVoiceRequestAccent? accent = default,
+            global::RetellAI.CloneVoiceRequestAge? age = default,
             global::RetellAI.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
@@ -822,6 +856,8 @@ namespace RetellAI
                 VoiceName = voiceName,
                 VoiceProvider = voiceProvider,
                 Gender = gender,
+                Accent = accent,
+                Age = age,
             };
             PrepareArguments(
                 client: HttpClient);
@@ -988,6 +1024,22 @@ namespace RetellAI
                                 __httpRequestContent.Add(
                                     content: new global::System.Net.Http.StringContent((request.Gender).HasValue ? (request.Gender).GetValueOrDefault().ToValueString() : string.Empty),
                                     name: "\"gender\"");
+
+                            }
+                            if (request.Accent != default)
+                            {
+
+                                __httpRequestContent.Add(
+                                    content: new global::System.Net.Http.StringContent((request.Accent).HasValue ? (request.Accent).GetValueOrDefault().ToValueString() : string.Empty),
+                                    name: "\"accent\"");
+
+                            }
+                            if (request.Age != default)
+                            {
+
+                                __httpRequestContent.Add(
+                                    content: new global::System.Net.Http.StringContent((request.Age).HasValue ? (request.Age).GetValueOrDefault().ToValueString() : string.Empty),
+                                    name: "\"age\"");
 
                             }
 
@@ -1517,6 +1569,12 @@ namespace RetellAI
         /// <param name="gender">
         /// Gender of voice.
         /// </param>
+        /// <param name="accent">
+        /// Accent of voice.
+        /// </param>
+        /// <param name="age">
+        /// Age of voice.
+        /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::RetellAI.ApiException"></exception>
@@ -1528,6 +1586,8 @@ namespace RetellAI
             global::System.IO.Stream? consentRecording = default,
             string? consentRecordingname = default,
             global::RetellAI.CloneVoiceRequestGender? gender = default,
+            global::RetellAI.CloneVoiceRequestAccent? accent = default,
+            global::RetellAI.CloneVoiceRequestAge? age = default,
             global::RetellAI.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
@@ -1541,6 +1601,8 @@ namespace RetellAI
                 VoiceName = voiceName,
                 VoiceProvider = voiceProvider,
                 Gender = gender,
+                Accent = accent,
+                Age = age,
             };
             PrepareArguments(
                 client: HttpClient);
@@ -1707,6 +1769,22 @@ namespace RetellAI
                                 __httpRequestContent.Add(
                                     content: new global::System.Net.Http.StringContent((request.Gender).HasValue ? (request.Gender).GetValueOrDefault().ToValueString() : string.Empty),
                                     name: "\"gender\"");
+
+                            }
+                            if (request.Accent != default)
+                            {
+
+                                __httpRequestContent.Add(
+                                    content: new global::System.Net.Http.StringContent((request.Accent).HasValue ? (request.Accent).GetValueOrDefault().ToValueString() : string.Empty),
+                                    name: "\"accent\"");
+
+                            }
+                            if (request.Age != default)
+                            {
+
+                                __httpRequestContent.Add(
+                                    content: new global::System.Net.Http.StringContent((request.Age).HasValue ? (request.Age).GetValueOrDefault().ToValueString() : string.Empty),
+                                    name: "\"age\"");
 
                             }
 
