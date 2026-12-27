@@ -4,7 +4,7 @@
 namespace RetellAI
 {
     /// <summary>
-    /// Breakdown dimension. Call-only values include `batch_call_id`, `call_successful`, `call_status`, `direction`, and `call_type`; chat-only values are `chat_successful` and `chat_status`. `agent_version` also separates results by `agent_id`. On donut charts, `direction` includes phone calls only. Do not set `time`; it is added automatically for `line`, `bar`, and `column`.
+    /// Breakdown dimension. Call-only values include `batch_call_id`, `call_successful`, `call_status`, and `call_type`. Chat-only values are `chat_successful` and `chat_status`. `direction` is inbound or outbound for phone calls and SMS chats. Call donut charts grouped by `direction` include only phone calls. `agent_version` also separates results by `agent_id`. `time` is added automatically for `line`, `bar`, and `column` and is unsupported for `donut`.
     /// </summary>
     public enum ChartGroupItemVariant1Type
     {

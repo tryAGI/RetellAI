@@ -36,11 +36,11 @@ namespace RetellAI.JsonConverters
                 // Legacy enum converters signal an incompatible JSON token with this exception.
             }
 
-            object? chartConfigWithIdVariant2 = default;
+            global::RetellAI.ChartConfigWithIdVariant2? chartConfigWithIdVariant2 = default;
             try
             {
-                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(object), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<object> ??
-                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(object).Name}");
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::RetellAI.ChartConfigWithIdVariant2), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::RetellAI.ChartConfigWithIdVariant2> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::RetellAI.ChartConfigWithIdVariant2).Name}");
                 chartConfigWithIdVariant2 = global::System.Text.Json.JsonSerializer.Deserialize(__rawJson, typeInfo);
             }
             catch (global::System.Text.Json.JsonException)
@@ -94,8 +94,8 @@ namespace RetellAI.JsonConverters
             }
             if (value.IsChartConfigWithIdVariant2)
             {
-                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(object), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<object?> ??
-                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(object).Name}");
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::RetellAI.ChartConfigWithIdVariant2), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::RetellAI.ChartConfigWithIdVariant2?> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::RetellAI.ChartConfigWithIdVariant2).Name}");
                 var __element1 = global::System.Text.Json.JsonSerializer.SerializeToElement(value.PickChartConfigWithIdVariant2(), typeInfo);
                 if (__element1.ValueKind != global::System.Text.Json.JsonValueKind.Object)
                 {

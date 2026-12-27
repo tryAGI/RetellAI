@@ -9,7 +9,7 @@ namespace RetellAI
     public sealed partial class DashboardUpdateRequest
     {
         /// <summary>
-        ///
+        /// Display name of the dashboard.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("name")]
         public string? Name { get; set; }
@@ -55,7 +55,9 @@ namespace RetellAI
         /// <summary>
         /// Initializes a new instance of the <see cref="DashboardUpdateRequest" /> class.
         /// </summary>
-        /// <param name="name"></param>
+        /// <param name="name">
+        /// Display name of the dashboard.
+        /// </param>
         /// <param name="chartUpdates">
         /// Per-chart updates merged into the stored charts. Each chart is written on its own key, so concurrent edits to different charts do not conflict.
         /// </param>

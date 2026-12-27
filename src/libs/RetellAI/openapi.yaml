@@ -2,7 +2,7 @@ openapi: 3.0.3
 info:
   title: Retell SDK
   version: 3.0.0
-  x-retell-spec-revision: 2026-12-24-3cc2c1f
+  x-retell-spec-revision: 2026-12-27-d1e95db
   contact:
     name: Retell Support
     url: https://www.retellai.com/
@@ -12764,8 +12764,9 @@ components:
         properties:
           type:
             type: string
-            description: Breakdown dimension. Call-only values include `batch_call_id`, `call_successful`, `call_status`, `direction`, and `call_type`; chat-only values are `chat_successful` and `chat_status`.
-              `agent_version` also separates results by `agent_id`. On donut charts, `direction` includes phone calls only. Do not set `time`; it is added automatically for `line`, `bar`, and `column`.
+            description: Breakdown dimension. Call-only values include `batch_call_id`, `call_successful`, `call_status`, and `call_type`. Chat-only values are `chat_successful` and `chat_status`. `direction`
+              is inbound or outbound for phone calls and SMS chats. Call donut charts grouped by `direction` include only phone calls. `agent_version` also separates results by `agent_id`. `time` is added
+              automatically for `line`, `bar`, and `column` and is unsupported for `donut`.
             enum:
             - time
             - agent_id
@@ -12946,7 +12947,7 @@ components:
             properties:
               type:
                 type: string
-                description: Number of calls active at the same time.
+                description: Number of calls active at the same time across the workspace. Only the time range applies. All other filters are ignored.
                 enum:
                 - call_concurrency
               group:
@@ -13188,6 +13189,9 @@ components:
       - type: object
         required:
         - chart_id
+        properties:
+          chart_id:
+            type: string
     ChartsMap:
       type: object
       description: Map of chart_id to chart. Each entry's chart_id must equal its key. Sent in full on update, not merged per key.
@@ -13219,8 +13223,8 @@ components:
         - $ref: '#/components/schemas/ChartUpdate'
         - type: object
           nullable: true
-          not:
-            type: object
+          enum:
+          - null
     DashboardUpdateRequest:
       type: object
       additionalProperties: false
@@ -13230,6 +13234,7 @@ components:
           type: string
           minLength: 1
           maxLength: 200
+          description: Display name of the dashboard.
         chart_updates:
           allOf:
           - $ref: '#/components/schemas/ChartUpdatesMap'

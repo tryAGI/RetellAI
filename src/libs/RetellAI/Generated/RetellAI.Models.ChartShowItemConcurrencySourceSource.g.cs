@@ -9,7 +9,7 @@ namespace RetellAI
     public sealed partial class ChartShowItemConcurrencySourceSource
     {
         /// <summary>
-        /// Number of calls active at the same time.
+        /// Number of calls active at the same time across the workspace. Only the time range applies. All other filters are ignored.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("type")]
         [global::System.Text.Json.Serialization.JsonConverter(typeof(global::RetellAI.JsonConverters.ChartShowItemConcurrencySourceSourceTypeJsonConverter))]
@@ -32,7 +32,7 @@ namespace RetellAI
         /// Initializes a new instance of the <see cref="ChartShowItemConcurrencySourceSource" /> class.
         /// </summary>
         /// <param name="type">
-        /// Number of calls active at the same time.
+        /// Number of calls active at the same time across the workspace. Only the time range applies. All other filters are ignored.
         /// </param>
         /// <param name="group">
         /// Do not set; concurrency supports time only.

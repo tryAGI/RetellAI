@@ -4,7 +4,7 @@
 namespace RetellAI
 {
     /// <summary>
-    /// Number of calls active at the same time.
+    /// Number of calls active at the same time across the workspace. Only the time range applies. All other filters are ignored.
     /// </summary>
     public enum ChartShowItemConcurrencySourceSourceType
     {

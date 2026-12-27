@@ -50,9 +50,9 @@ namespace RetellAI
         ///
         /// </summary>
 #if NET6_0_OR_GREATER
-        public object? ChartConfigWithIdVariant2 { get; init; }
+        public global::RetellAI.ChartConfigWithIdVariant2? ChartConfigWithIdVariant2 { get; init; }
 #else
-        public object? ChartConfigWithIdVariant2 { get; }
+        public global::RetellAI.ChartConfigWithIdVariant2? ChartConfigWithIdVariant2 { get; }
 #endif
 
         /// <summary>
@@ -70,7 +70,7 @@ namespace RetellAI
 #if NET6_0_OR_GREATER
             [global::System.Diagnostics.CodeAnalysis.NotNullWhen(true)]
 #endif
-            out object? value)
+            out global::RetellAI.ChartConfigWithIdVariant2? value)
         {
             value = ChartConfigWithIdVariant2;
             return IsChartConfigWithIdVariant2;
@@ -79,7 +79,7 @@ namespace RetellAI
         /// <summary>
         ///
         /// </summary>
-        public object PickChartConfigWithIdVariant2() => ChartConfigWithIdVariant2 is { } value
+        public global::RetellAI.ChartConfigWithIdVariant2 PickChartConfigWithIdVariant2() => ChartConfigWithIdVariant2 is { } value
             ? value
             : throw new global::System.InvalidOperationException($"Expected union variant 'ChartConfigWithIdVariant2' but the value was {ToString()}.");
         /// <summary>
@@ -108,9 +108,32 @@ namespace RetellAI
         /// <summary>
         ///
         /// </summary>
+        public static implicit operator ChartConfigWithId(global::RetellAI.ChartConfigWithIdVariant2 value) => new ChartConfigWithId((global::RetellAI.ChartConfigWithIdVariant2?)value);
+
+        /// <summary>
+        ///
+        /// </summary>
+        public static implicit operator global::RetellAI.ChartConfigWithIdVariant2?(ChartConfigWithId @this) => @this.ChartConfigWithIdVariant2;
+
+        /// <summary>
+        ///
+        /// </summary>
+        public ChartConfigWithId(global::RetellAI.ChartConfigWithIdVariant2? value)
+        {
+            ChartConfigWithIdVariant2 = value;
+        }
+
+        /// <summary>
+        ///
+        /// </summary>
+        public static ChartConfigWithId FromChartConfigWithIdVariant2(global::RetellAI.ChartConfigWithIdVariant2? value) => new ChartConfigWithId(value);
+
+        /// <summary>
+        ///
+        /// </summary>
         public ChartConfigWithId(
             global::RetellAI.ChartConfig? chartConfig,
-            object? chartConfigWithIdVariant2
+            global::RetellAI.ChartConfigWithIdVariant2? chartConfigWithIdVariant2
             )
         {
             ChartConfig = chartConfig;
@@ -146,7 +169,7 @@ namespace RetellAI
         /// </summary>
         public TResult? Match<TResult>(
             global::System.Func<global::RetellAI.ChartConfig, TResult>? chartConfig = null,
-            global::System.Func<object, TResult>? chartConfigWithIdVariant2 = null,
+            global::System.Func<global::RetellAI.ChartConfigWithIdVariant2, TResult>? chartConfigWithIdVariant2 = null,
             bool validate = true)
         {
             if (validate)
@@ -172,7 +195,7 @@ namespace RetellAI
         public void Match(
             global::System.Action<global::RetellAI.ChartConfig>? chartConfig = null,
 
-            global::System.Action<object>? chartConfigWithIdVariant2 = null,
+            global::System.Action<global::RetellAI.ChartConfigWithIdVariant2>? chartConfigWithIdVariant2 = null,
             bool validate = true)
         {
             if (validate)
@@ -195,7 +218,7 @@ namespace RetellAI
         /// </summary>
         public void Switch(
             global::System.Action<global::RetellAI.ChartConfig>? chartConfig = null,
-            global::System.Action<object>? chartConfigWithIdVariant2 = null,
+            global::System.Action<global::RetellAI.ChartConfigWithIdVariant2>? chartConfigWithIdVariant2 = null,
             bool validate = true)
         {
             if (validate)
@@ -223,7 +246,7 @@ namespace RetellAI
                 ChartConfig,
                 typeof(global::RetellAI.ChartConfig),
                 ChartConfigWithIdVariant2,
-                typeof(object),
+                typeof(global::RetellAI.ChartConfigWithIdVariant2),
             };
             const int offset = unchecked((int)2166136261);
             const int prime = 16777619;
@@ -241,7 +264,7 @@ namespace RetellAI
         {
             return
                 global::System.Collections.Generic.EqualityComparer<global::RetellAI.ChartConfig?>.Default.Equals(ChartConfig, other.ChartConfig) &&
-                global::System.Collections.Generic.EqualityComparer<object?>.Default.Equals(ChartConfigWithIdVariant2, other.ChartConfigWithIdVariant2)
+                global::System.Collections.Generic.EqualityComparer<global::RetellAI.ChartConfigWithIdVariant2?>.Default.Equals(ChartConfigWithIdVariant2, other.ChartConfigWithIdVariant2)
                 ;
         }
 
