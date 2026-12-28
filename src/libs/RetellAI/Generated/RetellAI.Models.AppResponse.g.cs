@@ -64,7 +64,7 @@ namespace RetellAI
         public global::RetellAI.AppResponseTenantType? TenantType { get; set; }
 
         /// <summary>
-        /// Sub-account id, for providers that scope requests by a sub-account id on a shared host. Omitted by every other provider.
+        /// Connected tenant, workspace, or sub-account ID, when available. For providers that discover this identifier during OAuth, the server sets it after authorization.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("tenant_id")]
         public string? TenantId { get; set; }
@@ -126,7 +126,7 @@ namespace RetellAI
         /// Account type discovered during OAuth.
         /// </param>
         /// <param name="tenantId">
-        /// Sub-account id, for providers that scope requests by a sub-account id on a shared host. Omitted by every other provider.
+        /// Connected tenant, workspace, or sub-account ID, when available. For providers that discover this identifier during OAuth, the server sets it after authorization.
         /// </param>
         /// <param name="authConfig">
         /// Non-secret auth metadata. Encrypted secret fields are never returned by the API.
