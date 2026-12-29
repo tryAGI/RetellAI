@@ -2,7 +2,7 @@ openapi: 3.0.3
 info:
   title: Retell SDK
   version: 3.0.0
-  x-retell-spec-revision: 2026-12-28-5d88b8f
+  x-retell-spec-revision: 2026-12-29-c7de4aa
   contact:
     name: Retell Support
     url: https://www.retellai.com/
@@ -12509,14 +12509,34 @@ components:
         external_field_name:
           type: string
           description: Field on the CRM's contact object to map to. A name that does not exist there surfaces as an error on the sync job rather than at configuration time.
+    CRMContactTableMonday:
+      type: object
+      required:
+      - type
+      - board_id
+      properties:
+        type:
+          type: string
+          enum:
+          - monday
+        board_id:
+          type: string
+          pattern: ^[0-9]+$
+          description: Monday.com board that holds the contacts.
+    CRMContactTable:
+      oneOf:
+      - $ref: '#/components/schemas/CRMContactTableMonday'
+      description: Table used for contact sync, for CRMs without a built-in contacts object. The type must match the app's provider. Configure after OAuth. Once phone mappings are saved, use a new connection
+        to change the table or primary phone column.
     AppCRMConfig:
       type: object
       properties:
+        contact_table:
+          $ref: '#/components/schemas/CRMContactTable'
         contact_board_id:
           type: string
           pattern: ^[0-9]+$
-          description: Monday.com board used for contact sync. Configure after OAuth. Once phone mappings are saved, use a new connection to change the board or primary phone column. Not accepted by other
-            providers.
+          description: Monday.com board used for contact sync. Use contact_table instead. Ignored when contact_table is set.
         inbound_sync_mappings:
           type: array
           maxItems: 200

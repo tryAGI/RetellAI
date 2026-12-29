@@ -9,7 +9,13 @@ namespace RetellAI
     public sealed partial class AppCRMConfig
     {
         /// <summary>
-        /// Monday.com board used for contact sync. Configure after OAuth. Once phone mappings are saved, use a new connection to change the board or primary phone column. Not accepted by other providers.
+        /// Table used for contact sync, for CRMs without a built-in contacts object. The type must match the app's provider. Configure after OAuth. Once phone mappings are saved, use a new connection to change the table or primary phone column.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("contact_table")]
+        public global::RetellAI.CRMContactTableMonday? ContactTable { get; set; }
+
+        /// <summary>
+        /// Monday.com board used for contact sync. Use contact_table instead. Ignored when contact_table is set.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("contact_board_id")]
         public string? ContactBoardId { get; set; }
@@ -47,8 +53,11 @@ namespace RetellAI
         /// <summary>
         /// Initializes a new instance of the <see cref="AppCRMConfig" /> class.
         /// </summary>
+        /// <param name="contactTable">
+        /// Table used for contact sync, for CRMs without a built-in contacts object. The type must match the app's provider. Configure after OAuth. Once phone mappings are saved, use a new connection to change the table or primary phone column.
+        /// </param>
         /// <param name="contactBoardId">
-        /// Monday.com board used for contact sync. Configure after OAuth. Once phone mappings are saved, use a new connection to change the board or primary phone column. Not accepted by other providers.
+        /// Monday.com board used for contact sync. Use contact_table instead. Ignored when contact_table is set.
         /// </param>
         /// <param name="inboundSyncMappings">
         /// Field mappings applied when syncing CRM records into Retell contacts. Must include phone_number, which is the field the two systems are matched on. A do_not_call mapping can mark contacts as do-not-call but never clears the flag.
@@ -66,12 +75,14 @@ namespace RetellAI
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public AppCRMConfig(
+            global::RetellAI.CRMContactTableMonday? contactTable,
             string? contactBoardId,
             global::System.Collections.Generic.IList<global::RetellAI.CRMSyncMapping>? inboundSyncMappings,
             global::System.Collections.Generic.IList<global::RetellAI.CRMSyncMapping>? outboundSyncMappings,
             bool? syncConversationActivity,
             bool? syncNewContacts)
         {
+            this.ContactTable = contactTable;
             this.ContactBoardId = contactBoardId;
             this.InboundSyncMappings = inboundSyncMappings;
             this.OutboundSyncMappings = outboundSyncMappings;
