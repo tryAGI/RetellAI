@@ -1554,5803 +1554,5811 @@ namespace RetellAI
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConversationFlowOverrideStartSpeaker? Type379 { get; set; }
+        public global::RetellAI.AsNeededKBConfig? Type379 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConversationFlowResponse? Type380 { get; set; }
+        public global::RetellAI.ConversationFlowOverrideStartSpeaker? Type380 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConversationFlow? Type381 { get; set; }
+        public global::RetellAI.ConversationFlowResponse? Type381 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConversationFlowResponseVariant2? Type382 { get; set; }
+        public global::RetellAI.ConversationFlow? Type382 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConversationFlowVariant2? Type383 { get; set; }
+        public global::RetellAI.ConversationFlowResponseVariant2? Type383 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.CreateConversationFlowComponentRequest>? Type384 { get; set; }
+        public global::RetellAI.ConversationFlowVariant2? Type384 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConversationFlowVariant2BeginTagDisplayPosition? Type385 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.CreateConversationFlowComponentRequest>? Type385 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConversationNodeVariant3? Type386 { get; set; }
+        public global::RetellAI.ConversationFlowVariant2BeginTagDisplayPosition? Type386 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConversationNodeVariant3Type? Type387 { get; set; }
+        public global::RetellAI.ConversationNodeVariant3? Type387 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SkipResponseEdge? Type388 { get; set; }
+        public global::RetellAI.ConversationNodeVariant3Type? Type388 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AlwaysEdge? Type389 { get; set; }
+        public global::RetellAI.SkipResponseEdge? Type389 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.NodeFinetuneConversationExample>? Type390 { get; set; }
+        public global::RetellAI.AlwaysEdge? Type390 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.NodeFinetuneConversationExample? Type391 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.NodeFinetuneConversationExample>? Type391 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SubagentNodeVariant3? Type392 { get; set; }
+        public global::RetellAI.NodeFinetuneConversationExample? Type392 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SubagentNodeVariant3Type? Type393 { get; set; }
+        public global::RetellAI.SubagentNodeVariant3? Type393 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.NodeInstructionPrompt? Type394 { get; set; }
+        public global::RetellAI.SubagentNodeVariant3Type? Type394 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.Tool>? Type395 { get; set; }
+        public global::RetellAI.NodeInstructionPrompt? Type395 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.Tool? Type396 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.Tool>? Type396 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CpsConfig? Type397 { get; set; }
+        public global::RetellAI.Tool? Type397 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateConversationFlowRequest? Type398 { get; set; }
+        public global::RetellAI.CpsConfig? Type398 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateOrganizationRequest? Type399 { get; set; }
+        public global::RetellAI.CreateConversationFlowRequest? Type399 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateOrganizationRequestNew? Type400 { get; set; }
+        public global::RetellAI.CreateOrganizationRequest? Type400 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateOrganizationRequestOld? Type401 { get; set; }
+        public global::RetellAI.CreateOrganizationRequestNew? Type401 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateCreditTopupInvoiceRequest? Type402 { get; set; }
+        public global::RetellAI.CreateOrganizationRequestOld? Type402 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateCreditTopupInvoiceResponse? Type403 { get; set; }
+        public global::RetellAI.CreateCreditTopupInvoiceRequest? Type403 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CustomMetricCriteria? Type404 { get; set; }
+        public global::RetellAI.CreateCreditTopupInvoiceResponse? Type404 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CustomTool? Type405 { get; set; }
+        public global::RetellAI.CustomMetricCriteria? Type405 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CustomToolType? Type406 { get; set; }
+        public global::RetellAI.CustomTool? Type406 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CustomToolMethod? Type407 { get; set; }
+        public global::RetellAI.CustomToolType? Type407 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ToolParameter? Type408 { get; set; }
+        public global::RetellAI.CustomToolMethod? Type408 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CustomToolExecutionMessageType? Type409 { get; set; }
+        public global::RetellAI.ToolParameter? Type409 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CustomToolParameterType? Type410 { get; set; }
+        public global::RetellAI.CustomToolExecutionMessageType? Type410 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CodeTool? Type411 { get; set; }
+        public global::RetellAI.CustomToolParameterType? Type411 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CodeToolType? Type412 { get; set; }
+        public global::RetellAI.CodeTool? Type412 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CodeToolExecutionMessageType? Type413 { get; set; }
+        public global::RetellAI.CodeToolType? Type413 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AppTool? Type414 { get; set; }
+        public global::RetellAI.CodeToolExecutionMessageType? Type414 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AppToolType? Type415 { get; set; }
+        public global::RetellAI.AppTool? Type415 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.ToolParameter>? Type416 { get; set; }
+        public global::RetellAI.AppToolType? Type416 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.OutputSelection? Type417 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.ToolParameter>? Type417 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AppToolExecutionMessageType? Type418 { get; set; }
+        public global::RetellAI.OutputSelection? Type418 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.OutputSelectionVariant1? Type419 { get; set; }
+        public global::RetellAI.AppToolExecutionMessageType? Type419 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.OutputSelectionVariant1Mode? Type420 { get; set; }
+        public global::RetellAI.OutputSelectionVariant1? Type420 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.OutputSelectionVariant2? Type421 { get; set; }
+        public global::RetellAI.OutputSelectionVariant1Mode? Type421 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.OutputSelectionVariant2Mode? Type422 { get; set; }
+        public global::RetellAI.OutputSelectionVariant2? Type422 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.OneOf<global::RetellAI.AppTool, global::RetellAI.CustomTool, global::RetellAI.CodeTool>? Type423 { get; set; }
+        public global::RetellAI.OutputSelectionVariant2Mode? Type423 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PreSessionToolVariant2? Type424 { get; set; }
+        public global::RetellAI.OneOf<global::RetellAI.AppTool, global::RetellAI.CustomTool, global::RetellAI.CodeTool>? Type424 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.OneOf<global::RetellAI.AppTool, global::RetellAI.CustomTool, global::RetellAI.CodeTool, global::RetellAI.SendSMSTool>? Type425 { get; set; }
+        public global::RetellAI.PreSessionToolVariant2? Type425 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SendSMSTool? Type426 { get; set; }
+        public global::RetellAI.OneOf<global::RetellAI.AppTool, global::RetellAI.CustomTool, global::RetellAI.CodeTool, global::RetellAI.SendSMSTool>? Type426 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PostSessionToolVariant2? Type427 { get; set; }
+        public global::RetellAI.SendSMSTool? Type427 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.DTMFUtterance? Type428 { get; set; }
+        public global::RetellAI.PostSessionToolVariant2? Type428 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.DTMFUtteranceRole? Type429 { get; set; }
+        public global::RetellAI.DTMFUtterance? Type429 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SmsUtterance? Type430 { get; set; }
+        public global::RetellAI.DTMFUtteranceRole? Type430 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SmsUtteranceRole? Type431 { get; set; }
+        public global::RetellAI.SmsUtterance? Type431 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.SmsMultimediaItem>? Type432 { get; set; }
+        public global::RetellAI.SmsUtteranceRole? Type432 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SmsMultimediaItem? Type433 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.SmsMultimediaItem>? Type433 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.InjectedUtterance? Type434 { get; set; }
+        public global::RetellAI.SmsMultimediaItem? Type434 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.InjectedUtteranceRole? Type435 { get; set; }
+        public global::RetellAI.InjectedUtterance? Type435 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.StringFilterType? Type436 { get; set; }
+        public global::RetellAI.InjectedUtteranceRole? Type436 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.StringFilterOp? Type437 { get; set; }
+        public global::RetellAI.StringFilterType? Type437 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.NumberFilterType? Type438 { get; set; }
+        public global::RetellAI.StringFilterOp? Type438 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.NumberFilterOp? Type439 { get; set; }
+        public global::RetellAI.NumberFilterType? Type439 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.BooleanFilterType? Type440 { get; set; }
+        public global::RetellAI.NumberFilterOp? Type440 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.BooleanFilterOp? Type441 { get; set; }
+        public global::RetellAI.BooleanFilterType? Type441 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.RangeFilterType? Type442 { get; set; }
+        public global::RetellAI.BooleanFilterOp? Type442 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.RangeFilterOp? Type443 { get; set; }
+        public global::RetellAI.RangeFilterType? Type443 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.EnumFilterType? Type444 { get; set; }
+        public global::RetellAI.RangeFilterOp? Type444 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.EnumFilterOp? Type445 { get; set; }
+        public global::RetellAI.EnumFilterType? Type445 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PresentFilterType? Type446 { get; set; }
+        public global::RetellAI.EnumFilterOp? Type446 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PresentFilterOp? Type447 { get; set; }
+        public global::RetellAI.PresentFilterType? Type447 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ValueFilter? Type448 { get; set; }
+        public global::RetellAI.PresentFilterOp? Type448 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CustomFieldFilterVariant2? Type449 { get; set; }
+        public global::RetellAI.ValueFilter? Type449 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ToolCallFilter? Type450 { get; set; }
+        public global::RetellAI.CustomFieldFilterVariant2? Type450 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CallFilter? Type451 { get; set; }
+        public global::RetellAI.ToolCallFilter? Type451 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.OneOf<global::RetellAI.StringFilter, global::RetellAI.EnumFilter>? Type452 { get; set; }
+        public global::RetellAI.CallFilter? Type452 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AllOf<global::RetellAI.EnumFilter, global::RetellAI.CallFilterCallStatus>? Type453 { get; set; }
+        public global::RetellAI.OneOf<global::RetellAI.StringFilter, global::RetellAI.EnumFilter>? Type453 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CallFilterCallStatus? Type454 { get; set; }
+        public global::RetellAI.AllOf<global::RetellAI.EnumFilter, global::RetellAI.CallFilterCallStatus>? Type454 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.CallFilterCallStatusValueItem>? Type455 { get; set; }
+        public global::RetellAI.CallFilterCallStatus? Type455 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CallFilterCallStatusValueItem? Type456 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.CallFilterCallStatusValueItem>? Type456 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AllOf<global::RetellAI.EnumFilter, global::RetellAI.CallFilterDisconnectionReason>? Type457 { get; set; }
+        public global::RetellAI.CallFilterCallStatusValueItem? Type457 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CallFilterDisconnectionReason? Type458 { get; set; }
+        public global::RetellAI.AllOf<global::RetellAI.EnumFilter, global::RetellAI.CallFilterDisconnectionReason>? Type458 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AllOf<global::RetellAI.EnumFilter, global::RetellAI.CallFilterCallType>? Type459 { get; set; }
+        public global::RetellAI.CallFilterDisconnectionReason? Type459 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CallFilterCallType? Type460 { get; set; }
+        public global::RetellAI.AllOf<global::RetellAI.EnumFilter, global::RetellAI.CallFilterCallType>? Type460 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.CallFilterCallTypeValueItem>? Type461 { get; set; }
+        public global::RetellAI.CallFilterCallType? Type461 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CallFilterCallTypeValueItem? Type462 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.CallFilterCallTypeValueItem>? Type462 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AllOf<global::RetellAI.EnumFilter, global::RetellAI.CallFilterDirection>? Type463 { get; set; }
+        public global::RetellAI.CallFilterCallTypeValueItem? Type463 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CallFilterDirection? Type464 { get; set; }
+        public global::RetellAI.AllOf<global::RetellAI.EnumFilter, global::RetellAI.CallFilterDirection>? Type464 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.CallFilterDirectionValueItem>? Type465 { get; set; }
+        public global::RetellAI.CallFilterDirection? Type465 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CallFilterDirectionValueItem? Type466 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.CallFilterDirectionValueItem>? Type466 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AllOf<global::RetellAI.EnumFilter, global::RetellAI.CallFilterUserSentiment>? Type467 { get; set; }
+        public global::RetellAI.CallFilterDirectionValueItem? Type467 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CallFilterUserSentiment? Type468 { get; set; }
+        public global::RetellAI.AllOf<global::RetellAI.EnumFilter, global::RetellAI.CallFilterUserSentiment>? Type468 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.CallFilterUserSentimentValueItem>? Type469 { get; set; }
+        public global::RetellAI.CallFilterUserSentiment? Type469 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CallFilterUserSentimentValueItem? Type470 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.CallFilterUserSentimentValueItem>? Type470 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AllOf<global::RetellAI.EnumFilter, global::RetellAI.CallFilterDataStorageSetting>? Type471 { get; set; }
+        public global::RetellAI.CallFilterUserSentimentValueItem? Type471 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CallFilterDataStorageSetting? Type472 { get; set; }
+        public global::RetellAI.AllOf<global::RetellAI.EnumFilter, global::RetellAI.CallFilterDataStorageSetting>? Type472 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.CallFilterDataStorageSettingValueItem>? Type473 { get; set; }
+        public global::RetellAI.CallFilterDataStorageSetting? Type473 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CallFilterDataStorageSettingValueItem? Type474 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.CallFilterDataStorageSettingValueItem>? Type474 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.ToolCallFilter>? Type475 { get; set; }
+        public global::RetellAI.CallFilterDataStorageSettingValueItem? Type475 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.StoredCallFilter? Type476 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.ToolCallFilter>? Type476 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.StoredCallFilterVariant2? Type477 { get; set; }
+        public global::RetellAI.StoredCallFilter? Type477 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AllOf<global::RetellAI.EnumFilter, global::RetellAI.ChatFilterChatType>? Type478 { get; set; }
+        public global::RetellAI.StoredCallFilterVariant2? Type478 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChatFilterChatType? Type479 { get; set; }
+        public global::RetellAI.AllOf<global::RetellAI.EnumFilter, global::RetellAI.ChatFilterChatType>? Type479 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.ChatFilterChatTypeValueItem>? Type480 { get; set; }
+        public global::RetellAI.ChatFilterChatType? Type480 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChatFilterChatTypeValueItem? Type481 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.ChatFilterChatTypeValueItem>? Type481 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AllOf<global::RetellAI.EnumFilter, global::RetellAI.ChatFilterDirection>? Type482 { get; set; }
+        public global::RetellAI.ChatFilterChatTypeValueItem? Type482 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChatFilterDirection? Type483 { get; set; }
+        public global::RetellAI.AllOf<global::RetellAI.EnumFilter, global::RetellAI.ChatFilterDirection>? Type483 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.ChatFilterDirectionValueItem>? Type484 { get; set; }
+        public global::RetellAI.ChatFilterDirection? Type484 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChatFilterDirectionValueItem? Type485 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.ChatFilterDirectionValueItem>? Type485 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AllOf<global::RetellAI.EnumFilter, global::RetellAI.ChatFilterDataStorageSetting>? Type486 { get; set; }
+        public global::RetellAI.ChatFilterDirectionValueItem? Type486 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChatFilterDataStorageSetting? Type487 { get; set; }
+        public global::RetellAI.AllOf<global::RetellAI.EnumFilter, global::RetellAI.ChatFilterDataStorageSetting>? Type487 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.ChatFilterDataStorageSettingValueItem>? Type488 { get; set; }
+        public global::RetellAI.ChatFilterDataStorageSetting? Type488 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChatFilterDataStorageSettingValueItem? Type489 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.ChatFilterDataStorageSettingValueItem>? Type489 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AllOf<global::RetellAI.EnumFilter, global::RetellAI.ChatFilterChatStatus>? Type490 { get; set; }
+        public global::RetellAI.ChatFilterDataStorageSettingValueItem? Type490 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChatFilterChatStatus? Type491 { get; set; }
+        public global::RetellAI.AllOf<global::RetellAI.EnumFilter, global::RetellAI.ChatFilterChatStatus>? Type491 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.ChatFilterChatStatusValueItem>? Type492 { get; set; }
+        public global::RetellAI.ChatFilterChatStatus? Type492 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChatFilterChatStatusValueItem? Type493 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.ChatFilterChatStatusValueItem>? Type493 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AllOf<global::RetellAI.EnumFilter, global::RetellAI.ChatFilterDisconnectionReason>? Type494 { get; set; }
+        public global::RetellAI.ChatFilterChatStatusValueItem? Type494 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChatFilterDisconnectionReason? Type495 { get; set; }
+        public global::RetellAI.AllOf<global::RetellAI.EnumFilter, global::RetellAI.ChatFilterDisconnectionReason>? Type495 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AllOf<global::RetellAI.EnumFilter, global::RetellAI.ChatFilterUserSentiment>? Type496 { get; set; }
+        public global::RetellAI.ChatFilterDisconnectionReason? Type496 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChatFilterUserSentiment? Type497 { get; set; }
+        public global::RetellAI.AllOf<global::RetellAI.EnumFilter, global::RetellAI.ChatFilterUserSentiment>? Type497 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.ChatFilterUserSentimentValueItem>? Type498 { get; set; }
+        public global::RetellAI.ChatFilterUserSentiment? Type498 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChatFilterUserSentimentValueItem? Type499 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.ChatFilterUserSentimentValueItem>? Type499 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ContactFilter? Type500 { get; set; }
+        public global::RetellAI.ChatFilterUserSentimentValueItem? Type500 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListContactsRequest? Type501 { get; set; }
+        public global::RetellAI.ContactFilter? Type501 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListContactsRequestSortOrder? Type502 { get; set; }
+        public global::RetellAI.ListContactsRequest? Type502 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.Duration? Type503 { get; set; }
+        public global::RetellAI.ListContactsRequestSortOrder? Type503 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ElseEdgeVariant2? Type504 { get; set; }
+        public global::RetellAI.Duration? Type504 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ElseEdgeVariant2TransitionCondition? Type505 { get; set; }
+        public global::RetellAI.ElseEdgeVariant2? Type505 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ElseEdgeVariant2TransitionConditionType? Type506 { get; set; }
+        public global::RetellAI.ElseEdgeVariant2TransitionCondition? Type506 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ElseEdgeVariant2TransitionConditionPrompt? Type507 { get; set; }
+        public global::RetellAI.ElseEdgeVariant2TransitionConditionType? Type507 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.EndCallTool? Type508 { get; set; }
+        public global::RetellAI.ElseEdgeVariant2TransitionConditionPrompt? Type508 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.EndCallToolType? Type509 { get; set; }
+        public global::RetellAI.EndCallTool? Type509 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.EndCallToolExecutionMessageType? Type510 { get; set; }
+        public global::RetellAI.EndCallToolType? Type510 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.EndNodeVariant2? Type511 { get; set; }
+        public global::RetellAI.EndCallToolExecutionMessageType? Type511 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.EndNodeVariant2Type? Type512 { get; set; }
+        public global::RetellAI.EndNodeVariant2? Type512 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.EnumAnalysisDataType? Type513 { get; set; }
+        public global::RetellAI.EndNodeVariant2Type? Type513 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.EquationConditionType? Type514 { get; set; }
+        public global::RetellAI.EnumAnalysisDataType? Type514 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.Equation>? Type515 { get; set; }
+        public global::RetellAI.EquationConditionType? Type515 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.Equation? Type516 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.Equation>? Type516 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.EquationConditionOperator? Type517 { get; set; }
+        public global::RetellAI.Equation? Type517 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.EquationPromptCondition? Type518 { get; set; }
+        public global::RetellAI.EquationConditionOperator? Type518 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.EquationPromptConditionType? Type519 { get; set; }
+        public global::RetellAI.EquationPromptCondition? Type519 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.EquationPromptConditionOperator? Type520 { get; set; }
+        public global::RetellAI.EquationPromptConditionType? Type520 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PromptCondition? Type521 { get; set; }
+        public global::RetellAI.EquationPromptConditionOperator? Type521 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.EquationOperator? Type522 { get; set; }
+        public global::RetellAI.PromptCondition? Type522 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ExtractDynamicVariableTool? Type523 { get; set; }
+        public global::RetellAI.EquationOperator? Type523 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ExtractDynamicVariableToolType? Type524 { get; set; }
+        public global::RetellAI.ExtractDynamicVariableTool? Type524 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.AnalysisData>? Type525 { get; set; }
+        public global::RetellAI.ExtractDynamicVariableToolType? Type525 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ExtractDynamicVariablesNodeVariant2? Type526 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.AnalysisData>? Type526 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ExtractDynamicVariablesNodeVariant2Type? Type527 { get; set; }
+        public global::RetellAI.ExtractDynamicVariablesNodeVariant2? Type527 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.FinetuneExampleUtterance? Type528 { get; set; }
+        public global::RetellAI.ExtractDynamicVariablesNodeVariant2Type? Type528 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.FinetuneExampleUtteranceVariant1? Type529 { get; set; }
+        public global::RetellAI.FinetuneExampleUtterance? Type529 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.FinetuneExampleUtteranceVariant1Role? Type530 { get; set; }
+        public global::RetellAI.FinetuneExampleUtteranceVariant1? Type530 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.FinetuneExampleUtteranceVariant2? Type531 { get; set; }
+        public global::RetellAI.FinetuneExampleUtteranceVariant1Role? Type531 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.FinetuneExampleUtteranceVariant2Role? Type532 { get; set; }
+        public global::RetellAI.FinetuneExampleUtteranceVariant2? Type532 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.FinetuneExampleUtteranceVariant3? Type533 { get; set; }
+        public global::RetellAI.FinetuneExampleUtteranceVariant2Role? Type533 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.FinetuneExampleUtteranceVariant3Role? Type534 { get; set; }
+        public global::RetellAI.FinetuneExampleUtteranceVariant3? Type534 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.FunctionNodeVariant2? Type535 { get; set; }
+        public global::RetellAI.FinetuneExampleUtteranceVariant3Role? Type535 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.FunctionNodeVariant2Type? Type536 { get; set; }
+        public global::RetellAI.FunctionNodeVariant2? Type536 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.FunctionNodeVariant2ToolType? Type537 { get; set; }
+        public global::RetellAI.FunctionNodeVariant2Type? Type537 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CodeNodeVariant2? Type538 { get; set; }
+        public global::RetellAI.FunctionNodeVariant2ToolType? Type538 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CodeNodeVariant2Type? Type539 { get; set; }
+        public global::RetellAI.CodeNodeVariant2? Type539 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GlobalNodeFinetuneTransitionExample? Type540 { get; set; }
+        public global::RetellAI.CodeNodeVariant2Type? Type540 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.FinetuneExampleUtterance>? Type541 { get; set; }
+        public global::RetellAI.GlobalNodeFinetuneTransitionExample? Type541 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GlobalNodeSetting? Type542 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.FinetuneExampleUtterance>? Type542 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.OneOf<string, global::RetellAI.PromptCondition, global::RetellAI.EquationCondition, global::RetellAI.EquationPromptCondition>? Type543 { get; set; }
+        public global::RetellAI.GlobalNodeSetting? Type543 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.GlobalNodeFinetuneTransitionExample>? Type544 { get; set; }
+        public global::RetellAI.OneOf<string, global::RetellAI.PromptCondition, global::RetellAI.EquationCondition, global::RetellAI.EquationPromptCondition>? Type544 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.UtteranceHallucination>? Type545 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.GlobalNodeFinetuneTransitionExample>? Type545 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UtteranceHallucination? Type546 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.UtteranceHallucination>? Type546 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.Duration>? Type547 { get; set; }
+        public global::RetellAI.UtteranceHallucination? Type547 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.KnowledgeBaseAddSourcesRequest? Type548 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.Duration>? Type548 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.KnowledgeBaseAddSourcesRequestKnowledgeBaseText>? Type549 { get; set; }
+        public global::RetellAI.AsNeededKBConfigExecutionMessageType? Type549 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.KnowledgeBaseAddSourcesRequestKnowledgeBaseText? Type550 { get; set; }
+        public global::RetellAI.KnowledgeBaseAddSourcesRequest? Type550 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<byte[]>? Type551 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.KnowledgeBaseAddSourcesRequestKnowledgeBaseText>? Type551 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public byte[]? Type552 { get; set; }
+        public global::RetellAI.KnowledgeBaseAddSourcesRequestKnowledgeBaseText? Type552 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.KnowledgeBaseRequest? Type553 { get; set; }
+        public global::System.Collections.Generic.IList<byte[]>? Type553 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.KnowledgeBaseRequestKnowledgeBaseText>? Type554 { get; set; }
+        public byte[]? Type554 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.KnowledgeBaseRequestKnowledgeBaseText? Type555 { get; set; }
+        public global::RetellAI.KnowledgeBaseRequest? Type555 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.KnowledgeBaseResponse? Type556 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.KnowledgeBaseRequestKnowledgeBaseText>? Type556 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.KnowledgeBaseResponseRemainingIngestionQuota? Type557 { get; set; }
+        public global::RetellAI.KnowledgeBaseRequestKnowledgeBaseText? Type557 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.KnowledgeBaseEffectiveIngestionLimits? Type558 { get; set; }
+        public global::RetellAI.KnowledgeBaseResponse? Type558 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.KnowledgeBaseResponseStatus? Type559 { get; set; }
+        public global::RetellAI.KnowledgeBaseResponseRemainingIngestionQuota? Type559 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.OneOf<global::RetellAI.KnowledgeBaseSourceDocument, global::RetellAI.KnowledgeBaseSourceText, global::RetellAI.KnowledgeBaseSourceUrl>>? Type560 { get; set; }
+        public global::RetellAI.KnowledgeBaseEffectiveIngestionLimits? Type560 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.OneOf<global::RetellAI.KnowledgeBaseSourceDocument, global::RetellAI.KnowledgeBaseSourceText, global::RetellAI.KnowledgeBaseSourceUrl>? Type561 { get; set; }
+        public global::RetellAI.KnowledgeBaseResponseStatus? Type561 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.KnowledgeBaseSourceDocument? Type562 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.OneOf<global::RetellAI.KnowledgeBaseSourceDocument, global::RetellAI.KnowledgeBaseSourceText, global::RetellAI.KnowledgeBaseSourceUrl>>? Type562 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.KnowledgeBaseSourceText? Type563 { get; set; }
+        public global::RetellAI.OneOf<global::RetellAI.KnowledgeBaseSourceDocument, global::RetellAI.KnowledgeBaseSourceText, global::RetellAI.KnowledgeBaseSourceUrl>? Type563 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.KnowledgeBaseSourceUrl? Type564 { get; set; }
+        public global::RetellAI.KnowledgeBaseSourceDocument? Type564 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.KnowledgeBaseSourceDocumentType? Type565 { get; set; }
+        public global::RetellAI.KnowledgeBaseSourceText? Type565 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.KnowledgeBaseSourceTextType? Type566 { get; set; }
+        public global::RetellAI.KnowledgeBaseSourceUrl? Type566 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.KnowledgeBaseSourceUrlType? Type567 { get; set; }
+        public global::RetellAI.KnowledgeBaseSourceDocumentType? Type567 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.MCPNodeVariant2? Type568 { get; set; }
+        public global::RetellAI.KnowledgeBaseSourceTextType? Type568 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.MCPNodeVariant2Type? Type569 { get; set; }
+        public global::RetellAI.KnowledgeBaseSourceUrlType? Type569 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.MCPToolDefinition? Type570 { get; set; }
+        public global::RetellAI.MCPNodeVariant2? Type570 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.MCPTool? Type571 { get; set; }
+        public global::RetellAI.MCPNodeVariant2Type? Type571 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.MCPToolType? Type572 { get; set; }
+        public global::RetellAI.MCPToolDefinition? Type572 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.MCPToolExecutionMessageType? Type573 { get; set; }
+        public global::RetellAI.MCPTool? Type573 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.Message? Type574 { get; set; }
+        public global::RetellAI.MCPToolType? Type574 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ToolCallInvocationMessage? Type575 { get; set; }
+        public global::RetellAI.MCPToolExecutionMessageType? Type575 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ToolCallResultMessage? Type576 { get; set; }
+        public global::RetellAI.Message? Type576 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.NodeTransitionMessage? Type577 { get; set; }
+        public global::RetellAI.ToolCallInvocationMessage? Type577 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.StateTransitionMessage? Type578 { get; set; }
+        public global::RetellAI.ToolCallResultMessage? Type578 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.InjectedMessage? Type579 { get; set; }
+        public global::RetellAI.NodeTransitionMessage? Type579 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SmsMessage? Type580 { get; set; }
+        public global::RetellAI.StateTransitionMessage? Type580 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChatMessageInput? Type581 { get; set; }
+        public global::RetellAI.InjectedMessage? Type581 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.MessageBase? Type582 { get; set; }
+        public global::RetellAI.SmsMessage? Type582 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ToolCallInvocationMessageBase? Type583 { get; set; }
+        public global::RetellAI.ChatMessageInput? Type583 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ToolCallResultMessageBase? Type584 { get; set; }
+        public global::RetellAI.MessageBase? Type584 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.NodeTransitionMessageBase? Type585 { get; set; }
+        public global::RetellAI.ToolCallInvocationMessageBase? Type585 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.StateTransitionMessageBase? Type586 { get; set; }
+        public global::RetellAI.ToolCallResultMessageBase? Type586 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.InjectedMessageBase? Type587 { get; set; }
+        public global::RetellAI.NodeTransitionMessageBase? Type587 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SmsMessageBase? Type588 { get; set; }
+        public global::RetellAI.StateTransitionMessageBase? Type588 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.MessageBaseCustomerDefinedMetadata? Type589 { get; set; }
+        public global::RetellAI.InjectedMessageBase? Type589 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.MessageBaseRole? Type590 { get; set; }
+        public global::RetellAI.SmsMessageBase? Type590 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.InjectedMessageBaseRole? Type591 { get; set; }
+        public global::RetellAI.MessageBaseCustomerDefinedMetadata? Type591 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SmsMessageBaseRole? Type592 { get; set; }
+        public global::RetellAI.MessageBaseRole? Type592 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.OneOf<global::RetellAI.PerformanceMetricCriteria, global::RetellAI.CustomMetricCriteria>? Type593 { get; set; }
+        public global::RetellAI.InjectedMessageBaseRole? Type593 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PerformanceMetricCriteria? Type594 { get; set; }
+        public global::RetellAI.SmsMessageBaseRole? Type594 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.OneOf<double?, bool?, string>? Type595 { get; set; }
+        public global::RetellAI.OneOf<global::RetellAI.PerformanceMetricCriteria, global::RetellAI.CustomMetricCriteria>? Type595 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.UtteranceTranscriptionError>? Type596 { get; set; }
+        public global::RetellAI.PerformanceMetricCriteria? Type596 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UtteranceTranscriptionError? Type597 { get; set; }
+        public global::RetellAI.OneOf<double?, bool?, string>? Type597 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.Wer? Type598 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.UtteranceTranscriptionError>? Type598 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.UtteranceTranscriptionErrorMieDetail>? Type599 { get; set; }
+        public global::RetellAI.UtteranceTranscriptionError? Type599 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UtteranceTranscriptionErrorMieDetail? Type600 { get; set; }
+        public global::RetellAI.Wer? Type600 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ModelChoiceCascading? Type601 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.UtteranceTranscriptionErrorMieDetail>? Type601 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.BackupModelChoiceVariant2? Type602 { get; set; }
+        public global::RetellAI.UtteranceTranscriptionErrorMieDetail? Type602 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ModelChoiceCascadingType? Type603 { get; set; }
+        public global::RetellAI.ModelChoiceCascading? Type603 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ModelChoiceS2S? Type604 { get; set; }
+        public global::RetellAI.BackupModelChoiceVariant2? Type604 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ModelChoiceS2SType? Type605 { get; set; }
+        public global::RetellAI.ModelChoiceCascadingType? Type605 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ModelChoice? Type606 { get; set; }
+        public global::RetellAI.ModelChoiceS2S? Type606 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ServiceTier? Type607 { get; set; }
+        public global::RetellAI.ModelChoiceS2SType? Type607 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.BackupModelRef? Type608 { get; set; }
+        public global::RetellAI.ModelChoice? Type608 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.S2SModelRef? Type609 { get; set; }
+        public global::RetellAI.ServiceTier? Type609 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.NullableBackupModelRef? Type610 { get; set; }
+        public global::RetellAI.BackupModelRef? Type610 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CascadingModelConfig? Type611 { get; set; }
+        public global::RetellAI.S2SModelRef? Type611 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.S2SModelConfig? Type612 { get; set; }
+        public global::RetellAI.NullableBackupModelRef? Type612 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.DuplexModelConfig? Type613 { get; set; }
+        public global::RetellAI.CascadingModelConfig? Type613 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CascadingModelConfigType? Type614 { get; set; }
+        public global::RetellAI.S2SModelConfig? Type614 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.S2SModelConfigType? Type615 { get; set; }
+        public global::RetellAI.DuplexModelConfig? Type615 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.DuplexModelRef? Type616 { get; set; }
+        public global::RetellAI.CascadingModelConfigType? Type616 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.DuplexModelRefModel? Type617 { get; set; }
+        public global::RetellAI.S2SModelConfigType? Type617 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.DuplexModelConfigType? Type618 { get; set; }
+        public global::RetellAI.DuplexModelRef? Type618 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.NodeModelConfig? Type619 { get; set; }
+        public global::RetellAI.DuplexModelRefModel? Type619 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.NullableNodeModelConfig? Type620 { get; set; }
+        public global::RetellAI.DuplexModelConfigType? Type620 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.NaturalnessIssue? Type621 { get; set; }
+        public global::RetellAI.NodeModelConfig? Type621 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.NodeBaseVariant2? Type622 { get; set; }
+        public global::RetellAI.NullableNodeModelConfig? Type622 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.NodeBaseCommonDisplayPosition? Type623 { get; set; }
+        public global::RetellAI.NaturalnessIssue? Type623 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.OneOf<global::RetellAI.PromptCondition, global::RetellAI.EquationCondition>? Type624 { get; set; }
+        public global::RetellAI.NodeBaseVariant2? Type624 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.NodeInstructionPromptType? Type625 { get; set; }
+        public global::RetellAI.NodeBaseCommonDisplayPosition? Type625 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.NodeInstructionStaticText? Type626 { get; set; }
+        public global::RetellAI.OneOf<global::RetellAI.PromptCondition, global::RetellAI.EquationCondition>? Type626 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.NodeInstructionStaticTextType? Type627 { get; set; }
+        public global::RetellAI.NodeInstructionPromptType? Type627 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SmsInstructionTemplate? Type628 { get; set; }
+        public global::RetellAI.NodeInstructionStaticText? Type628 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SmsInstructionTemplateType? Type629 { get; set; }
+        public global::RetellAI.NodeInstructionStaticTextType? Type629 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SmsInstructionTemplateTemplate? Type630 { get; set; }
+        public global::RetellAI.SmsInstructionTemplate? Type630 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.OneOf<global::RetellAI.CustomTool, global::RetellAI.AppTool>? Type631 { get; set; }
+        public global::RetellAI.SmsInstructionTemplateType? Type631 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.NodeToolVariant2? Type632 { get; set; }
+        public global::RetellAI.SmsInstructionTemplateTemplate? Type632 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.NodeTransitionAnalysisDetail>? Type633 { get; set; }
+        public global::RetellAI.OneOf<global::RetellAI.CustomTool, global::RetellAI.AppTool>? Type633 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.NodeTransitionAnalysisDetail? Type634 { get; set; }
+        public global::RetellAI.NodeToolVariant2? Type634 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.NodeTransitionMessageBaseRole? Type635 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.NodeTransitionAnalysisDetail>? Type635 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.NodeTransitionMessageBaseTransitionType? Type636 { get; set; }
+        public global::RetellAI.NodeTransitionAnalysisDetail? Type636 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.NodeTransitionMessageVariant2? Type637 { get; set; }
+        public global::RetellAI.NodeTransitionMessageBaseRole? Type637 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.NodeTransitionUtterance? Type638 { get; set; }
+        public global::RetellAI.NodeTransitionMessageBaseTransitionType? Type638 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.NodeTransitionUtteranceRole? Type639 { get; set; }
+        public global::RetellAI.NodeTransitionMessageVariant2? Type639 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.NodeTransitionUtteranceTransitionType? Type640 { get; set; }
+        public global::RetellAI.NodeTransitionUtterance? Type640 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.NumberAnalysisDataType? Type641 { get; set; }
+        public global::RetellAI.NodeTransitionUtteranceRole? Type641 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PresetAnalysisData? Type642 { get; set; }
+        public global::RetellAI.NodeTransitionUtteranceTransitionType? Type642 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PresetAnalysisDataType? Type643 { get; set; }
+        public global::RetellAI.NumberAnalysisDataType? Type643 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PresetAnalysisDataName? Type644 { get; set; }
+        public global::RetellAI.PresetAnalysisData? Type644 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CallPresetAnalysisDataType? Type645 { get; set; }
+        public global::RetellAI.PresetAnalysisDataType? Type645 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CallPresetAnalysisDataName? Type646 { get; set; }
+        public global::RetellAI.PresetAnalysisDataName? Type646 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChatPresetAnalysisDataType? Type647 { get; set; }
+        public global::RetellAI.CallPresetAnalysisDataType? Type647 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChatPresetAnalysisDataName? Type648 { get; set; }
+        public global::RetellAI.CallPresetAnalysisDataName? Type648 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.Organization? Type649 { get; set; }
+        public global::RetellAI.ChatPresetAnalysisDataType? Type649 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.OrganizationWebhookUrl>? Type650 { get; set; }
+        public global::RetellAI.ChatPresetAnalysisDataName? Type650 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.OrganizationWebhookUrl? Type651 { get; set; }
+        public global::RetellAI.Organization? Type651 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.DateTimeOffset? Type652 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.OrganizationWebhookUrl>? Type652 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.OrganizationCpsConfig? Type653 { get; set; }
+        public global::RetellAI.OrganizationWebhookUrl? Type653 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AutoCreditReloadConfig? Type654 { get; set; }
+        public global::System.DateTimeOffset? Type654 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConductorOverageConfig? Type655 { get; set; }
+        public global::RetellAI.OrganizationCpsConfig? Type655 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.OrganizationResponse? Type656 { get; set; }
+        public global::RetellAI.AutoCreditReloadConfig? Type656 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.OrganizationResponseVariant2? Type657 { get; set; }
+        public global::RetellAI.ConductorOverageConfig? Type657 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.OrganizationResponseVariant2EnterprisePlanStatus? Type658 { get; set; }
+        public global::RetellAI.OrganizationResponse? Type658 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PIIConfigMode? Type659 { get; set; }
+        public global::RetellAI.OrganizationResponseVariant2? Type659 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.PIIConfigCategorie>? Type660 { get; set; }
+        public global::RetellAI.OrganizationResponseVariant2EnterprisePlanStatus? Type660 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PIIConfigCategorie? Type661 { get; set; }
+        public global::RetellAI.PIIConfigMode? Type661 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.GuardrailConfigOutputTopic>? Type662 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.PIIConfigCategorie>? Type662 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GuardrailConfigOutputTopic? Type663 { get; set; }
+        public global::RetellAI.PIIConfigCategorie? Type663 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.GuardrailConfigInputTopic>? Type664 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.GuardrailConfigOutputTopic>? Type664 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GuardrailConfigInputTopic? Type665 { get; set; }
+        public global::RetellAI.GuardrailConfigOutputTopic? Type665 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.HandbookEntryConfig? Type666 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.GuardrailConfigInputTopic>? Type666 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.HandbookPrompts? Type667 { get; set; }
+        public global::RetellAI.GuardrailConfigInputTopic? Type667 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.LegacyBooleanOrHandbookEntryConfig? Type668 { get; set; }
+        public global::RetellAI.HandbookEntryConfig? Type668 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PerformanceMetricCriteriaOp? Type669 { get; set; }
+        public global::RetellAI.HandbookPrompts? Type669 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PhoneNumberSpamStatus? Type670 { get; set; }
+        public global::RetellAI.LegacyBooleanOrHandbookEntryConfig? Type670 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PhoneNumberListFilter? Type671 { get; set; }
+        public global::RetellAI.PerformanceMetricCriteriaOp? Type671 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AllOf<global::RetellAI.EnumFilter, global::RetellAI.PhoneNumberListFilterSpamStatus>? Type672 { get; set; }
+        public global::RetellAI.PhoneNumberSpamStatus? Type672 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PhoneNumberListFilterSpamStatus? Type673 { get; set; }
+        public global::RetellAI.PhoneNumberListFilter? Type673 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.PhoneNumberSpamStatus>? Type674 { get; set; }
+        public global::RetellAI.AllOf<global::RetellAI.EnumFilter, global::RetellAI.PhoneNumberListFilterSpamStatus>? Type674 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AllOf<global::RetellAI.BooleanFilter, global::RetellAI.PhoneNumberListFilterSms>? Type675 { get; set; }
+        public global::RetellAI.PhoneNumberListFilterSpamStatus? Type675 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PhoneNumberListFilterSms? Type676 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.PhoneNumberSpamStatus>? Type676 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PhoneNumberListFilterSmsValue? Type677 { get; set; }
+        public global::RetellAI.AllOf<global::RetellAI.BooleanFilter, global::RetellAI.PhoneNumberListFilterSms>? Type677 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AllOf<global::RetellAI.BooleanFilter, global::RetellAI.PhoneNumberListFilterVerifiedNumber>? Type678 { get; set; }
+        public global::RetellAI.PhoneNumberListFilterSms? Type678 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PhoneNumberListFilterVerifiedNumber? Type679 { get; set; }
+        public global::RetellAI.PhoneNumberListFilterSmsValue? Type679 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PhoneNumberListFilterVerifiedNumberValue? Type680 { get; set; }
+        public global::RetellAI.AllOf<global::RetellAI.BooleanFilter, global::RetellAI.PhoneNumberListFilterVerifiedNumber>? Type680 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AllOf<global::RetellAI.BooleanFilter, global::RetellAI.PhoneNumberListFilterBrandedCall>? Type681 { get; set; }
+        public global::RetellAI.PhoneNumberListFilterVerifiedNumber? Type681 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PhoneNumberListFilterBrandedCall? Type682 { get; set; }
+        public global::RetellAI.PhoneNumberListFilterVerifiedNumberValue? Type682 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PhoneNumberListFilterBrandedCallValue? Type683 { get; set; }
+        public global::RetellAI.AllOf<global::RetellAI.BooleanFilter, global::RetellAI.PhoneNumberListFilterBrandedCall>? Type683 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AllOf<global::RetellAI.EnumFilter, global::RetellAI.PhoneNumberListFilterPhoneNumberType>? Type684 { get; set; }
+        public global::RetellAI.PhoneNumberListFilterBrandedCall? Type684 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PhoneNumberListFilterPhoneNumberType? Type685 { get; set; }
+        public global::RetellAI.PhoneNumberListFilterBrandedCallValue? Type685 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.PhoneNumberListFilterPhoneNumberTypeValueItem>? Type686 { get; set; }
+        public global::RetellAI.AllOf<global::RetellAI.EnumFilter, global::RetellAI.PhoneNumberListFilterPhoneNumberType>? Type686 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PhoneNumberListFilterPhoneNumberTypeValueItem? Type687 { get; set; }
+        public global::RetellAI.PhoneNumberListFilterPhoneNumberType? Type687 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.AllOf<global::RetellAI.AgentFilter, global::RetellAI.PhoneNumberListFilterInboundAgent>>? Type688 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.PhoneNumberListFilterPhoneNumberTypeValueItem>? Type688 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AllOf<global::RetellAI.AgentFilter, global::RetellAI.PhoneNumberListFilterInboundAgent>? Type689 { get; set; }
+        public global::RetellAI.PhoneNumberListFilterPhoneNumberTypeValueItem? Type689 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PhoneNumberListFilterInboundAgent? Type690 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.AllOf<global::RetellAI.AgentFilter, global::RetellAI.PhoneNumberListFilterInboundAgent>>? Type690 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AllOf<global::RetellAI.EnumFilter, global::RetellAI.PhoneNumberListFilterInboundAgentTags>? Type691 { get; set; }
+        public global::RetellAI.AllOf<global::RetellAI.AgentFilter, global::RetellAI.PhoneNumberListFilterInboundAgent>? Type691 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PhoneNumberListFilterInboundAgentTags? Type692 { get; set; }
+        public global::RetellAI.PhoneNumberListFilterInboundAgent? Type692 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.AllOf<global::RetellAI.AgentFilter, global::RetellAI.PhoneNumberListFilterOutboundAgent>>? Type693 { get; set; }
+        public global::RetellAI.AllOf<global::RetellAI.EnumFilter, global::RetellAI.PhoneNumberListFilterInboundAgentTags>? Type693 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AllOf<global::RetellAI.AgentFilter, global::RetellAI.PhoneNumberListFilterOutboundAgent>? Type694 { get; set; }
+        public global::RetellAI.PhoneNumberListFilterInboundAgentTags? Type694 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PhoneNumberListFilterOutboundAgent? Type695 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.AllOf<global::RetellAI.AgentFilter, global::RetellAI.PhoneNumberListFilterOutboundAgent>>? Type695 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AllOf<global::RetellAI.EnumFilter, global::RetellAI.PhoneNumberListFilterOutboundAgentTags>? Type696 { get; set; }
+        public global::RetellAI.AllOf<global::RetellAI.AgentFilter, global::RetellAI.PhoneNumberListFilterOutboundAgent>? Type696 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PhoneNumberListFilterOutboundAgentTags? Type697 { get; set; }
+        public global::RetellAI.PhoneNumberListFilterOutboundAgent? Type697 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PhoneNumberResponse? Type698 { get; set; }
+        public global::RetellAI.AllOf<global::RetellAI.EnumFilter, global::RetellAI.PhoneNumberListFilterOutboundAgentTags>? Type698 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PhoneNumberResponsePhoneNumberType? Type699 { get; set; }
+        public global::RetellAI.PhoneNumberListFilterOutboundAgentTags? Type699 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PhoneNumberResponseSpamStatus? Type700 { get; set; }
+        public global::RetellAI.PhoneNumberResponse? Type700 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.AgentWeight>? Type701 { get; set; }
+        public global::RetellAI.PhoneNumberResponsePhoneNumberType? Type701 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PhoneNumberResponseSipOutboundTrunkConfig? Type702 { get; set; }
+        public global::RetellAI.PhoneNumberResponseSpamStatus? Type702 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PressDigitNodeVariant2? Type703 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.AgentWeight>? Type703 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PressDigitNodeVariant2Type? Type704 { get; set; }
+        public global::RetellAI.PhoneNumberResponseSipOutboundTrunkConfig? Type704 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PressDigitTool? Type705 { get; set; }
+        public global::RetellAI.PressDigitNodeVariant2? Type705 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PressDigitToolType? Type706 { get; set; }
+        public global::RetellAI.PressDigitNodeVariant2Type? Type706 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PromptConditionType? Type707 { get; set; }
+        public global::RetellAI.PressDigitTool? Type707 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.QaViewFilter? Type708 { get; set; }
+        public global::RetellAI.PressDigitToolType? Type708 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AllOf<global::RetellAI.EnumFilter, global::RetellAI.QaViewFilterDisconnectionReason>? Type709 { get; set; }
+        public global::RetellAI.PromptConditionType? Type709 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.QaViewFilterDisconnectionReason? Type710 { get; set; }
+        public global::RetellAI.QaViewFilter? Type710 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.OneOf<bool?, global::RetellAI.BooleanFilter>? Type711 { get; set; }
+        public global::RetellAI.AllOf<global::RetellAI.EnumFilter, global::RetellAI.QaViewFilterDisconnectionReason>? Type711 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.QaViewFilterScoreRange? Type712 { get; set; }
+        public global::RetellAI.QaViewFilterDisconnectionReason? Type712 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.QaViewFilterScoreRangeType? Type713 { get; set; }
+        public global::RetellAI.OneOf<bool?, global::RetellAI.BooleanFilter>? Type713 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.QaViewFilterScoreRangeOp? Type714 { get; set; }
+        public global::RetellAI.QaViewFilterScoreRange? Type714 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CohortQaListArgs? Type715 { get; set; }
+        public global::RetellAI.QaViewFilterScoreRangeType? Type715 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CohortQaListArgsSortKey? Type716 { get; set; }
+        public global::RetellAI.QaViewFilterScoreRangeOp? Type716 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CohortQaListArgsOrder? Type717 { get; set; }
+        public global::RetellAI.CohortQaListArgs? Type717 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.RAGAccuracy? Type718 { get; set; }
+        public global::RetellAI.CohortQaListArgsSortKey? Type718 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.RAGAccuracyMissedChunk>? Type719 { get; set; }
+        public global::RetellAI.CohortQaListArgsOrder? Type719 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.RAGAccuracyMissedChunk? Type720 { get; set; }
+        public global::RetellAI.RAGAccuracy? Type720 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.RAGAccuracy>? Type721 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.RAGAccuracyMissedChunk>? Type721 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ResponseEngineConversationFlow? Type722 { get; set; }
+        public global::RetellAI.RAGAccuracyMissedChunk? Type722 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ResponseEngineConversationFlowType? Type723 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.RAGAccuracy>? Type723 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ResponseEngineCustomLm? Type724 { get; set; }
+        public global::RetellAI.ResponseEngineConversationFlow? Type724 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ResponseEngineCustomLmType? Type725 { get; set; }
+        public global::RetellAI.ResponseEngineConversationFlowType? Type725 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ResponseEngineRetellLm? Type726 { get; set; }
+        public global::RetellAI.ResponseEngineCustomLm? Type726 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ResponseEngineRetellLmType? Type727 { get; set; }
+        public global::RetellAI.ResponseEngineCustomLmType? Type727 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.RetellResponseEngine? Type728 { get; set; }
+        public global::RetellAI.ResponseEngineRetellLm? Type728 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.RetellLLMResponse? Type729 { get; set; }
+        public global::RetellAI.ResponseEngineRetellLmType? Type729 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.RetellLLMResponseVariant1? Type730 { get; set; }
+        public global::RetellAI.RetellResponseEngine? Type730 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.RetellLlmRequest? Type731 { get; set; }
+        public global::RetellAI.RetellLLMResponse? Type731 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.RetellLLMResponseVariant3? Type732 { get; set; }
+        public global::RetellAI.RetellLLMResponseVariant1? Type732 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.RetellLlmOverrideStartSpeaker? Type733 { get; set; }
+        public global::RetellAI.RetellLlmRequest? Type733 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.RetellLlmRequestVariant2? Type734 { get; set; }
+        public global::RetellAI.RetellLLMResponseVariant3? Type734 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.ScoringCriteriaCustomCondition>? Type735 { get; set; }
+        public global::RetellAI.RetellLlmOverrideStartSpeaker? Type735 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ScoringCriteriaCustomCondition? Type736 { get; set; }
+        public global::RetellAI.RetellLlmRequestVariant2? Type736 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.PerformanceMetricCriteria>? Type737 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.ScoringCriteriaCustomCondition>? Type737 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SendSMSToolType? Type738 { get; set; }
+        public global::RetellAI.ScoringCriteriaCustomCondition? Type738 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SendSMSToolExecutionMessageType? Type739 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.PerformanceMetricCriteria>? Type739 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SmsContent? Type740 { get; set; }
+        public global::RetellAI.SendSMSToolType? Type740 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AnyOf<global::RetellAI.SmsSender?, object>? Type741 { get; set; }
+        public global::RetellAI.SendSMSToolExecutionMessageType? Type741 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SmsSender? Type742 { get; set; }
+        public global::RetellAI.SmsContent? Type742 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AnyOf<global::RetellAI.SmsDestination?, object>? Type743 { get; set; }
+        public global::RetellAI.AnyOf<global::RetellAI.SmsSender?, object>? Type743 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SmsDestination? Type744 { get; set; }
+        public global::RetellAI.SmsSender? Type744 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SmsSenderSenderCurrentNumber? Type745 { get; set; }
+        public global::RetellAI.AnyOf<global::RetellAI.SmsDestination?, object>? Type745 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SmsSenderSenderCurrentNumberType? Type746 { get; set; }
+        public global::RetellAI.SmsDestination? Type746 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SmsSenderSenderRetellLongCode? Type747 { get; set; }
+        public global::RetellAI.SmsSenderSenderCurrentNumber? Type747 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SmsSenderSenderRetellLongCodeType? Type748 { get; set; }
+        public global::RetellAI.SmsSenderSenderCurrentNumberType? Type748 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SmsDestinationDestinationCustomerNumber? Type749 { get; set; }
+        public global::RetellAI.SmsSenderSenderRetellLongCode? Type749 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SmsDestinationDestinationCustomerNumberType? Type750 { get; set; }
+        public global::RetellAI.SmsSenderSenderRetellLongCodeType? Type750 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SmsDestinationDestinationPhoneNumber? Type751 { get; set; }
+        public global::RetellAI.SmsDestinationDestinationCustomerNumber? Type751 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SmsDestinationDestinationPhoneNumberType? Type752 { get; set; }
+        public global::RetellAI.SmsDestinationDestinationCustomerNumberType? Type752 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.OneOf<global::RetellAI.SentimentAnalysisDetailVariant1, global::RetellAI.SentimentAnalysisDetailVariant2>>? Type753 { get; set; }
+        public global::RetellAI.SmsDestinationDestinationPhoneNumber? Type753 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.OneOf<global::RetellAI.SentimentAnalysisDetailVariant1, global::RetellAI.SentimentAnalysisDetailVariant2>? Type754 { get; set; }
+        public global::RetellAI.SmsDestinationDestinationPhoneNumberType? Type754 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SentimentAnalysisDetailVariant1? Type755 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.OneOf<global::RetellAI.SentimentAnalysisDetailVariant1, global::RetellAI.SentimentAnalysisDetailVariant2>>? Type755 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SentimentAnalysisDetailVariant1Sentiment? Type756 { get; set; }
+        public global::RetellAI.OneOf<global::RetellAI.SentimentAnalysisDetailVariant1, global::RetellAI.SentimentAnalysisDetailVariant2>? Type756 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SentimentAnalysisDetailVariant2? Type757 { get; set; }
+        public global::RetellAI.SentimentAnalysisDetailVariant1? Type757 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SentimentAnalysisDetailVariant2Sentiment? Type758 { get; set; }
+        public global::RetellAI.SentimentAnalysisDetailVariant1Sentiment? Type758 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SkipResponseEdgeVariant2? Type759 { get; set; }
+        public global::RetellAI.SentimentAnalysisDetailVariant2? Type759 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SkipResponseEdgeVariant2TransitionCondition? Type760 { get; set; }
+        public global::RetellAI.SentimentAnalysisDetailVariant2Sentiment? Type760 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SkipResponseEdgeVariant2TransitionConditionType? Type761 { get; set; }
+        public global::RetellAI.SkipResponseEdgeVariant2? Type761 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SkipResponseEdgeVariant2TransitionConditionPrompt? Type762 { get; set; }
+        public global::RetellAI.SkipResponseEdgeVariant2TransitionCondition? Type762 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AlwaysEdgeVariant2? Type763 { get; set; }
+        public global::RetellAI.SkipResponseEdgeVariant2TransitionConditionType? Type763 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AlwaysEdgeVariant2TransitionCondition? Type764 { get; set; }
+        public global::RetellAI.SkipResponseEdgeVariant2TransitionConditionPrompt? Type764 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AlwaysEdgeVariant2TransitionConditionType? Type765 { get; set; }
+        public global::RetellAI.AlwaysEdgeVariant2? Type765 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AlwaysEdgeVariant2TransitionConditionPrompt? Type766 { get; set; }
+        public global::RetellAI.AlwaysEdgeVariant2TransitionCondition? Type766 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SmsContentInferred? Type767 { get; set; }
+        public global::RetellAI.AlwaysEdgeVariant2TransitionConditionType? Type767 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SmsContentInferredType? Type768 { get; set; }
+        public global::RetellAI.AlwaysEdgeVariant2TransitionConditionPrompt? Type768 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SmsContentPredefined? Type769 { get; set; }
+        public global::RetellAI.SmsContentInferred? Type769 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SmsContentPredefinedType? Type770 { get; set; }
+        public global::RetellAI.SmsContentInferredType? Type770 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SmsContentTemplate? Type771 { get; set; }
+        public global::RetellAI.SmsContentPredefined? Type771 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SmsContentTemplateType? Type772 { get; set; }
+        public global::RetellAI.SmsContentPredefinedType? Type772 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SmsContentTemplateTemplate? Type773 { get; set; }
+        public global::RetellAI.SmsContentTemplate? Type773 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SmsFailedEdge? Type774 { get; set; }
+        public global::RetellAI.SmsContentTemplateType? Type774 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SmsFailedEdgeVariant2? Type775 { get; set; }
+        public global::RetellAI.SmsContentTemplateTemplate? Type775 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SmsFailedEdgeVariant2TransitionCondition? Type776 { get; set; }
+        public global::RetellAI.SmsFailedEdge? Type776 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SmsFailedEdgeVariant2TransitionConditionType? Type777 { get; set; }
+        public global::RetellAI.SmsFailedEdgeVariant2? Type777 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SmsFailedEdgeVariant2TransitionConditionPrompt? Type778 { get; set; }
+        public global::RetellAI.SmsFailedEdgeVariant2TransitionCondition? Type778 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SmsNodeVariant2? Type779 { get; set; }
+        public global::RetellAI.SmsFailedEdgeVariant2TransitionConditionType? Type779 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SmsNodeVariant2Type? Type780 { get; set; }
+        public global::RetellAI.SmsFailedEdgeVariant2TransitionConditionPrompt? Type780 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.OneOf<global::RetellAI.NodeInstruction?, global::RetellAI.SmsInstructionTemplate>? Type781 { get; set; }
+        public global::RetellAI.SmsNodeVariant2? Type781 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SmsSuccessEdge? Type782 { get; set; }
+        public global::RetellAI.SmsNodeVariant2Type? Type782 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SmsSuccessEdgeVariant2? Type783 { get; set; }
+        public global::RetellAI.OneOf<global::RetellAI.NodeInstruction?, global::RetellAI.SmsInstructionTemplate>? Type783 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SmsSuccessEdgeVariant2TransitionCondition? Type784 { get; set; }
+        public global::RetellAI.SmsSuccessEdge? Type784 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SmsSuccessEdgeVariant2TransitionConditionType? Type785 { get; set; }
+        public global::RetellAI.SmsSuccessEdgeVariant2? Type785 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SmsSuccessEdgeVariant2TransitionConditionPrompt? Type786 { get; set; }
+        public global::RetellAI.SmsSuccessEdgeVariant2TransitionCondition? Type786 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.StateEdge? Type787 { get; set; }
+        public global::RetellAI.SmsSuccessEdgeVariant2TransitionConditionType? Type787 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.StateTransitionMessageBaseRole? Type788 { get; set; }
+        public global::RetellAI.SmsSuccessEdgeVariant2TransitionConditionPrompt? Type788 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.State? Type789 { get; set; }
+        public global::RetellAI.StateEdge? Type789 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.StateEdge>? Type790 { get; set; }
+        public global::RetellAI.StateTransitionMessageBaseRole? Type790 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.StringAnalysisDataType? Type791 { get; set; }
+        public global::RetellAI.State? Type791 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TestCaseBatchJob? Type792 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.StateEdge>? Type792 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TestCaseBatchJobStatus? Type793 { get; set; }
+        public global::RetellAI.StringAnalysisDataType? Type793 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TestCaseDefinitionInput? Type794 { get; set; }
+        public global::RetellAI.TestCaseBatchJob? Type794 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.ToolMock>? Type795 { get; set; }
+        public global::RetellAI.TestCaseBatchJobStatus? Type795 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ToolMock? Type796 { get; set; }
+        public global::RetellAI.TestCaseDefinitionInput? Type796 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TestCaseDefinition? Type797 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.ToolMock>? Type797 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TestCaseDefinitionVariant2? Type798 { get; set; }
+        public global::RetellAI.ToolMock? Type798 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TestCaseDefinitionVariant2Type? Type799 { get; set; }
+        public global::RetellAI.TestCaseDefinition? Type799 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TestCaseJob? Type800 { get; set; }
+        public global::RetellAI.TestCaseDefinitionVariant2? Type800 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TestCaseJobStatus? Type801 { get; set; }
+        public global::RetellAI.TestCaseDefinitionVariant2Type? Type801 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ToolMockInputMatchRule? Type802 { get; set; }
+        public global::RetellAI.TestCaseJob? Type802 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ToolMockInputMatchRuleVariant1? Type803 { get; set; }
+        public global::RetellAI.TestCaseJobStatus? Type803 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ToolMockInputMatchRuleVariant1Type? Type804 { get; set; }
+        public global::RetellAI.ToolMockInputMatchRule? Type804 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ToolMockInputMatchRuleVariant2? Type805 { get; set; }
+        public global::RetellAI.ToolMockInputMatchRuleVariant1? Type805 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ToolMockInputMatchRuleVariant2Type? Type806 { get; set; }
+        public global::RetellAI.ToolMockInputMatchRuleVariant1Type? Type806 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.AllOf<global::RetellAI.TextUtterance, global::RetellAI.TestCaseInputTranscriptItem2>>? Type807 { get; set; }
+        public global::RetellAI.ToolMockInputMatchRuleVariant2? Type807 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AllOf<global::RetellAI.TextUtterance, global::RetellAI.TestCaseInputTranscriptItem2>? Type808 { get; set; }
+        public global::RetellAI.ToolMockInputMatchRuleVariant2Type? Type808 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TextUtterance? Type809 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.AllOf<global::RetellAI.TextUtterance, global::RetellAI.TestCaseInputTranscriptItem2>>? Type809 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TestCaseInputTranscriptItem2? Type810 { get; set; }
+        public global::RetellAI.AllOf<global::RetellAI.TextUtterance, global::RetellAI.TestCaseInputTranscriptItem2>? Type810 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TestCaseInputTranscriptItemRole? Type811 { get; set; }
+        public global::RetellAI.TextUtterance? Type811 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TestCaseCallerInstructions? Type812 { get; set; }
+        public global::RetellAI.TestCaseInputTranscriptItem2? Type812 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TestCaseCallerInstructionsVariant1? Type813 { get; set; }
+        public global::RetellAI.TestCaseInputTranscriptItemRole? Type813 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TestCaseCallerInstructionsVariant1Type? Type814 { get; set; }
+        public global::RetellAI.TestCaseCallerInstructions? Type814 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TestCaseCallerInstructionsVariant2? Type815 { get; set; }
+        public global::RetellAI.TestCaseCallerInstructionsVariant1? Type815 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TestCaseCallerInstructionsVariant2Type? Type816 { get; set; }
+        public global::RetellAI.TestCaseCallerInstructionsVariant1Type? Type816 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TestCaseEvalCriterion? Type817 { get; set; }
+        public global::RetellAI.TestCaseCallerInstructionsVariant2? Type817 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TestCaseEvalCriterionVariant1? Type818 { get; set; }
+        public global::RetellAI.TestCaseCallerInstructionsVariant2Type? Type818 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TestCaseEvalCriterionVariant1Type? Type819 { get; set; }
+        public global::RetellAI.TestCaseEvalCriterion? Type819 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TestCaseEvalCriterionVariant2? Type820 { get; set; }
+        public global::RetellAI.TestCaseEvalCriterionVariant1? Type820 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TestCaseEvalCriterionVariant2Type? Type821 { get; set; }
+        public global::RetellAI.TestCaseEvalCriterionVariant1Type? Type821 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TestCasePaidPerformanceMetric? Type822 { get; set; }
+        public global::RetellAI.TestCaseEvalCriterionVariant2? Type822 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TextTestCasePerformanceMetrics? Type823 { get; set; }
+        public global::RetellAI.TestCaseEvalCriterionVariant2Type? Type823 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TextTestCasePerformanceMetricsCustomToolError? Type824 { get; set; }
+        public global::RetellAI.TestCasePaidPerformanceMetric? Type824 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TextTestCasePerformanceMetricsAgentHallucination? Type825 { get; set; }
+        public global::RetellAI.TextTestCasePerformanceMetrics? Type825 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TextTestCasePerformanceMetricsNodeTransitionInaccuracy? Type826 { get; set; }
+        public global::RetellAI.TextTestCasePerformanceMetricsCustomToolError? Type826 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TextTestCasePerformanceMetricsRagAccuracy? Type827 { get; set; }
+        public global::RetellAI.TextTestCasePerformanceMetricsAgentHallucination? Type827 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TextTestCasePerformanceMetricsToolCallInaccuracy? Type828 { get; set; }
+        public global::RetellAI.TextTestCasePerformanceMetricsNodeTransitionInaccuracy? Type828 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AudioTestCasePerformanceMetrics? Type829 { get; set; }
+        public global::RetellAI.TextTestCasePerformanceMetricsRagAccuracy? Type829 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AudioTestCasePerformanceMetricsVariant2? Type830 { get; set; }
+        public global::RetellAI.TextTestCasePerformanceMetricsToolCallInaccuracy? Type830 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AudioTestCasePerformanceMetricsVariant2ToolLatency? Type831 { get; set; }
+        public global::RetellAI.AudioTestCasePerformanceMetrics? Type831 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AudioTestCasePerformanceMetricsVariant2Latency? Type832 { get; set; }
+        public global::RetellAI.AudioTestCasePerformanceMetricsVariant2? Type832 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AudioTestCasePerformanceMetricsVariant2Interruption? Type833 { get; set; }
+        public global::RetellAI.AudioTestCasePerformanceMetricsVariant2ToolLatency? Type833 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AudioTestCasePerformanceMetricsVariant2TalkRatio? Type834 { get; set; }
+        public global::RetellAI.AudioTestCasePerformanceMetricsVariant2Latency? Type834 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AudioTestCasePerformanceMetricsVariant2Transcription? Type835 { get; set; }
+        public global::RetellAI.AudioTestCasePerformanceMetricsVariant2Interruption? Type835 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TestCaseAsrAudioSource? Type836 { get; set; }
+        public global::RetellAI.AudioTestCasePerformanceMetricsVariant2TalkRatio? Type836 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TestCaseAsrAudioSourceVariant1? Type837 { get; set; }
+        public global::RetellAI.AudioTestCasePerformanceMetricsVariant2Transcription? Type837 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TestCaseAsrAudioSourceVariant1Type? Type838 { get; set; }
+        public global::RetellAI.TestCaseAsrAudioSource? Type838 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TestCaseAsrAudioSourceVariant2? Type839 { get; set; }
+        public global::RetellAI.TestCaseAsrAudioSourceVariant1? Type839 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TestCaseAsrAudioSourceVariant2Type? Type840 { get; set; }
+        public global::RetellAI.TestCaseAsrAudioSourceVariant1Type? Type840 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TestCaseDefinitionV3Base? Type841 { get; set; }
+        public global::RetellAI.TestCaseAsrAudioSourceVariant2? Type841 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConversationTestCaseDefinitionV3Base? Type842 { get; set; }
+        public global::RetellAI.TestCaseAsrAudioSourceVariant2Type? Type842 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConversationTestCaseDefinitionV3BaseVariant2? Type843 { get; set; }
+        public global::RetellAI.TestCaseDefinitionV3Base? Type843 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.TestCaseEvalCriterion>? Type844 { get; set; }
+        public global::RetellAI.ConversationTestCaseDefinitionV3Base? Type844 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.TestCasePaidPerformanceMetric>? Type845 { get; set; }
+        public global::RetellAI.ConversationTestCaseDefinitionV3BaseVariant2? Type845 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TextTestCaseDefinitionV3Fields? Type846 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.TestCaseEvalCriterion>? Type846 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TextTestCaseDefinitionV3Input? Type847 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.TestCasePaidPerformanceMetric>? Type847 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TextTestCaseDefinitionV3InputVariant2? Type848 { get; set; }
+        public global::RetellAI.TextTestCaseDefinitionV3Fields? Type848 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TextTestCaseDefinitionV3InputVariant2Type? Type849 { get; set; }
+        public global::RetellAI.TextTestCaseDefinitionV3Input? Type849 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AudioTestCaseDefinitionV3Fields? Type850 { get; set; }
+        public global::RetellAI.TextTestCaseDefinitionV3InputVariant2? Type850 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AudioTestCaseDefinitionV3FieldsVariant2? Type851 { get; set; }
+        public global::RetellAI.TextTestCaseDefinitionV3InputVariant2Type? Type851 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AudioTestCaseDefinitionV3FieldsVariant2CallerAudioConditions? Type852 { get; set; }
+        public global::RetellAI.AudioTestCaseDefinitionV3Fields? Type852 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AudioTestCaseDefinitionV3FieldsVariant2CallerAudioConditionsBackgroundNoise? Type853 { get; set; }
+        public global::RetellAI.AudioTestCaseDefinitionV3FieldsVariant2? Type853 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AudioTestCaseDefinitionV3FieldsVariant2CallerAudioConditionsBackgroundNoiseSound? Type854 { get; set; }
+        public global::RetellAI.AudioTestCaseDefinitionV3FieldsVariant2CallerAudioConditions? Type854 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AudioTestCaseDefinitionV3Input? Type855 { get; set; }
+        public global::RetellAI.AudioTestCaseDefinitionV3FieldsVariant2CallerAudioConditionsBackgroundNoise? Type855 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AudioTestCaseDefinitionV3InputVariant2? Type856 { get; set; }
+        public global::RetellAI.AudioTestCaseDefinitionV3FieldsVariant2CallerAudioConditionsBackgroundNoiseSound? Type856 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AudioTestCaseDefinitionV3InputVariant2Type? Type857 { get; set; }
+        public global::RetellAI.AudioTestCaseDefinitionV3Input? Type857 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AsrGroundTruthUtterance? Type858 { get; set; }
+        public global::RetellAI.AudioTestCaseDefinitionV3InputVariant2? Type858 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AsrGroundTruthUtteranceVariant2? Type859 { get; set; }
+        public global::RetellAI.AudioTestCaseDefinitionV3InputVariant2Type? Type859 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AsrGroundTruthUtteranceVariant2Role? Type860 { get; set; }
+        public global::RetellAI.AsrGroundTruthUtterance? Type860 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AsrTestCaseDefinitionV3Fields? Type861 { get; set; }
+        public global::RetellAI.AsrGroundTruthUtteranceVariant2? Type861 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AsrTestCaseDefinitionV3FieldsVariant2? Type862 { get; set; }
+        public global::RetellAI.AsrGroundTruthUtteranceVariant2Role? Type862 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.AsrGroundTruthUtterance>? Type863 { get; set; }
+        public global::RetellAI.AsrTestCaseDefinitionV3Fields? Type863 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AsrTestCaseDefinitionV3Input? Type864 { get; set; }
+        public global::RetellAI.AsrTestCaseDefinitionV3FieldsVariant2? Type864 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AsrTestCaseDefinitionV3InputVariant2? Type865 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.AsrGroundTruthUtterance>? Type865 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AsrTestCaseDefinitionV3InputVariant2Type? Type866 { get; set; }
+        public global::RetellAI.AsrTestCaseDefinitionV3Input? Type866 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TestCaseDefinitionV3Input? Type867 { get; set; }
+        public global::RetellAI.AsrTestCaseDefinitionV3InputVariant2? Type867 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.OneOf<global::RetellAI.TextTestCaseDefinitionV3Input?, global::RetellAI.AudioTestCaseDefinitionV3Input?, global::RetellAI.AsrTestCaseDefinitionV3Input?>? Type868 { get; set; }
+        public global::RetellAI.AsrTestCaseDefinitionV3InputVariant2Type? Type868 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TestCaseDefinitionV3InputVariant2? Type869 { get; set; }
+        public global::RetellAI.TestCaseDefinitionV3Input? Type869 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TestCaseDefinitionV3Metadata? Type870 { get; set; }
+        public global::RetellAI.OneOf<global::RetellAI.TextTestCaseDefinitionV3Input?, global::RetellAI.AudioTestCaseDefinitionV3Input?, global::RetellAI.AsrTestCaseDefinitionV3Input?>? Type870 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TestCaseDefinitionV3? Type871 { get; set; }
+        public global::RetellAI.TestCaseDefinitionV3InputVariant2? Type871 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TestCaseJobV3Base? Type872 { get; set; }
+        public global::RetellAI.TestCaseDefinitionV3Metadata? Type872 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TestCaseJobV3BaseStatus? Type873 { get; set; }
+        public global::RetellAI.TestCaseDefinitionV3? Type873 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConversationTestCaseJobV3Base? Type874 { get; set; }
+        public global::RetellAI.TestCaseJobV3Base? Type874 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConversationTestCaseJobV3BaseVariant2? Type875 { get; set; }
+        public global::RetellAI.TestCaseJobV3BaseStatus? Type875 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConversationTestCaseJobV3BaseVariant2EndReason? Type876 { get; set; }
+        public global::RetellAI.ConversationTestCaseJobV3Base? Type876 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.ConversationTestCaseJobV3BaseVariant2EvalCriteriaResult>? Type877 { get; set; }
+        public global::RetellAI.ConversationTestCaseJobV3BaseVariant2? Type877 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConversationTestCaseJobV3BaseVariant2EvalCriteriaResult? Type878 { get; set; }
+        public global::RetellAI.ConversationTestCaseJobV3BaseVariant2EndReason? Type878 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConversationTestCaseJobV3BaseVariant2EvalCriteriaResultStatus? Type879 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.ConversationTestCaseJobV3BaseVariant2EvalCriteriaResult>? Type879 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TextTestCaseJobV3? Type880 { get; set; }
+        public global::RetellAI.ConversationTestCaseJobV3BaseVariant2EvalCriteriaResult? Type880 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TextTestCaseJobV3Variant2? Type881 { get; set; }
+        public global::RetellAI.ConversationTestCaseJobV3BaseVariant2EvalCriteriaResultStatus? Type881 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TextTestCaseJobV3Variant2Type? Type882 { get; set; }
+        public global::RetellAI.TextTestCaseJobV3? Type882 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AudioTestCaseJobV3? Type883 { get; set; }
+        public global::RetellAI.TextTestCaseJobV3Variant2? Type883 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AudioTestCaseJobV3Variant2? Type884 { get; set; }
+        public global::RetellAI.TextTestCaseJobV3Variant2Type? Type884 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AudioTestCaseJobV3Variant2Type? Type885 { get; set; }
+        public global::RetellAI.AudioTestCaseJobV3? Type885 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AsrTestCaseJobV3? Type886 { get; set; }
+        public global::RetellAI.AudioTestCaseJobV3Variant2? Type886 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AsrTestCaseJobV3Variant2? Type887 { get; set; }
+        public global::RetellAI.AudioTestCaseJobV3Variant2Type? Type887 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AsrTestCaseJobV3Variant2Type? Type888 { get; set; }
+        public global::RetellAI.AsrTestCaseJobV3? Type888 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TestCaseJobV3? Type889 { get; set; }
+        public global::RetellAI.AsrTestCaseJobV3Variant2? Type889 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TestCaseBatchJobV3? Type890 { get; set; }
+        public global::RetellAI.AsrTestCaseJobV3Variant2Type? Type890 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.TestCaseBatchJobV3TestCase>? Type891 { get; set; }
+        public global::RetellAI.TestCaseJobV3? Type891 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TestCaseBatchJobV3TestCase? Type892 { get; set; }
+        public global::RetellAI.TestCaseBatchJobV3? Type892 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TestCaseBatchJobV3Status? Type893 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.TestCaseBatchJobV3TestCase>? Type893 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TestCaseBatchJobV3AiSummary? Type894 { get; set; }
+        public global::RetellAI.TestCaseBatchJobV3TestCase? Type894 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.TestCaseBatchJobV3AiSummaryFailureCase>? Type895 { get; set; }
+        public global::RetellAI.TestCaseBatchJobV3Status? Type895 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TestCaseBatchJobV3AiSummaryFailureCase? Type896 { get; set; }
+        public global::RetellAI.TestCaseBatchJobV3AiSummary? Type896 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.UtteranceToolCallAccuracy>? Type897 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.TestCaseBatchJobV3AiSummaryFailureCase>? Type897 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UtteranceToolCallAccuracy? Type898 { get; set; }
+        public global::RetellAI.TestCaseBatchJobV3AiSummaryFailureCase? Type898 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ToolCallInvocationMessageBaseRole? Type899 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.UtteranceToolCallAccuracy>? Type899 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ToolCallInvocationUtterance? Type900 { get; set; }
+        public global::RetellAI.UtteranceToolCallAccuracy? Type900 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ToolCallInvocationUtteranceRole? Type901 { get; set; }
+        public global::RetellAI.ToolCallInvocationMessageBaseRole? Type901 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ToolCallInvocationUtteranceMetadata? Type902 { get; set; }
+        public global::RetellAI.ToolCallInvocationUtterance? Type902 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.BackupModelUsed? Type903 { get; set; }
+        public global::RetellAI.ToolCallInvocationUtteranceRole? Type903 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ToolCallResultMessageBaseRole? Type904 { get; set; }
+        public global::RetellAI.ToolCallInvocationUtteranceMetadata? Type904 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ToolCallResultUtterance? Type905 { get; set; }
+        public global::RetellAI.BackupModelUsed? Type905 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ToolCallResultUtteranceRole? Type906 { get; set; }
+        public global::RetellAI.ToolCallResultMessageBaseRole? Type906 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ToolParameterType? Type907 { get; set; }
+        public global::RetellAI.ToolCallResultUtterance? Type907 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.EscalateChatTool? Type908 { get; set; }
+        public global::RetellAI.ToolCallResultUtteranceRole? Type908 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TransferCallTool? Type909 { get; set; }
+        public global::RetellAI.ToolParameterType? Type909 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.EscalationDestination? Type910 { get; set; }
+        public global::RetellAI.EscalateChatTool? Type910 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.EscalationDestinationType? Type911 { get; set; }
+        public global::RetellAI.TransferCallTool? Type911 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.EscalationDestinationDestination? Type912 { get; set; }
+        public global::RetellAI.EscalationDestination? Type912 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.EscalationDestinationDestinationMethod? Type913 { get; set; }
+        public global::RetellAI.EscalationDestinationType? Type913 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.EscalateChatToolType? Type914 { get; set; }
+        public global::RetellAI.EscalationDestinationDestination? Type914 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.EscalationFailedEdge? Type915 { get; set; }
+        public global::RetellAI.EscalationDestinationDestinationMethod? Type915 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.EscalationFailedEdgeVariant2? Type916 { get; set; }
+        public global::RetellAI.EscalateChatToolType? Type916 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.EscalationFailedEdgeVariant2TransitionCondition? Type917 { get; set; }
+        public global::RetellAI.EscalationFailedEdge? Type917 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.EscalationFailedEdgeVariant2TransitionConditionType? Type918 { get; set; }
+        public global::RetellAI.EscalationFailedEdgeVariant2? Type918 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.EscalationFailedEdgeVariant2TransitionConditionPrompt? Type919 { get; set; }
+        public global::RetellAI.EscalationFailedEdgeVariant2TransitionCondition? Type919 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.EscalateChatNodeVariant2? Type920 { get; set; }
+        public global::RetellAI.EscalationFailedEdgeVariant2TransitionConditionType? Type920 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.EscalateChatNodeVariant2Type? Type921 { get; set; }
+        public global::RetellAI.EscalationFailedEdgeVariant2TransitionConditionPrompt? Type921 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TransferCallNodeVariant2? Type922 { get; set; }
+        public global::RetellAI.EscalateChatNodeVariant2? Type922 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TransferCallNodeVariant2Type? Type923 { get; set; }
+        public global::RetellAI.EscalateChatNodeVariant2Type? Type923 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TransferDestination? Type924 { get; set; }
+        public global::RetellAI.TransferCallNodeVariant2? Type924 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TransferOption? Type925 { get; set; }
+        public global::RetellAI.TransferCallNodeVariant2Type? Type925 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TransferCallToolType? Type926 { get; set; }
+        public global::RetellAI.TransferDestination? Type926 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TransferCallToolExecutionMessageType? Type927 { get; set; }
+        public global::RetellAI.TransferOption? Type927 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TransferDestinationInferred? Type928 { get; set; }
+        public global::RetellAI.TransferCallToolType? Type928 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TransferDestinationInferredType? Type929 { get; set; }
+        public global::RetellAI.TransferCallToolExecutionMessageType? Type929 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TransferDestinationPredefined? Type930 { get; set; }
+        public global::RetellAI.TransferDestinationInferred? Type930 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TransferDestinationPredefinedType? Type931 { get; set; }
+        public global::RetellAI.TransferDestinationInferredType? Type931 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TransferFailedEdgeVariant2? Type932 { get; set; }
+        public global::RetellAI.TransferDestinationPredefined? Type932 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TransferFailedEdgeVariant2TransitionCondition? Type933 { get; set; }
+        public global::RetellAI.TransferDestinationPredefinedType? Type933 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TransferFailedEdgeVariant2TransitionConditionType? Type934 { get; set; }
+        public global::RetellAI.TransferFailedEdgeVariant2? Type934 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TransferFailedEdgeVariant2TransitionConditionPrompt? Type935 { get; set; }
+        public global::RetellAI.TransferFailedEdgeVariant2TransitionCondition? Type935 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TransferOptionAgenticWarmTransfer? Type936 { get; set; }
+        public global::RetellAI.TransferFailedEdgeVariant2TransitionConditionType? Type936 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TransferOptionAgenticWarmTransferType? Type937 { get; set; }
+        public global::RetellAI.TransferFailedEdgeVariant2TransitionConditionPrompt? Type937 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TransferOptionAgenticWarmTransferOnHoldMusic? Type938 { get; set; }
+        public global::RetellAI.TransferOptionAgenticWarmTransfer? Type938 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.OneOf<global::RetellAI.WarmTransferPrompt, global::RetellAI.WarmTransferStaticMessage>? Type939 { get; set; }
+        public global::RetellAI.TransferOptionAgenticWarmTransferType? Type939 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.WarmTransferPrompt? Type940 { get; set; }
+        public global::RetellAI.TransferOptionAgenticWarmTransferOnHoldMusic? Type940 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.WarmTransferStaticMessage? Type941 { get; set; }
+        public global::RetellAI.OneOf<global::RetellAI.WarmTransferPrompt, global::RetellAI.WarmTransferStaticMessage>? Type941 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TransferOptionAgenticWarmTransferAgenticTransferConfig? Type942 { get; set; }
+        public global::RetellAI.WarmTransferPrompt? Type942 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TransferOptionAgenticWarmTransferAgenticTransferConfigTransferAgent? Type943 { get; set; }
+        public global::RetellAI.WarmTransferStaticMessage? Type943 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TransferOptionAgenticWarmTransferAgenticTransferConfigActionOnTimeout? Type944 { get; set; }
+        public global::RetellAI.TransferOptionAgenticWarmTransferAgenticTransferConfig? Type944 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TransferOptionColdTransfer? Type945 { get; set; }
+        public global::RetellAI.TransferOptionAgenticWarmTransferAgenticTransferConfigTransferAgent? Type945 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TransferOptionColdTransferType? Type946 { get; set; }
+        public global::RetellAI.TransferOptionAgenticWarmTransferAgenticTransferConfigActionOnTimeout? Type946 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TransferOptionColdTransferColdTransferMode? Type947 { get; set; }
+        public global::RetellAI.TransferOptionColdTransfer? Type947 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TransferOptionColdTransferOnHoldMusic? Type948 { get; set; }
+        public global::RetellAI.TransferOptionColdTransferType? Type948 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TransferOptionWarmTransfer? Type949 { get; set; }
+        public global::RetellAI.TransferOptionColdTransferColdTransferMode? Type949 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TransferOptionWarmTransferType? Type950 { get; set; }
+        public global::RetellAI.TransferOptionColdTransferOnHoldMusic? Type950 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TransferOptionWarmTransferOnHoldMusic? Type951 { get; set; }
+        public global::RetellAI.TransferOptionWarmTransfer? Type951 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SpendBudgetCustomAlertRequest? Type952 { get; set; }
+        public global::RetellAI.TransferOptionWarmTransferType? Type952 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UpdateSpendBudgetRequest? Type953 { get; set; }
+        public global::RetellAI.TransferOptionWarmTransferOnHoldMusic? Type953 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UpdateSpendBudgetRequestVariant1? Type954 { get; set; }
+        public global::RetellAI.SpendBudgetCustomAlertRequest? Type954 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UpdateSpendBudgetRequestVariant2? Type955 { get; set; }
+        public global::RetellAI.UpdateSpendBudgetRequest? Type955 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.SpendBudgetCustomAlertRequest>? Type956 { get; set; }
+        public global::RetellAI.UpdateSpendBudgetRequestVariant1? Type956 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UserFormRequest? Type957 { get; set; }
+        public global::RetellAI.UpdateSpendBudgetRequestVariant2? Type957 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UtteranceHallucinationHallucinationType? Type958 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.SpendBudgetCustomAlertRequest>? Type958 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.NaturalnessIssue>? Type959 { get; set; }
+        public global::RetellAI.UserFormRequest? Type959 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UtteranceOrToolCall? Type960 { get; set; }
+        public global::RetellAI.UtteranceHallucinationHallucinationType? Type960 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.Utterance? Type961 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.NaturalnessIssue>? Type961 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.BackupModelUsedReason? Type962 { get; set; }
+        public global::RetellAI.UtteranceOrToolCall? Type962 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TextUtteranceRole? Type963 { get; set; }
+        public global::RetellAI.Utterance? Type963 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UtteranceVariant2? Type964 { get; set; }
+        public global::RetellAI.BackupModelUsedReason? Type964 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UtteranceVariant2Metadata? Type965 { get; set; }
+        public global::RetellAI.TextUtteranceRole? Type965 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.UtteranceVariant2Word>? Type966 { get; set; }
+        public global::RetellAI.UtteranceVariant2? Type966 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UtteranceVariant2Word? Type967 { get; set; }
+        public global::RetellAI.UtteranceVariant2Metadata? Type967 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.V2CallBase? Type968 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.UtteranceVariant2Word>? Type968 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.V2CallBaseCallStatus? Type969 { get; set; }
+        public global::RetellAI.UtteranceVariant2Word? Type969 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.V2CallBaseDataStorageSetting? Type970 { get; set; }
+        public global::RetellAI.V2CallBase? Type970 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.Utterance>? Type971 { get; set; }
+        public global::RetellAI.V2CallBaseCallStatus? Type971 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.UtteranceOrToolCall>? Type972 { get; set; }
+        public global::RetellAI.V2CallBaseDataStorageSetting? Type972 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.V2CallBaseLatency? Type973 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.Utterance>? Type973 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.V2CallBaseCallCost? Type974 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.UtteranceOrToolCall>? Type974 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.V2CallBaseLlmTokenUsage? Type975 { get; set; }
+        public global::RetellAI.V2CallBaseLatency? Type975 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.V2CallResponse? Type976 { get; set; }
+        public global::RetellAI.V2CallBaseCallCost? Type976 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.V2WebCallResponse? Type977 { get; set; }
+        public global::RetellAI.V2CallBaseLlmTokenUsage? Type977 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.V2PhoneCallResponse? Type978 { get; set; }
+        public global::RetellAI.V2CallResponse? Type978 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CallTransport? Type979 { get; set; }
+        public global::RetellAI.V2WebCallResponse? Type979 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.IceServer? Type980 { get; set; }
+        public global::RetellAI.V2PhoneCallResponse? Type980 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.OneOf<string, global::System.Collections.Generic.IList<string>>? Type981 { get; set; }
+        public global::RetellAI.CallTransport? Type981 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListenLiveCallResponse? Type982 { get; set; }
+        public global::RetellAI.IceServer? Type982 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListenLiveCallResponseTransport? Type983 { get; set; }
+        public global::RetellAI.OneOf<string, global::System.Collections.Generic.IList<string>>? Type983 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.IceServer>? Type984 { get; set; }
+        public global::RetellAI.ListenLiveCallResponse? Type984 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.V3CallResponse? Type985 { get; set; }
+        public global::RetellAI.ListenLiveCallResponseTransport? Type985 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.V3WebCallResponse? Type986 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.IceServer>? Type986 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.V3PhoneCallResponse? Type987 { get; set; }
+        public global::RetellAI.V3CallResponse? Type987 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.V3CreateWebCallResponse? Type988 { get; set; }
+        public global::RetellAI.V3WebCallResponse? Type988 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.V3CreateWebCallResponseTransport? Type989 { get; set; }
+        public global::RetellAI.V3PhoneCallResponse? Type989 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.V3CallBase? Type990 { get; set; }
+        public global::RetellAI.V3CreateWebCallResponse? Type990 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.V3CallBaseCallStatus? Type991 { get; set; }
+        public global::RetellAI.V3CreateWebCallResponseTransport? Type991 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.V3CallBaseDataStorageSetting? Type992 { get; set; }
+        public global::RetellAI.V3CallBase? Type992 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.V3CallBaseLatency? Type993 { get; set; }
+        public global::RetellAI.V3CallBaseCallStatus? Type993 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.V3CallBaseCallCost? Type994 { get; set; }
+        public global::RetellAI.V3CallBaseDataStorageSetting? Type994 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.V3CallBaseLlmTokenUsage? Type995 { get; set; }
+        public global::RetellAI.V3CallBaseLatency? Type995 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.V3PhoneCallResponseVariant1? Type996 { get; set; }
+        public global::RetellAI.V3CallBaseCallCost? Type996 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.V3PhoneCallResponseVariant1CallType? Type997 { get; set; }
+        public global::RetellAI.V3CallBaseLlmTokenUsage? Type997 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.V3PhoneCallResponseVariant1Direction? Type998 { get; set; }
+        public global::RetellAI.V3PhoneCallResponseVariant1? Type998 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.V3PhoneCallResponseVariant1TelephonyIdentifier? Type999 { get; set; }
+        public global::RetellAI.V3PhoneCallResponseVariant1CallType? Type999 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.V3WebCallResponseVariant1? Type1000 { get; set; }
+        public global::RetellAI.V3PhoneCallResponseVariant1Direction? Type1000 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.V3WebCallResponseVariant1CallType? Type1001 { get; set; }
+        public global::RetellAI.V3PhoneCallResponseVariant1TelephonyIdentifier? Type1001 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.V3ListCallsRequest? Type1002 { get; set; }
+        public global::RetellAI.V3WebCallResponseVariant1? Type1002 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.V3ListCallsRequestSortOrder? Type1003 { get; set; }
+        public global::RetellAI.V3WebCallResponseVariant1CallType? Type1003 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.V2PhoneCallResponseVariant1? Type1004 { get; set; }
+        public global::RetellAI.V3ListCallsRequest? Type1004 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.V2PhoneCallResponseVariant1CallType? Type1005 { get; set; }
+        public global::RetellAI.V3ListCallsRequestSortOrder? Type1005 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.V2PhoneCallResponseVariant1Direction? Type1006 { get; set; }
+        public global::RetellAI.V2PhoneCallResponseVariant1? Type1006 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.V2PhoneCallResponseVariant1TelephonyIdentifier? Type1007 { get; set; }
+        public global::RetellAI.V2PhoneCallResponseVariant1CallType? Type1007 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.V2WebCallResponseVariant1? Type1008 { get; set; }
+        public global::RetellAI.V2PhoneCallResponseVariant1Direction? Type1008 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.V2WebCallResponseVariant1CallType? Type1009 { get; set; }
+        public global::RetellAI.V2PhoneCallResponseVariant1TelephonyIdentifier? Type1009 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.VoiceResponse? Type1010 { get; set; }
+        public global::RetellAI.V2WebCallResponseVariant1? Type1010 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.VoiceResponseProvider? Type1011 { get; set; }
+        public global::RetellAI.V2WebCallResponseVariant1CallType? Type1011 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.VoiceResponseGender? Type1012 { get; set; }
+        public global::RetellAI.VoiceResponse? Type1012 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.VoicemailActionBridgeTransfer? Type1013 { get; set; }
+        public global::RetellAI.VoiceResponseProvider? Type1013 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.VoicemailActionBridgeTransferType? Type1014 { get; set; }
+        public global::RetellAI.VoiceResponseGender? Type1014 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.VoicemailActionHangup? Type1015 { get; set; }
+        public global::RetellAI.VoicemailActionBridgeTransfer? Type1015 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.VoicemailActionHangupType? Type1016 { get; set; }
+        public global::RetellAI.VoicemailActionBridgeTransferType? Type1016 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.VoicemailActionPrompt? Type1017 { get; set; }
+        public global::RetellAI.VoicemailActionHangup? Type1017 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.VoicemailActionPromptType? Type1018 { get; set; }
+        public global::RetellAI.VoicemailActionHangupType? Type1018 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.VoicemailActionStaticText? Type1019 { get; set; }
+        public global::RetellAI.VoicemailActionPrompt? Type1019 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.VoicemailActionStaticTextType? Type1020 { get; set; }
+        public global::RetellAI.VoicemailActionPromptType? Type1020 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.IvrActionHangup? Type1021 { get; set; }
+        public global::RetellAI.VoicemailActionStaticText? Type1021 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.IvrActionHangupType? Type1022 { get; set; }
+        public global::RetellAI.VoicemailActionStaticTextType? Type1022 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.IvrAction? Type1023 { get; set; }
+        public global::RetellAI.IvrActionHangup? Type1023 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.WarmTransferPromptType? Type1024 { get; set; }
+        public global::RetellAI.IvrActionHangupType? Type1024 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.WarmTransferStaticMessageType? Type1025 { get; set; }
+        public global::RetellAI.IvrAction? Type1025 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConductorOverageConfigVariant1? Type1026 { get; set; }
+        public global::RetellAI.WarmTransferPromptType? Type1026 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConductorOverageConfigVariant1Mode? Type1027 { get; set; }
+        public global::RetellAI.WarmTransferStaticMessageType? Type1027 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConductorOverageConfigVariant2? Type1028 { get; set; }
+        public global::RetellAI.ConductorOverageConfigVariant1? Type1028 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConductorOverageConfigVariant2Mode? Type1029 { get; set; }
+        public global::RetellAI.ConductorOverageConfigVariant1Mode? Type1029 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConductorOverageConfigVariant3? Type1030 { get; set; }
+        public global::RetellAI.ConductorOverageConfigVariant2? Type1030 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConductorOverageConfigVariant3Mode? Type1031 { get; set; }
+        public global::RetellAI.ConductorOverageConfigVariant2Mode? Type1031 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConductorFormTag? Type1032 { get; set; }
+        public global::RetellAI.ConductorOverageConfigVariant3? Type1032 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConductorFormOption? Type1033 { get; set; }
+        public global::RetellAI.ConductorOverageConfigVariant3Mode? Type1033 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConductorFormItemBase? Type1034 { get; set; }
+        public global::RetellAI.ConductorFormTag? Type1034 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConductorFormFieldBase? Type1035 { get; set; }
+        public global::RetellAI.ConductorFormOption? Type1035 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConductorFormFieldBaseVariant2? Type1036 { get; set; }
+        public global::RetellAI.ConductorFormItemBase? Type1036 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConductorFormTextBlock? Type1037 { get; set; }
+        public global::RetellAI.ConductorFormFieldBase? Type1037 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConductorFormTextBlockVariant2? Type1038 { get; set; }
+        public global::RetellAI.ConductorFormFieldBaseVariant2? Type1038 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConductorFormTextBlockVariant2Kind? Type1039 { get; set; }
+        public global::RetellAI.ConductorFormTextBlock? Type1039 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConductorFormChoiceField? Type1040 { get; set; }
+        public global::RetellAI.ConductorFormTextBlockVariant2? Type1040 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConductorFormChoiceFieldVariant2? Type1041 { get; set; }
+        public global::RetellAI.ConductorFormTextBlockVariant2Kind? Type1041 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConductorFormChoiceFieldVariant2Kind? Type1042 { get; set; }
+        public global::RetellAI.ConductorFormChoiceField? Type1042 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.ConductorFormOption>? Type1043 { get; set; }
+        public global::RetellAI.ConductorFormChoiceFieldVariant2? Type1043 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConductorFormChoiceFieldVariant2DefaultValue? Type1044 { get; set; }
+        public global::RetellAI.ConductorFormChoiceFieldVariant2Kind? Type1044 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConductorFormSelectField? Type1045 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.ConductorFormOption>? Type1045 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConductorFormSelectFieldVariant2? Type1046 { get; set; }
+        public global::RetellAI.ConductorFormChoiceFieldVariant2DefaultValue? Type1046 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConductorFormSelectFieldVariant2Kind? Type1047 { get; set; }
+        public global::RetellAI.ConductorFormSelectField? Type1047 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConductorFormTextField? Type1048 { get; set; }
+        public global::RetellAI.ConductorFormSelectFieldVariant2? Type1048 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConductorFormTextFieldVariant2? Type1049 { get; set; }
+        public global::RetellAI.ConductorFormSelectFieldVariant2Kind? Type1049 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConductorFormTextFieldVariant2Kind? Type1050 { get; set; }
+        public global::RetellAI.ConductorFormTextField? Type1050 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConductorFormTextFieldVariant2Format? Type1051 { get; set; }
+        public global::RetellAI.ConductorFormTextFieldVariant2? Type1051 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConductorFormTextareaField? Type1052 { get; set; }
+        public global::RetellAI.ConductorFormTextFieldVariant2Kind? Type1052 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConductorFormTextareaFieldVariant2? Type1053 { get; set; }
+        public global::RetellAI.ConductorFormTextFieldVariant2Format? Type1053 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConductorFormTextareaFieldVariant2Kind? Type1054 { get; set; }
+        public global::RetellAI.ConductorFormTextareaField? Type1054 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConductorFormNumberField? Type1055 { get; set; }
+        public global::RetellAI.ConductorFormTextareaFieldVariant2? Type1055 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConductorFormNumberFieldVariant2? Type1056 { get; set; }
+        public global::RetellAI.ConductorFormTextareaFieldVariant2Kind? Type1056 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConductorFormNumberFieldVariant2Kind? Type1057 { get; set; }
+        public global::RetellAI.ConductorFormNumberField? Type1057 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConductorFormSwitchField? Type1058 { get; set; }
+        public global::RetellAI.ConductorFormNumberFieldVariant2? Type1058 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConductorFormSwitchFieldVariant2? Type1059 { get; set; }
+        public global::RetellAI.ConductorFormNumberFieldVariant2Kind? Type1059 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConductorFormSwitchFieldVariant2Kind? Type1060 { get; set; }
+        public global::RetellAI.ConductorFormSwitchField? Type1060 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConductorFormTimeField? Type1061 { get; set; }
+        public global::RetellAI.ConductorFormSwitchFieldVariant2? Type1061 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConductorFormTimeFieldVariant2? Type1062 { get; set; }
+        public global::RetellAI.ConductorFormSwitchFieldVariant2Kind? Type1062 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConductorFormTimeFieldVariant2Kind? Type1063 { get; set; }
+        public global::RetellAI.ConductorFormTimeField? Type1063 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConductorFormTimeValue? Type1064 { get; set; }
+        public global::RetellAI.ConductorFormTimeFieldVariant2? Type1064 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConductorFormDateRangeField? Type1065 { get; set; }
+        public global::RetellAI.ConductorFormTimeFieldVariant2Kind? Type1065 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConductorFormDateRangeFieldVariant2? Type1066 { get; set; }
+        public global::RetellAI.ConductorFormTimeValue? Type1066 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConductorFormDateRangeFieldVariant2Kind? Type1067 { get; set; }
+        public global::RetellAI.ConductorFormDateRangeField? Type1067 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConductorFormDateRangeValue? Type1068 { get; set; }
+        public global::RetellAI.ConductorFormDateRangeFieldVariant2? Type1068 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConductorFormFileField? Type1069 { get; set; }
+        public global::RetellAI.ConductorFormDateRangeFieldVariant2Kind? Type1069 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConductorFormFileFieldVariant2? Type1070 { get; set; }
+        public global::RetellAI.ConductorFormDateRangeValue? Type1070 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConductorFormFileFieldVariant2Kind? Type1071 { get; set; }
+        public global::RetellAI.ConductorFormFileField? Type1071 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.ConductorFormFileFieldVariant2AcceptItem>? Type1072 { get; set; }
+        public global::RetellAI.ConductorFormFileFieldVariant2? Type1072 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConductorFormFileFieldVariant2AcceptItem? Type1073 { get; set; }
+        public global::RetellAI.ConductorFormFileFieldVariant2Kind? Type1073 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConductorFormField? Type1074 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.ConductorFormFileFieldVariant2AcceptItem>? Type1074 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConductorFormItem? Type1075 { get; set; }
+        public global::RetellAI.ConductorFormFileFieldVariant2AcceptItem? Type1075 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConductorFormStep? Type1076 { get; set; }
+        public global::RetellAI.ConductorFormField? Type1076 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::System.Collections.Generic.IList<global::RetellAI.ConductorFormItem>>? Type1077 { get; set; }
+        public global::RetellAI.ConductorFormItem? Type1077 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.ConductorFormItem>? Type1078 { get; set; }
+        public global::RetellAI.ConductorFormStep? Type1078 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ConductorForm? Type1079 { get; set; }
+        public global::System.Collections.Generic.IList<global::System.Collections.Generic.IList<global::RetellAI.ConductorFormItem>>? Type1079 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.ConductorFormStep>? Type1080 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.ConductorFormItem>? Type1080 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.HillclimbingRunSettings? Type1081 { get; set; }
+        public global::RetellAI.ConductorForm? Type1081 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.HillclimbingPlanGroup? Type1082 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.ConductorFormStep>? Type1082 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.HillclimbingPlanGroupCategory? Type1083 { get; set; }
+        public global::RetellAI.HillclimbingRunSettings? Type1083 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<int>? Type1084 { get; set; }
+        public global::RetellAI.HillclimbingPlanGroup? Type1084 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ContactTag? Type1085 { get; set; }
+        public global::RetellAI.HillclimbingPlanGroupCategory? Type1085 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.Contact? Type1086 { get; set; }
+        public global::System.Collections.Generic.IList<int>? Type1086 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.ContactTag>? Type1087 { get; set; }
+        public global::RetellAI.ContactTag? Type1087 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ContactListResponse? Type1088 { get; set; }
+        public global::RetellAI.Contact? Type1088 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ContactListResponseVariant2? Type1089 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.ContactTag>? Type1089 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.Contact>? Type1090 { get; set; }
+        public global::RetellAI.ContactListResponse? Type1090 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ContactConversation? Type1091 { get; set; }
+        public global::RetellAI.ContactListResponseVariant2? Type1091 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ContactCall? Type1092 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.Contact>? Type1092 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ContactChat? Type1093 { get; set; }
+        public global::RetellAI.ContactConversation? Type1093 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ContactCallType? Type1094 { get; set; }
+        public global::RetellAI.ContactCall? Type1094 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ContactCallDirection? Type1095 { get; set; }
+        public global::RetellAI.ContactChat? Type1095 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ContactCallSentiment? Type1096 { get; set; }
+        public global::RetellAI.ContactCallType? Type1096 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ContactChatType? Type1097 { get; set; }
+        public global::RetellAI.ContactCallDirection? Type1097 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ContactChatDirection? Type1098 { get; set; }
+        public global::RetellAI.ContactCallSentiment? Type1098 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ContactChatSentiment? Type1099 { get; set; }
+        public global::RetellAI.ContactChatType? Type1099 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ContactConversationListResponse? Type1100 { get; set; }
+        public global::RetellAI.ContactChatDirection? Type1100 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ContactConversationListResponseVariant2? Type1101 { get; set; }
+        public global::RetellAI.ContactChatSentiment? Type1101 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.ContactConversation>? Type1102 { get; set; }
+        public global::RetellAI.ContactConversationListResponse? Type1102 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AppType? Type1103 { get; set; }
+        public global::RetellAI.ContactConversationListResponseVariant2? Type1103 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AppConnectionStatus? Type1104 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.ContactConversation>? Type1104 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.OAuthConfigRequest? Type1105 { get; set; }
+        public global::RetellAI.AppType? Type1105 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.OAuthConfigRequestType? Type1106 { get; set; }
+        public global::RetellAI.AppConnectionStatus? Type1106 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ApiKeyAuthConfigRequest? Type1107 { get; set; }
+        public global::RetellAI.OAuthConfigRequest? Type1107 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ApiKeyAuthConfigRequestType? Type1108 { get; set; }
+        public global::RetellAI.OAuthConfigRequestType? Type1108 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.BasicAuthConfigRequest? Type1109 { get; set; }
+        public global::RetellAI.ApiKeyAuthConfigRequest? Type1109 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.BasicAuthConfigRequestType? Type1110 { get; set; }
+        public global::RetellAI.ApiKeyAuthConfigRequestType? Type1110 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AuthConfigRequest? Type1111 { get; set; }
+        public global::RetellAI.BasicAuthConfigRequest? Type1111 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.OAuthConfigResponse? Type1112 { get; set; }
+        public global::RetellAI.BasicAuthConfigRequestType? Type1112 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.OAuthConfigResponseType? Type1113 { get; set; }
+        public global::RetellAI.AuthConfigRequest? Type1113 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ApiKeyAuthConfigResponse? Type1114 { get; set; }
+        public global::RetellAI.OAuthConfigResponse? Type1114 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ApiKeyAuthConfigResponseType? Type1115 { get; set; }
+        public global::RetellAI.OAuthConfigResponseType? Type1115 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AccessTokenAuthConfigResponse? Type1116 { get; set; }
+        public global::RetellAI.ApiKeyAuthConfigResponse? Type1116 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AccessTokenAuthConfigResponseType? Type1117 { get; set; }
+        public global::RetellAI.ApiKeyAuthConfigResponseType? Type1117 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.BasicAuthConfigResponse? Type1118 { get; set; }
+        public global::RetellAI.AccessTokenAuthConfigResponse? Type1118 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.BasicAuthConfigResponseType? Type1119 { get; set; }
+        public global::RetellAI.AccessTokenAuthConfigResponseType? Type1119 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.RefreshTokenAuthConfigResponse? Type1120 { get; set; }
+        public global::RetellAI.BasicAuthConfigResponse? Type1120 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.RefreshTokenAuthConfigResponseType? Type1121 { get; set; }
+        public global::RetellAI.BasicAuthConfigResponseType? Type1121 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AppAuthConfigResponse? Type1122 { get; set; }
+        public global::RetellAI.RefreshTokenAuthConfigResponse? Type1122 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CRMSyncMapping? Type1123 { get; set; }
+        public global::RetellAI.RefreshTokenAuthConfigResponseType? Type1123 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AppCRMConfig? Type1124 { get; set; }
+        public global::RetellAI.AppAuthConfigResponse? Type1124 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.CRMSyncMapping>? Type1125 { get; set; }
+        public global::RetellAI.CRMSyncMapping? Type1125 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AppResponse? Type1126 { get; set; }
+        public global::RetellAI.AppCRMConfig? Type1126 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AppResponseTenantType? Type1127 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.CRMSyncMapping>? Type1127 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AppUsageResponse? Type1128 { get; set; }
+        public global::RetellAI.AppResponse? Type1128 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AgentAppUsage? Type1129 { get; set; }
+        public global::RetellAI.AppResponseTenantType? Type1129 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.KnowledgeBaseAppUsage? Type1130 { get; set; }
+        public global::RetellAI.AppUsageResponse? Type1130 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AlertRuleAppUsage? Type1131 { get; set; }
+        public global::RetellAI.AgentAppUsage? Type1131 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AgentAppUsageType? Type1132 { get; set; }
+        public global::RetellAI.KnowledgeBaseAppUsage? Type1132 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.KnowledgeBaseAppUsageType? Type1133 { get; set; }
+        public global::RetellAI.AlertRuleAppUsage? Type1133 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AlertRuleAppUsageType? Type1134 { get; set; }
+        public global::RetellAI.AgentAppUsageType? Type1134 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AppToolTemplate? Type1135 { get; set; }
+        public global::RetellAI.KnowledgeBaseAppUsageType? Type1135 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AppTemplate? Type1136 { get; set; }
+        public global::RetellAI.AlertRuleAppUsageType? Type1136 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.AppToolTemplate>? Type1137 { get; set; }
+        public global::RetellAI.AppToolTemplate? Type1137 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CRMCustomFieldSchema? Type1138 { get; set; }
+        public global::RetellAI.AppTemplate? Type1138 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CRMCustomFieldSchemaType? Type1139 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.AppToolTemplate>? Type1139 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CRMAnalysisDataMapping? Type1140 { get; set; }
+        public global::RetellAI.CRMCustomFieldSchema? Type1140 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CRMAnalysisDataMappingUpdateMode? Type1141 { get; set; }
+        public global::RetellAI.CRMCustomFieldSchemaType? Type1141 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CRMConfig? Type1142 { get; set; }
+        public global::RetellAI.CRMAnalysisDataMapping? Type1142 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.CRMCustomFieldSchema>? Type1143 { get; set; }
+        public global::RetellAI.CRMAnalysisDataMappingUpdateMode? Type1143 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.CRMAnalysisDataMapping>? Type1144 { get; set; }
+        public global::RetellAI.CRMConfig? Type1144 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.JobStatus? Type1145 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.CRMCustomFieldSchema>? Type1145 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.JobStatusStatus? Type1146 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.CRMAnalysisDataMapping>? Type1146 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.JobStatusTriggeredBy? Type1147 { get; set; }
+        public global::RetellAI.JobStatus? Type1147 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartGroupType? Type1148 { get; set; }
+        public global::RetellAI.JobStatusStatus? Type1148 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.DashboardSource? Type1149 { get; set; }
+        public global::RetellAI.JobStatusTriggeredBy? Type1149 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartGroupItem? Type1150 { get; set; }
+        public global::RetellAI.ChartGroupType? Type1150 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartGroupItemVariant1? Type1151 { get; set; }
+        public global::RetellAI.DashboardSource? Type1151 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartGroupItemVariant1Type? Type1152 { get; set; }
+        public global::RetellAI.ChartGroupItem? Type1152 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartGroupItemVariant2? Type1153 { get; set; }
+        public global::RetellAI.ChartGroupItemVariant1? Type1153 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartGroupItemVariant2Type? Type1154 { get; set; }
+        public global::RetellAI.ChartGroupItemVariant1Type? Type1154 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartShowItem? Type1155 { get; set; }
+        public global::RetellAI.ChartGroupItemVariant2? Type1155 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartShowItemKeywordSource? Type1156 { get; set; }
+        public global::RetellAI.ChartGroupItemVariant2Type? Type1156 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartShowItemKeywordSourceSource? Type1157 { get; set; }
+        public global::RetellAI.ChartShowItem? Type1157 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartShowItemKeywordSourceSourceType? Type1158 { get; set; }
+        public global::RetellAI.ChartShowItemKeywordSource? Type1158 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartShowItemKeywordSourceMeasurement? Type1159 { get; set; }
+        public global::RetellAI.ChartShowItemKeywordSourceSource? Type1159 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartShowItemKeywordSourceMeasurementType? Type1160 { get; set; }
+        public global::RetellAI.ChartShowItemKeywordSourceSourceType? Type1160 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartShowItemNumericSource? Type1161 { get; set; }
+        public global::RetellAI.ChartShowItemKeywordSourceMeasurement? Type1161 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartShowItemNumericSourceSource? Type1162 { get; set; }
+        public global::RetellAI.ChartShowItemKeywordSourceMeasurementType? Type1162 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartShowItemNumericSourceSourceType? Type1163 { get; set; }
+        public global::RetellAI.ChartShowItemNumericSource? Type1163 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartShowItemNumericSourceMeasurement? Type1164 { get; set; }
+        public global::RetellAI.ChartShowItemNumericSourceSource? Type1164 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartShowItemNumericSourceMeasurementType? Type1165 { get; set; }
+        public global::RetellAI.ChartShowItemNumericSourceSourceType? Type1165 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartShowItemCustomFieldSource? Type1166 { get; set; }
+        public global::RetellAI.ChartShowItemNumericSourceMeasurement? Type1166 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartShowItemCustomFieldSourceSource? Type1167 { get; set; }
+        public global::RetellAI.ChartShowItemNumericSourceMeasurementType? Type1167 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartShowItemCustomFieldSourceSourceType? Type1168 { get; set; }
+        public global::RetellAI.ChartShowItemCustomFieldSource? Type1168 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartShowItemCustomFieldSourceSourceCast? Type1169 { get; set; }
+        public global::RetellAI.ChartShowItemCustomFieldSourceSource? Type1169 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartShowItemCustomFieldSourceMeasurement? Type1170 { get; set; }
+        public global::RetellAI.ChartShowItemCustomFieldSourceSourceType? Type1170 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartShowItemCustomFieldSourceMeasurementType? Type1171 { get; set; }
+        public global::RetellAI.ChartShowItemCustomFieldSourceSourceCast? Type1171 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartShowItemConcurrencySource? Type1172 { get; set; }
+        public global::RetellAI.ChartShowItemCustomFieldSourceMeasurement? Type1172 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartShowItemConcurrencySourceSource? Type1173 { get; set; }
+        public global::RetellAI.ChartShowItemCustomFieldSourceMeasurementType? Type1173 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartShowItemConcurrencySourceSourceType? Type1174 { get; set; }
+        public global::RetellAI.ChartShowItemConcurrencySource? Type1174 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartShowItemConcurrencySourceMeasurement? Type1175 { get; set; }
+        public global::RetellAI.ChartShowItemConcurrencySourceSource? Type1175 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartShowItemConcurrencySourceMeasurementType? Type1176 { get; set; }
+        public global::RetellAI.ChartShowItemConcurrencySourceSourceType? Type1176 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartShowItemCustomToolSource? Type1177 { get; set; }
+        public global::RetellAI.ChartShowItemConcurrencySourceMeasurement? Type1177 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartShowItemCustomToolSourceSource? Type1178 { get; set; }
+        public global::RetellAI.ChartShowItemConcurrencySourceMeasurementType? Type1178 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartShowItemCustomToolSourceSourceType? Type1179 { get; set; }
+        public global::RetellAI.ChartShowItemCustomToolSource? Type1179 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartShowItemCustomToolSourceMeasurement? Type1180 { get; set; }
+        public global::RetellAI.ChartShowItemCustomToolSourceSource? Type1180 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartShowItemCustomToolSourceMeasurementType? Type1181 { get; set; }
+        public global::RetellAI.ChartShowItemCustomToolSourceSourceType? Type1181 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartTimeRange? Type1182 { get; set; }
+        public global::RetellAI.ChartShowItemCustomToolSourceMeasurement? Type1182 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartTimeRangeVariant1? Type1183 { get; set; }
+        public global::RetellAI.ChartShowItemCustomToolSourceMeasurementType? Type1183 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartTimeRangeVariant1Type? Type1184 { get; set; }
+        public global::RetellAI.ChartTimeRange? Type1184 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartTimeRangeVariant1Window? Type1185 { get; set; }
+        public global::RetellAI.ChartTimeRangeVariant1? Type1185 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartTimeRangeVariant1WindowUnit? Type1186 { get; set; }
+        public global::RetellAI.ChartTimeRangeVariant1Type? Type1186 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartTimeRangeVariant2? Type1187 { get; set; }
+        public global::RetellAI.ChartTimeRangeVariant1Window? Type1187 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartTimeRangeVariant2Type? Type1188 { get; set; }
+        public global::RetellAI.ChartTimeRangeVariant1WindowUnit? Type1188 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<long>? Type1189 { get; set; }
+        public global::RetellAI.ChartTimeRangeVariant2? Type1189 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartTimeRangeVariant3? Type1190 { get; set; }
+        public global::RetellAI.ChartTimeRangeVariant2Type? Type1190 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartTimeRangeVariant3Type? Type1191 { get; set; }
+        public global::System.Collections.Generic.IList<long>? Type1191 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartTimeRangeVariant3Unit? Type1192 { get; set; }
+        public global::RetellAI.ChartTimeRangeVariant3? Type1192 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartTimeRangeVariant4? Type1193 { get; set; }
+        public global::RetellAI.ChartTimeRangeVariant3Type? Type1193 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartTimeRangeVariant4Type? Type1194 { get; set; }
+        public global::RetellAI.ChartTimeRangeVariant3Unit? Type1194 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartTimeRangeVariant5? Type1195 { get; set; }
+        public global::RetellAI.ChartTimeRangeVariant4? Type1195 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartTimeRangeVariant5Type? Type1196 { get; set; }
+        public global::RetellAI.ChartTimeRangeVariant4Type? Type1196 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartGridSize? Type1197 { get; set; }
+        public global::RetellAI.ChartTimeRangeVariant5? Type1197 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartConfig? Type1198 { get; set; }
+        public global::RetellAI.ChartTimeRangeVariant5Type? Type1198 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartConfigType? Type1199 { get; set; }
+        public global::RetellAI.ChartGridSize? Type1199 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.ChartShowItem>? Type1200 { get; set; }
+        public global::RetellAI.ChartConfig? Type1200 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.ChartGroupItem>? Type1201 { get; set; }
+        public global::RetellAI.ChartConfigType? Type1201 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AnyOf<global::RetellAI.StoredCallFilter?, global::RetellAI.ChatFilter>? Type1202 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.ChartShowItem>? Type1202 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartConfigUnit? Type1203 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.ChartGroupItem>? Type1203 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartDefinition? Type1204 { get; set; }
+        public global::RetellAI.AnyOf<global::RetellAI.StoredCallFilter?, global::RetellAI.ChatFilter>? Type1204 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartConfigWithId? Type1205 { get; set; }
+        public global::RetellAI.ChartConfigUnit? Type1205 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartConfigWithIdVariant2? Type1206 { get; set; }
+        public global::RetellAI.ChartDefinition? Type1206 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartsMap? Type1207 { get; set; }
+        public global::RetellAI.ChartConfigWithId? Type1207 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartUpdate? Type1208 { get; set; }
+        public global::RetellAI.ChartConfigWithIdVariant2? Type1208 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartUpdateVariant2? Type1209 { get; set; }
+        public global::RetellAI.ChartsMap? Type1209 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartUpdateVariant2Size? Type1210 { get; set; }
+        public global::RetellAI.ChartUpdate? Type1210 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ChartUpdatesMap? Type1211 { get; set; }
+        public global::RetellAI.ChartUpdateVariant2? Type1211 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.OneOf<global::RetellAI.ChartUpdate?, object>? Type1212 { get; set; }
+        public global::RetellAI.ChartUpdateVariant2Size? Type1212 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.DashboardUpdateRequest? Type1213 { get; set; }
+        public global::RetellAI.ChartUpdatesMap? Type1213 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AllOf<global::RetellAI.AgentRequest, global::RetellAI.CreateAgentRequest2>? Type1214 { get; set; }
+        public global::RetellAI.OneOf<global::RetellAI.ChartUpdate?, object>? Type1214 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateAgentRequest2? Type1215 { get; set; }
+        public global::RetellAI.DashboardUpdateRequest? Type1215 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateBatchCallRequest? Type1216 { get; set; }
+        public global::RetellAI.AllOf<global::RetellAI.AgentRequest, global::RetellAI.CreateAgentRequest2>? Type1216 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.BatchCallTask>? Type1217 { get; set; }
+        public global::RetellAI.CreateAgentRequest2? Type1217 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateBatchTestRequest? Type1218 { get; set; }
+        public global::RetellAI.CreateBatchCallRequest? Type1218 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateCampaignRequest? Type1219 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.BatchCallTask>? Type1219 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateCampaignRequestCampaignType? Type1220 { get; set; }
+        public global::RetellAI.CreateBatchTestRequest? Type1220 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateCampaignRequestDraftStep? Type1221 { get; set; }
+        public global::RetellAI.CreateCampaignRequest? Type1221 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateCampaignRequestScheduleType? Type1222 { get; set; }
+        public global::RetellAI.CreateCampaignRequestCampaignType? Type1222 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateCampaignRequestVariant2? Type1223 { get; set; }
+        public global::RetellAI.CreateCampaignRequestDraftStep? Type1223 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateCampaignRequestVariant2ScheduleType? Type1224 { get; set; }
+        public global::RetellAI.CreateCampaignRequestScheduleType? Type1224 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateCampaignRequestVariant3? Type1225 { get; set; }
+        public global::RetellAI.CreateCampaignRequestVariant2? Type1225 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateCampaignRequestVariant3ScheduleType? Type1226 { get; set; }
+        public global::RetellAI.CreateCampaignRequestVariant2ScheduleType? Type1226 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.DuplicateCampaignRequest? Type1227 { get; set; }
+        public global::RetellAI.CreateCampaignRequestVariant3? Type1227 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.DuplicateCampaignRequestMode? Type1228 { get; set; }
+        public global::RetellAI.CreateCampaignRequestVariant3ScheduleType? Type1228 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.LaunchCampaignRequest? Type1229 { get; set; }
+        public global::RetellAI.DuplicateCampaignRequest? Type1229 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.LaunchCampaignRequestScheduleType? Type1230 { get; set; }
+        public global::RetellAI.DuplicateCampaignRequestMode? Type1230 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.LaunchCampaignRequestEnum? Type1231 { get; set; }
+        public global::RetellAI.LaunchCampaignRequest? Type1231 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.LaunchCampaignRequestEnumScheduleType? Type1232 { get; set; }
+        public global::RetellAI.LaunchCampaignRequestScheduleType? Type1232 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.LaunchCampaignRequestEnum2? Type1233 { get; set; }
+        public global::RetellAI.LaunchCampaignRequestEnum? Type1233 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.LaunchCampaignRequestEnumScheduleType2? Type1234 { get; set; }
+        public global::RetellAI.LaunchCampaignRequestEnumScheduleType? Type1234 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PurchaseCampaignNumbersRequest? Type1235 { get; set; }
+        public global::RetellAI.LaunchCampaignRequestEnum2? Type1235 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PurchaseCampaignNumbersRequestNumberProvider? Type1236 { get; set; }
+        public global::RetellAI.LaunchCampaignRequestEnumScheduleType2? Type1236 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UploadAndLaunchCampaignRequest? Type1237 { get; set; }
+        public global::RetellAI.PurchaseCampaignNumbersRequest? Type1237 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UploadAndLaunchCampaignRequestCampaign? Type1238 { get; set; }
+        public global::RetellAI.PurchaseCampaignNumbersRequestNumberProvider? Type1238 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UploadAndLaunchCampaignRequestCampaignScheduleType? Type1239 { get; set; }
+        public global::RetellAI.UploadAndLaunchCampaignRequest? Type1239 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UploadAndLaunchCampaignRequestCampaignEnum? Type1240 { get; set; }
+        public global::RetellAI.UploadAndLaunchCampaignRequestCampaign? Type1240 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UploadAndLaunchCampaignRequestCampaignEnumScheduleType? Type1241 { get; set; }
+        public global::RetellAI.UploadAndLaunchCampaignRequestCampaignScheduleType? Type1241 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UploadAndLaunchCampaignRequestCampaignEnum2? Type1242 { get; set; }
+        public global::RetellAI.UploadAndLaunchCampaignRequestCampaignEnum? Type1242 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UploadAndLaunchCampaignRequestCampaignEnumScheduleType2? Type1243 { get; set; }
+        public global::RetellAI.UploadAndLaunchCampaignRequestCampaignEnumScheduleType? Type1243 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListCampaignsRequest? Type1244 { get; set; }
+        public global::RetellAI.UploadAndLaunchCampaignRequestCampaignEnum2? Type1244 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListCampaignsRequestSortOrder? Type1245 { get; set; }
+        public global::RetellAI.UploadAndLaunchCampaignRequestCampaignEnumScheduleType2? Type1245 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UpdateCampaignRequest? Type1246 { get; set; }
+        public global::RetellAI.ListCampaignsRequest? Type1246 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UpdateCampaignRequestDraftStep? Type1247 { get; set; }
+        public global::RetellAI.ListCampaignsRequestSortOrder? Type1247 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AllOf<global::RetellAI.TestCaseDefinitionInput, object>? Type1248 { get; set; }
+        public global::RetellAI.UpdateCampaignRequest? Type1248 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AllOf<global::RetellAI.ChatAgentRequest, object>? Type1249 { get; set; }
+        public global::RetellAI.UpdateCampaignRequestDraftStep? Type1249 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AgentPlaygroundCompletionRequest? Type1250 { get; set; }
+        public global::RetellAI.AllOf<global::RetellAI.TestCaseDefinitionInput, object>? Type1250 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.ChatMessageInput>? Type1251 { get; set; }
+        public global::RetellAI.AllOf<global::RetellAI.ChatAgentRequest, object>? Type1251 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateChatCompletionRequest? Type1252 { get; set; }
+        public global::RetellAI.AgentPlaygroundCompletionRequest? Type1252 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateChatRequest? Type1253 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.ChatMessageInput>? Type1253 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateAssetRequest? Type1254 { get; set; }
+        public global::RetellAI.CreateChatCompletionRequest? Type1254 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreatePhoneNumberRequest? Type1255 { get; set; }
+        public global::RetellAI.CreateChatRequest? Type1255 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreatePhoneNumberRequestNumberProvider? Type1256 { get; set; }
+        public global::RetellAI.CreateAssetRequest? Type1256 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreatePhoneNumberRequestCountryCode? Type1257 { get; set; }
+        public global::RetellAI.CreatePhoneNumberRequest? Type1257 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateSmsChatRequest? Type1258 { get; set; }
+        public global::RetellAI.CreatePhoneNumberRequestNumberProvider? Type1258 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.OneOf<global::RetellAI.RecordChatMessageRequestVariant1, global::RetellAI.RecordChatMessageRequestVariant2>? Type1259 { get; set; }
+        public global::RetellAI.CreatePhoneNumberRequestCountryCode? Type1259 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.RecordChatMessageRequestVariant1? Type1260 { get; set; }
+        public global::RetellAI.CreateSmsChatRequest? Type1260 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.RecordChatMessageRequestVariant1Role? Type1261 { get; set; }
+        public global::RetellAI.OneOf<global::RetellAI.RecordChatMessageRequestVariant1, global::RetellAI.RecordChatMessageRequestVariant2>? Type1261 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.RecordChatMessageRequestVariant2? Type1262 { get; set; }
+        public global::RetellAI.RecordChatMessageRequestVariant1? Type1262 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.RecordChatMessageRequestVariant2Role? Type1263 { get; set; }
+        public global::RetellAI.RecordChatMessageRequestVariant1Role? Type1263 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.RecordChatMessageRequestVariant2Metadata? Type1264 { get; set; }
+        public global::RetellAI.RecordChatMessageRequestVariant2? Type1264 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CloneVoiceRequest? Type1265 { get; set; }
+        public global::RetellAI.RecordChatMessageRequestVariant2Role? Type1265 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CloneVoiceRequestVoiceProvider? Type1266 { get; set; }
+        public global::RetellAI.RecordChatMessageRequestVariant2Metadata? Type1266 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CloneVoiceRequestGender? Type1267 { get; set; }
+        public global::RetellAI.CloneVoiceRequest? Type1267 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CloneVoiceRequestAccent? Type1268 { get; set; }
+        public global::RetellAI.CloneVoiceRequestVoiceProvider? Type1268 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CloneVoiceRequestAge? Type1269 { get; set; }
+        public global::RetellAI.CloneVoiceRequestGender? Type1269 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AddCommunityVoiceRequest? Type1270 { get; set; }
+        public global::RetellAI.CloneVoiceRequestAccent? Type1270 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AddCommunityVoiceRequestVoiceProvider? Type1271 { get; set; }
+        public global::RetellAI.CloneVoiceRequestAge? Type1271 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SearchCommunityVoiceRequest? Type1272 { get; set; }
+        public global::RetellAI.AddCommunityVoiceRequest? Type1272 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SearchCommunityVoiceRequestVoiceProvider? Type1273 { get; set; }
+        public global::RetellAI.AddCommunityVoiceRequestVoiceProvider? Type1273 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ImportPhoneNumberRequest? Type1274 { get; set; }
+        public global::RetellAI.SearchCommunityVoiceRequest? Type1274 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListAgentsRequest? Type1275 { get; set; }
+        public global::RetellAI.SearchCommunityVoiceRequestVoiceProvider? Type1275 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SearchPhoneNumbersRequest? Type1276 { get; set; }
+        public global::RetellAI.ImportPhoneNumberRequest? Type1276 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UpdateChatMetadataRequest? Type1277 { get; set; }
+        public global::RetellAI.ListAgentsRequest? Type1277 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UpdateChatMetadataRequestDataStorageSetting? Type1278 { get; set; }
+        public global::RetellAI.SearchPhoneNumbersRequest? Type1278 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UpdatePhoneNumberRequest? Type1279 { get; set; }
+        public global::RetellAI.UpdateChatMetadataRequest? Type1279 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreatePhoneCallRequest? Type1280 { get; set; }
+        public global::RetellAI.UpdateChatMetadataRequestDataStorageSetting? Type1280 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateWebCallRequest? Type1281 { get; set; }
+        public global::RetellAI.UpdatePhoneNumberRequest? Type1281 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TakeOverLiveCallRequest? Type1282 { get; set; }
+        public global::RetellAI.CreatePhoneCallRequest? Type1282 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.RegisterPhoneCallRequest? Type1283 { get; set; }
+        public global::RetellAI.CreateWebCallRequest? Type1283 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.RegisterPhoneCallRequestDirection? Type1284 { get; set; }
+        public global::RetellAI.TakeOverLiveCallRequest? Type1284 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UpdateCallMetadataRequest? Type1285 { get; set; }
+        public global::RetellAI.RegisterPhoneCallRequest? Type1285 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UpdateCallMetadataRequestDataStorageSetting? Type1286 { get; set; }
+        public global::RetellAI.RegisterPhoneCallRequestDirection? Type1286 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UpdateLiveCallRequest? Type1287 { get; set; }
+        public global::RetellAI.UpdateCallMetadataRequest? Type1287 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UpdateLiveCallRequestFieldsToOverride? Type1288 { get; set; }
+        public global::RetellAI.UpdateCallMetadataRequestDataStorageSetting? Type1288 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UpdateLiveCallRequestFieldsToOverrideDataStorageSetting? Type1289 { get; set; }
+        public global::RetellAI.UpdateLiveCallRequest? Type1289 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UpdateLiveCallRequestCallControl? Type1290 { get; set; }
+        public global::RetellAI.UpdateLiveCallRequestFieldsToOverride? Type1290 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateContactRequest? Type1291 { get; set; }
+        public global::RetellAI.UpdateLiveCallRequestFieldsToOverrideDataStorageSetting? Type1291 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UploadContactImportFileRequest? Type1292 { get; set; }
+        public global::RetellAI.UpdateLiveCallRequestCallControl? Type1292 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateContactImportRequest? Type1293 { get; set; }
+        public global::RetellAI.CreateContactRequest? Type1293 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UpdateContactRequest? Type1294 { get; set; }
+        public global::RetellAI.UploadContactImportFileRequest? Type1294 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateAppRequest? Type1295 { get; set; }
+        public global::RetellAI.CreateContactImportRequest? Type1295 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UpdateAppRequest? Type1296 { get; set; }
+        public global::RetellAI.UpdateContactRequest? Type1296 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetAppToolSchemaRequest? Type1297 { get; set; }
+        public global::RetellAI.CreateAppRequest? Type1297 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UpdateCrmConfigRequest? Type1298 { get; set; }
+        public global::RetellAI.UpdateAppRequest? Type1298 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.AllOf<global::RetellAI.ContactTag, global::RetellAI.UpdateCrmConfigRequestContactTag>>? Type1299 { get; set; }
+        public global::RetellAI.GetAppToolSchemaRequest? Type1299 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AllOf<global::RetellAI.ContactTag, global::RetellAI.UpdateCrmConfigRequestContactTag>? Type1300 { get; set; }
+        public global::RetellAI.UpdateCrmConfigRequest? Type1300 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UpdateCrmConfigRequestContactTag? Type1301 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.AllOf<global::RetellAI.ContactTag, global::RetellAI.UpdateCrmConfigRequestContactTag>>? Type1301 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.BackfillContactAnalysisDataRequest? Type1302 { get; set; }
+        public global::RetellAI.AllOf<global::RetellAI.ContactTag, global::RetellAI.UpdateCrmConfigRequestContactTag>? Type1302 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.BackfillContactAnalysisDataRequestBackfillCallFilter? Type1303 { get; set; }
+        public global::RetellAI.UpdateCrmConfigRequestContactTag? Type1303 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListTestCaseDefinitionsType? Type1304 { get; set; }
+        public global::RetellAI.BackfillContactAnalysisDataRequest? Type1304 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListBatchTestsType? Type1305 { get; set; }
+        public global::RetellAI.BackfillContactAnalysisDataRequestBackfillCallFilter? Type1305 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListAgentVersionsSortOrder? Type1306 { get; set; }
+        public global::RetellAI.ListTestCaseDefinitionsType? Type1306 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListAgentsSortOrder? Type1307 { get; set; }
+        public global::RetellAI.ListBatchTestsType? Type1307 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListConversationFlowComponentsSortOrder? Type1308 { get; set; }
+        public global::RetellAI.ListAgentVersionsSortOrder? Type1308 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListConversationFlowsSortOrder? Type1309 { get; set; }
+        public global::RetellAI.ListAgentsSortOrder? Type1309 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListPhoneNumbersSortOrder? Type1310 { get; set; }
+        public global::RetellAI.ListConversationFlowComponentsSortOrder? Type1310 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SearchPhoneNumbersSortOrder? Type1311 { get; set; }
+        public global::RetellAI.ListConversationFlowsSortOrder? Type1311 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListRetellLLMSortOrder? Type1312 { get; set; }
+        public global::RetellAI.ListPhoneNumbersSortOrder? Type1312 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListExportRequestsSortOrder? Type1313 { get; set; }
+        public global::RetellAI.SearchPhoneNumbersSortOrder? Type1313 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListAppsSortOrder? Type1314 { get; set; }
+        public global::RetellAI.ListRetellLLMSortOrder? Type1314 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListAppUsagesSortOrder? Type1315 { get; set; }
+        public global::RetellAI.ListExportRequestsSortOrder? Type1315 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AddKnowledgeBaseSourcesResponse? Type1316 { get; set; }
+        public global::RetellAI.ListAppsSortOrder? Type1316 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AddKnowledgeBaseSourcesResponseStatus? Type1317 { get; set; }
+        public global::RetellAI.ListAppUsagesSortOrder? Type1317 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateAgentResponse? Type1318 { get; set; }
+        public global::RetellAI.AddKnowledgeBaseSourcesResponse? Type1318 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateAgentResponseStatus? Type1319 { get; set; }
+        public global::RetellAI.AddKnowledgeBaseSourcesResponseStatus? Type1319 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateBatchCallResponse? Type1320 { get; set; }
+        public global::RetellAI.CreateAgentResponse? Type1320 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateBatchCallResponseStatus? Type1321 { get; set; }
+        public global::RetellAI.CreateAgentResponseStatus? Type1321 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateBatchTestResponse? Type1322 { get; set; }
+        public global::RetellAI.CreateBatchCallResponse? Type1322 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateBatchTestResponseStatus? Type1323 { get; set; }
+        public global::RetellAI.CreateBatchCallResponseStatus? Type1323 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateCampaignResponse? Type1324 { get; set; }
+        public global::RetellAI.CreateBatchTestResponse? Type1324 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateCampaignResponseStatus? Type1325 { get; set; }
+        public global::RetellAI.CreateBatchTestResponseStatus? Type1325 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.DuplicateCampaignResponse? Type1326 { get; set; }
+        public global::RetellAI.CreateCampaignResponse? Type1326 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.DuplicateCampaignResponseStatus? Type1327 { get; set; }
+        public global::RetellAI.CreateCampaignResponseStatus? Type1327 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetCampaignResponse? Type1328 { get; set; }
+        public global::RetellAI.DuplicateCampaignResponse? Type1328 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetCampaignResponseStatus? Type1329 { get; set; }
+        public global::RetellAI.DuplicateCampaignResponseStatus? Type1329 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetCampaignContactResponse? Type1330 { get; set; }
+        public global::RetellAI.GetCampaignResponse? Type1330 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetCampaignContactResponseStatus? Type1331 { get; set; }
+        public global::RetellAI.GetCampaignResponseStatus? Type1331 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListCampaignContactsResponse? Type1332 { get; set; }
+        public global::RetellAI.GetCampaignContactResponse? Type1332 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListCampaignContactsResponseStatus? Type1333 { get; set; }
+        public global::RetellAI.GetCampaignContactResponseStatus? Type1333 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.StopCampaignContactResponse? Type1334 { get; set; }
+        public global::RetellAI.ListCampaignContactsResponse? Type1334 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.StopCampaignContactResponseStage? Type1335 { get; set; }
+        public global::RetellAI.ListCampaignContactsResponseStatus? Type1335 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.StopCampaignContactResponse2? Type1336 { get; set; }
+        public global::RetellAI.StopCampaignContactResponse? Type1336 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.StopCampaignContactResponseStatus? Type1337 { get; set; }
+        public global::RetellAI.StopCampaignContactResponseStage? Type1337 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.StopCampaignContactResponse3? Type1338 { get; set; }
+        public global::RetellAI.StopCampaignContactResponse2? Type1338 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.StopCampaignContactResponse4? Type1339 { get; set; }
+        public global::RetellAI.StopCampaignContactResponseStatus? Type1339 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.StopCampaignContactResponse5? Type1340 { get; set; }
+        public global::RetellAI.StopCampaignContactResponse3? Type1340 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.StopCampaignContactResponse6? Type1341 { get; set; }
+        public global::RetellAI.StopCampaignContactResponse4? Type1341 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.StopCampaignContactResponse7? Type1342 { get; set; }
+        public global::RetellAI.StopCampaignContactResponse5? Type1342 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.LaunchCampaignResponse? Type1343 { get; set; }
+        public global::RetellAI.StopCampaignContactResponse6? Type1343 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.LaunchCampaignResponse2? Type1344 { get; set; }
+        public global::RetellAI.StopCampaignContactResponse7? Type1344 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.LaunchCampaignResponseStatus? Type1345 { get; set; }
+        public global::RetellAI.LaunchCampaignResponse? Type1345 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.LaunchCampaignResponse3? Type1346 { get; set; }
+        public global::RetellAI.LaunchCampaignResponse2? Type1346 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.LaunchCampaignResponse4? Type1347 { get; set; }
+        public global::RetellAI.LaunchCampaignResponseStatus? Type1347 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.LaunchCampaignResponse5? Type1348 { get; set; }
+        public global::RetellAI.LaunchCampaignResponse3? Type1348 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.LaunchCampaignResponse6? Type1349 { get; set; }
+        public global::RetellAI.LaunchCampaignResponse4? Type1349 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.LaunchCampaignResponse7? Type1350 { get; set; }
+        public global::RetellAI.LaunchCampaignResponse5? Type1350 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.LaunchCampaignResponse8? Type1351 { get; set; }
+        public global::RetellAI.LaunchCampaignResponse6? Type1351 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.LaunchCampaignResponse9? Type1352 { get; set; }
+        public global::RetellAI.LaunchCampaignResponse7? Type1352 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.LaunchCampaignResponse10? Type1353 { get; set; }
+        public global::RetellAI.LaunchCampaignResponse8? Type1353 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ValidateCampaignResponse? Type1354 { get; set; }
+        public global::RetellAI.LaunchCampaignResponse9? Type1354 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ValidateCampaignResponse2? Type1355 { get; set; }
+        public global::RetellAI.LaunchCampaignResponse10? Type1355 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ValidateCampaignResponseStatus? Type1356 { get; set; }
+        public global::RetellAI.ValidateCampaignResponse? Type1356 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ValidateCampaignResponse3? Type1357 { get; set; }
+        public global::RetellAI.ValidateCampaignResponse2? Type1357 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ValidateCampaignResponse4? Type1358 { get; set; }
+        public global::RetellAI.ValidateCampaignResponseStatus? Type1358 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ValidateCampaignResponse5? Type1359 { get; set; }
+        public global::RetellAI.ValidateCampaignResponse3? Type1359 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ValidateCampaignResponse6? Type1360 { get; set; }
+        public global::RetellAI.ValidateCampaignResponse4? Type1360 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ValidateCampaignResponse7? Type1361 { get; set; }
+        public global::RetellAI.ValidateCampaignResponse5? Type1361 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ValidateCampaignResponse8? Type1362 { get; set; }
+        public global::RetellAI.ValidateCampaignResponse6? Type1362 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AllOf<global::RetellAI.CampaignResponse, global::RetellAI.PurchaseCampaignNumbersResponse2>? Type1363 { get; set; }
+        public global::RetellAI.ValidateCampaignResponse7? Type1363 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PurchaseCampaignNumbersResponse2? Type1364 { get; set; }
+        public global::RetellAI.ValidateCampaignResponse8? Type1364 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.Dictionary<string, global::System.Collections.Generic.Dictionary<string, global::System.Collections.Generic.IList<string>>>? Type1365 { get; set; }
+        public global::RetellAI.AllOf<global::RetellAI.CampaignResponse, global::RetellAI.PurchaseCampaignNumbersResponse2>? Type1365 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.Dictionary<string, global::System.Collections.Generic.IList<string>>? Type1366 { get; set; }
+        public global::RetellAI.PurchaseCampaignNumbersResponse2? Type1366 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PurchaseCampaignNumbersResponse3? Type1367 { get; set; }
+        public global::System.Collections.Generic.Dictionary<string, global::System.Collections.Generic.Dictionary<string, global::System.Collections.Generic.IList<string>>>? Type1367 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PurchaseCampaignNumbersResponseStatus? Type1368 { get; set; }
+        public global::System.Collections.Generic.Dictionary<string, global::System.Collections.Generic.IList<string>>? Type1368 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PurchaseCampaignNumbersResponse4? Type1369 { get; set; }
+        public global::RetellAI.PurchaseCampaignNumbersResponse3? Type1369 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PurchaseCampaignNumbersResponse5? Type1370 { get; set; }
+        public global::RetellAI.PurchaseCampaignNumbersResponseStatus? Type1370 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PurchaseCampaignNumbersResponse6? Type1371 { get; set; }
+        public global::RetellAI.PurchaseCampaignNumbersResponse4? Type1371 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PurchaseCampaignNumbersResponse7? Type1372 { get; set; }
+        public global::RetellAI.PurchaseCampaignNumbersResponse5? Type1372 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PurchaseCampaignNumbersResponse8? Type1373 { get; set; }
+        public global::RetellAI.PurchaseCampaignNumbersResponse6? Type1373 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PurchaseCampaignNumbersResponse9? Type1374 { get; set; }
+        public global::RetellAI.PurchaseCampaignNumbersResponse7? Type1374 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PurchaseCampaignNumbersResponse10? Type1375 { get; set; }
+        public global::RetellAI.PurchaseCampaignNumbersResponse8? Type1375 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PurchaseCampaignNumbersResponse11? Type1376 { get; set; }
+        public global::RetellAI.PurchaseCampaignNumbersResponse9? Type1376 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UploadAndLaunchCampaignResponse? Type1377 { get; set; }
+        public global::RetellAI.PurchaseCampaignNumbersResponse10? Type1377 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UploadAndLaunchCampaignResponseStatus? Type1378 { get; set; }
+        public global::RetellAI.PurchaseCampaignNumbersResponse11? Type1378 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PauseCampaignResponse? Type1379 { get; set; }
+        public global::RetellAI.UploadAndLaunchCampaignResponse? Type1379 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PauseCampaignResponseStatus? Type1380 { get; set; }
+        public global::RetellAI.UploadAndLaunchCampaignResponseStatus? Type1380 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PauseCampaignResponse2? Type1381 { get; set; }
+        public global::RetellAI.PauseCampaignResponse? Type1381 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PauseCampaignResponseStatus2? Type1382 { get; set; }
+        public global::RetellAI.PauseCampaignResponseStatus? Type1382 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PauseCampaignResponse3? Type1383 { get; set; }
+        public global::RetellAI.PauseCampaignResponse2? Type1383 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PauseCampaignResponseStatus3? Type1384 { get; set; }
+        public global::RetellAI.PauseCampaignResponseStatus2? Type1384 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PauseCampaignResponse4? Type1385 { get; set; }
+        public global::RetellAI.PauseCampaignResponse3? Type1385 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PauseCampaignResponseStatus4? Type1386 { get; set; }
+        public global::RetellAI.PauseCampaignResponseStatus3? Type1386 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PauseCampaignResponse5? Type1387 { get; set; }
+        public global::RetellAI.PauseCampaignResponse4? Type1387 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PauseCampaignResponseStatus5? Type1388 { get; set; }
+        public global::RetellAI.PauseCampaignResponseStatus4? Type1388 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PauseCampaignResponse6? Type1389 { get; set; }
+        public global::RetellAI.PauseCampaignResponse5? Type1389 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PauseCampaignResponseStatus6? Type1390 { get; set; }
+        public global::RetellAI.PauseCampaignResponseStatus5? Type1390 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PauseCampaignResponse7? Type1391 { get; set; }
+        public global::RetellAI.PauseCampaignResponse6? Type1391 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PauseCampaignResponseStatus7? Type1392 { get; set; }
+        public global::RetellAI.PauseCampaignResponseStatus6? Type1392 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ResumeCampaignResponse? Type1393 { get; set; }
+        public global::RetellAI.PauseCampaignResponse7? Type1393 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ResumeCampaignResponseStatus? Type1394 { get; set; }
+        public global::RetellAI.PauseCampaignResponseStatus7? Type1394 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ResumeCampaignResponse2? Type1395 { get; set; }
+        public global::RetellAI.ResumeCampaignResponse? Type1395 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ResumeCampaignResponseStatus2? Type1396 { get; set; }
+        public global::RetellAI.ResumeCampaignResponseStatus? Type1396 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ResumeCampaignResponse3? Type1397 { get; set; }
+        public global::RetellAI.ResumeCampaignResponse2? Type1397 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ResumeCampaignResponseStatus3? Type1398 { get; set; }
+        public global::RetellAI.ResumeCampaignResponseStatus2? Type1398 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ResumeCampaignResponse4? Type1399 { get; set; }
+        public global::RetellAI.ResumeCampaignResponse3? Type1399 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ResumeCampaignResponseStatus4? Type1400 { get; set; }
+        public global::RetellAI.ResumeCampaignResponseStatus3? Type1400 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ResumeCampaignResponse5? Type1401 { get; set; }
+        public global::RetellAI.ResumeCampaignResponse4? Type1401 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ResumeCampaignResponseStatus5? Type1402 { get; set; }
+        public global::RetellAI.ResumeCampaignResponseStatus4? Type1402 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ResumeCampaignResponse6? Type1403 { get; set; }
+        public global::RetellAI.ResumeCampaignResponse5? Type1403 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ResumeCampaignResponseStatus6? Type1404 { get; set; }
+        public global::RetellAI.ResumeCampaignResponseStatus5? Type1404 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ResumeCampaignResponse7? Type1405 { get; set; }
+        public global::RetellAI.ResumeCampaignResponse6? Type1405 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ResumeCampaignResponseStatus7? Type1406 { get; set; }
+        public global::RetellAI.ResumeCampaignResponseStatus6? Type1406 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ResumeCampaignResponse8? Type1407 { get; set; }
+        public global::RetellAI.ResumeCampaignResponse7? Type1407 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ResumeCampaignResponseStatus8? Type1408 { get; set; }
+        public global::RetellAI.ResumeCampaignResponseStatus7? Type1408 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ResumeCampaignResponse9? Type1409 { get; set; }
+        public global::RetellAI.ResumeCampaignResponse8? Type1409 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ResumeCampaignResponseStatus9? Type1410 { get; set; }
+        public global::RetellAI.ResumeCampaignResponseStatus8? Type1410 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.StopCampaignResponse? Type1411 { get; set; }
+        public global::RetellAI.ResumeCampaignResponse9? Type1411 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.StopCampaignResponseStatus? Type1412 { get; set; }
+        public global::RetellAI.ResumeCampaignResponseStatus9? Type1412 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.StopCampaignResponse2? Type1413 { get; set; }
+        public global::RetellAI.StopCampaignResponse? Type1413 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.StopCampaignResponseStatus2? Type1414 { get; set; }
+        public global::RetellAI.StopCampaignResponseStatus? Type1414 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.StopCampaignResponse3? Type1415 { get; set; }
+        public global::RetellAI.StopCampaignResponse2? Type1415 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.StopCampaignResponseStatus3? Type1416 { get; set; }
+        public global::RetellAI.StopCampaignResponseStatus2? Type1416 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.StopCampaignResponse4? Type1417 { get; set; }
+        public global::RetellAI.StopCampaignResponse3? Type1417 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.StopCampaignResponseStatus4? Type1418 { get; set; }
+        public global::RetellAI.StopCampaignResponseStatus3? Type1418 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.StopCampaignResponse5? Type1419 { get; set; }
+        public global::RetellAI.StopCampaignResponse4? Type1419 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.StopCampaignResponseStatus5? Type1420 { get; set; }
+        public global::RetellAI.StopCampaignResponseStatus4? Type1420 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.StopCampaignResponse6? Type1421 { get; set; }
+        public global::RetellAI.StopCampaignResponse5? Type1421 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.StopCampaignResponseStatus6? Type1422 { get; set; }
+        public global::RetellAI.StopCampaignResponseStatus5? Type1422 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.StopCampaignResponse7? Type1423 { get; set; }
+        public global::RetellAI.StopCampaignResponse6? Type1423 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.StopCampaignResponseStatus7? Type1424 { get; set; }
+        public global::RetellAI.StopCampaignResponseStatus6? Type1424 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AllOf<global::RetellAI.PaginatedResponseBase, global::RetellAI.ListCampaignsResponse2>? Type1425 { get; set; }
+        public global::RetellAI.StopCampaignResponse7? Type1425 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListCampaignsResponse2? Type1426 { get; set; }
+        public global::RetellAI.StopCampaignResponseStatus7? Type1426 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.CampaignResponse>? Type1427 { get; set; }
+        public global::RetellAI.AllOf<global::RetellAI.PaginatedResponseBase, global::RetellAI.ListCampaignsResponse2>? Type1427 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListCampaignsResponse3? Type1428 { get; set; }
+        public global::RetellAI.ListCampaignsResponse2? Type1428 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListCampaignsResponseStatus? Type1429 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.CampaignResponse>? Type1429 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListCampaignsResponse4? Type1430 { get; set; }
+        public global::RetellAI.ListCampaignsResponse3? Type1430 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListCampaignsResponse5? Type1431 { get; set; }
+        public global::RetellAI.ListCampaignsResponseStatus? Type1431 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListCampaignsResponse6? Type1432 { get; set; }
+        public global::RetellAI.ListCampaignsResponse4? Type1432 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UpdateCampaignResponse? Type1433 { get; set; }
+        public global::RetellAI.ListCampaignsResponse5? Type1433 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UpdateCampaignResponseStatus? Type1434 { get; set; }
+        public global::RetellAI.ListCampaignsResponse6? Type1434 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.DeleteCampaignResponse? Type1435 { get; set; }
+        public global::RetellAI.UpdateCampaignResponse? Type1435 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.DeleteCampaignResponseStatus? Type1436 { get; set; }
+        public global::RetellAI.UpdateCampaignResponseStatus? Type1436 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateTestCaseDefinitionResponse? Type1437 { get; set; }
+        public global::RetellAI.DeleteCampaignResponse? Type1437 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateTestCaseDefinitionResponseStatus? Type1438 { get; set; }
+        public global::RetellAI.DeleteCampaignResponseStatus? Type1438 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.DeleteTestCaseDefinitionResponse? Type1439 { get; set; }
+        public global::RetellAI.CreateTestCaseDefinitionResponse? Type1439 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.DeleteTestCaseDefinitionResponseStatus? Type1440 { get; set; }
+        public global::RetellAI.CreateTestCaseDefinitionResponseStatus? Type1440 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetTestCaseDefinitionResponse? Type1441 { get; set; }
+        public global::RetellAI.DeleteTestCaseDefinitionResponse? Type1441 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetTestCaseDefinitionResponseStatus? Type1442 { get; set; }
+        public global::RetellAI.DeleteTestCaseDefinitionResponseStatus? Type1442 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AllOf<global::RetellAI.PaginatedResponseBase, global::RetellAI.ListTestCaseDefinitionsResponse2>? Type1443 { get; set; }
+        public global::RetellAI.GetTestCaseDefinitionResponse? Type1443 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListTestCaseDefinitionsResponse2? Type1444 { get; set; }
+        public global::RetellAI.GetTestCaseDefinitionResponseStatus? Type1444 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.TestCaseDefinition>? Type1445 { get; set; }
+        public global::RetellAI.AllOf<global::RetellAI.PaginatedResponseBase, global::RetellAI.ListTestCaseDefinitionsResponse2>? Type1445 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListTestCaseDefinitionsResponse3? Type1446 { get; set; }
+        public global::RetellAI.ListTestCaseDefinitionsResponse2? Type1446 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListTestCaseDefinitionsResponseStatus? Type1447 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.TestCaseDefinition>? Type1447 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListTestCaseDefinitionsResponse4? Type1448 { get; set; }
+        public global::RetellAI.ListTestCaseDefinitionsResponse3? Type1448 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListTestCaseDefinitionsResponse5? Type1449 { get; set; }
+        public global::RetellAI.ListTestCaseDefinitionsResponseStatus? Type1449 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListTestCaseDefinitionsResponse6? Type1450 { get; set; }
+        public global::RetellAI.ListTestCaseDefinitionsResponse4? Type1450 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UpdateTestCaseDefinitionResponse? Type1451 { get; set; }
+        public global::RetellAI.ListTestCaseDefinitionsResponse5? Type1451 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UpdateTestCaseDefinitionResponseStatus? Type1452 { get; set; }
+        public global::RetellAI.ListTestCaseDefinitionsResponse6? Type1452 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetBatchTestResponse? Type1453 { get; set; }
+        public global::RetellAI.UpdateTestCaseDefinitionResponse? Type1453 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetBatchTestResponseStatus? Type1454 { get; set; }
+        public global::RetellAI.UpdateTestCaseDefinitionResponseStatus? Type1454 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AllOf<global::RetellAI.PaginatedResponseBase, global::RetellAI.ListBatchTestsResponse2>? Type1455 { get; set; }
+        public global::RetellAI.GetBatchTestResponse? Type1455 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListBatchTestsResponse2? Type1456 { get; set; }
+        public global::RetellAI.GetBatchTestResponseStatus? Type1456 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.TestCaseBatchJob>? Type1457 { get; set; }
+        public global::RetellAI.AllOf<global::RetellAI.PaginatedResponseBase, global::RetellAI.ListBatchTestsResponse2>? Type1457 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListBatchTestsResponse3? Type1458 { get; set; }
+        public global::RetellAI.ListBatchTestsResponse2? Type1458 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListBatchTestsResponseStatus? Type1459 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.TestCaseBatchJob>? Type1459 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListBatchTestsResponse4? Type1460 { get; set; }
+        public global::RetellAI.ListBatchTestsResponse3? Type1460 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListBatchTestsResponse5? Type1461 { get; set; }
+        public global::RetellAI.ListBatchTestsResponseStatus? Type1461 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListBatchTestsResponse6? Type1462 { get; set; }
+        public global::RetellAI.ListBatchTestsResponse4? Type1462 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetTestRunResponse? Type1463 { get; set; }
+        public global::RetellAI.ListBatchTestsResponse5? Type1463 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetTestRunResponseStatus? Type1464 { get; set; }
+        public global::RetellAI.ListBatchTestsResponse6? Type1464 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AllOf<global::RetellAI.PaginatedResponseBase, global::RetellAI.ListTestRunsResponse2>? Type1465 { get; set; }
+        public global::RetellAI.GetTestRunResponse? Type1465 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListTestRunsResponse2? Type1466 { get; set; }
+        public global::RetellAI.GetTestRunResponseStatus? Type1466 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.TestCaseJob>? Type1467 { get; set; }
+        public global::RetellAI.AllOf<global::RetellAI.PaginatedResponseBase, global::RetellAI.ListTestRunsResponse2>? Type1467 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListTestRunsResponse3? Type1468 { get; set; }
+        public global::RetellAI.ListTestRunsResponse2? Type1468 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListTestRunsResponseStatus? Type1469 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.TestCaseJob>? Type1469 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListTestRunsResponse4? Type1470 { get; set; }
+        public global::RetellAI.ListTestRunsResponse3? Type1470 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListTestRunsResponse5? Type1471 { get; set; }
+        public global::RetellAI.ListTestRunsResponseStatus? Type1471 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListTestRunsResponse6? Type1472 { get; set; }
+        public global::RetellAI.ListTestRunsResponse4? Type1472 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListTestRunsResponse7? Type1473 { get; set; }
+        public global::RetellAI.ListTestRunsResponse5? Type1473 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateChatAgentResponse? Type1474 { get; set; }
+        public global::RetellAI.ListTestRunsResponse6? Type1474 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateChatAgentResponseStatus? Type1475 { get; set; }
+        public global::RetellAI.ListTestRunsResponse7? Type1475 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AgentPlaygroundCompletionResponse? Type1476 { get; set; }
+        public global::RetellAI.CreateChatAgentResponse? Type1476 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AgentPlaygroundCompletionResponse2? Type1477 { get; set; }
+        public global::RetellAI.CreateChatAgentResponseStatus? Type1477 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AgentPlaygroundCompletionResponseStatus? Type1478 { get; set; }
+        public global::RetellAI.AgentPlaygroundCompletionResponse? Type1478 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AgentPlaygroundCompletionResponse3? Type1479 { get; set; }
+        public global::RetellAI.AgentPlaygroundCompletionResponse2? Type1479 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AgentPlaygroundCompletionResponse4? Type1480 { get; set; }
+        public global::RetellAI.AgentPlaygroundCompletionResponseStatus? Type1480 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AgentPlaygroundCompletionResponse5? Type1481 { get; set; }
+        public global::RetellAI.AgentPlaygroundCompletionResponse3? Type1481 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AgentPlaygroundCompletionResponse6? Type1482 { get; set; }
+        public global::RetellAI.AgentPlaygroundCompletionResponse4? Type1482 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AgentPlaygroundCompletionResponse7? Type1483 { get; set; }
+        public global::RetellAI.AgentPlaygroundCompletionResponse5? Type1483 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateChatCompletionResponse? Type1484 { get; set; }
+        public global::RetellAI.AgentPlaygroundCompletionResponse6? Type1484 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateChatCompletionResponse2? Type1485 { get; set; }
+        public global::RetellAI.AgentPlaygroundCompletionResponse7? Type1485 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateChatCompletionResponseStatus? Type1486 { get; set; }
+        public global::RetellAI.CreateChatCompletionResponse? Type1486 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateChatCompletionResponse3? Type1487 { get; set; }
+        public global::RetellAI.CreateChatCompletionResponse2? Type1487 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateChatCompletionResponse4? Type1488 { get; set; }
+        public global::RetellAI.CreateChatCompletionResponseStatus? Type1488 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateChatCompletionResponse5? Type1489 { get; set; }
+        public global::RetellAI.CreateChatCompletionResponse3? Type1489 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateChatCompletionResponse6? Type1490 { get; set; }
+        public global::RetellAI.CreateChatCompletionResponse4? Type1490 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateChatCompletionResponse7? Type1491 { get; set; }
+        public global::RetellAI.CreateChatCompletionResponse5? Type1491 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateChatCompletionResponse8? Type1492 { get; set; }
+        public global::RetellAI.CreateChatCompletionResponse6? Type1492 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateChatResponse? Type1493 { get; set; }
+        public global::RetellAI.CreateChatCompletionResponse7? Type1493 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateChatResponseStatus? Type1494 { get; set; }
+        public global::RetellAI.CreateChatCompletionResponse8? Type1494 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateConversationFlowComponentResponse? Type1495 { get; set; }
+        public global::RetellAI.CreateChatResponse? Type1495 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateConversationFlowComponentResponseStatus? Type1496 { get; set; }
+        public global::RetellAI.CreateChatResponseStatus? Type1496 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateConversationFlowResponse? Type1497 { get; set; }
+        public global::RetellAI.CreateConversationFlowComponentResponse? Type1497 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateConversationFlowResponseStatus? Type1498 { get; set; }
+        public global::RetellAI.CreateConversationFlowComponentResponseStatus? Type1498 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateAssetResponse? Type1499 { get; set; }
+        public global::RetellAI.CreateConversationFlowResponse? Type1499 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateAssetResponseStatus? Type1500 { get; set; }
+        public global::RetellAI.CreateConversationFlowResponseStatus? Type1500 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateKnowledgeBaseResponse? Type1501 { get; set; }
+        public global::RetellAI.CreateAssetResponse? Type1501 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateKnowledgeBaseResponseStatus? Type1502 { get; set; }
+        public global::RetellAI.CreateAssetResponseStatus? Type1502 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreatePhoneNumberResponse? Type1503 { get; set; }
+        public global::RetellAI.CreateKnowledgeBaseResponse? Type1503 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreatePhoneNumberResponseStatus? Type1504 { get; set; }
+        public global::RetellAI.CreateKnowledgeBaseResponseStatus? Type1504 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateRetellLLMResponse? Type1505 { get; set; }
+        public global::RetellAI.CreatePhoneNumberResponse? Type1505 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateRetellLLMResponseStatus? Type1506 { get; set; }
+        public global::RetellAI.CreatePhoneNumberResponseStatus? Type1506 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateSmsChatResponse? Type1507 { get; set; }
+        public global::RetellAI.CreateRetellLLMResponse? Type1507 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateSmsChatResponseStatus? Type1508 { get; set; }
+        public global::RetellAI.CreateRetellLLMResponseStatus? Type1508 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.DeleteAgentResponse? Type1509 { get; set; }
+        public global::RetellAI.CreateSmsChatResponse? Type1509 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.DeleteAgentResponseStatus? Type1510 { get; set; }
+        public global::RetellAI.CreateSmsChatResponseStatus? Type1510 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.DeleteChatResponse? Type1511 { get; set; }
+        public global::RetellAI.DeleteAgentResponse? Type1511 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.DeleteChatResponseStatus? Type1512 { get; set; }
+        public global::RetellAI.DeleteAgentResponseStatus? Type1512 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.DeleteChatAgentResponse? Type1513 { get; set; }
+        public global::RetellAI.DeleteChatResponse? Type1513 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.DeleteChatAgentResponseStatus? Type1514 { get; set; }
+        public global::RetellAI.DeleteChatResponseStatus? Type1514 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.DeleteConversationFlowComponentResponse? Type1515 { get; set; }
+        public global::RetellAI.DeleteChatAgentResponse? Type1515 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.DeleteConversationFlowComponentResponseStatus? Type1516 { get; set; }
+        public global::RetellAI.DeleteChatAgentResponseStatus? Type1516 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.DeleteConversationFlowResponse? Type1517 { get; set; }
+        public global::RetellAI.DeleteConversationFlowComponentResponse? Type1517 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.DeleteConversationFlowResponseStatus? Type1518 { get; set; }
+        public global::RetellAI.DeleteConversationFlowComponentResponseStatus? Type1518 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.DeleteKnowledgeBaseSourceResponse? Type1519 { get; set; }
+        public global::RetellAI.DeleteConversationFlowResponse? Type1519 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.DeleteKnowledgeBaseSourceResponseStatus? Type1520 { get; set; }
+        public global::RetellAI.DeleteConversationFlowResponseStatus? Type1520 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.DeleteKnowledgeBaseResponse? Type1521 { get; set; }
+        public global::RetellAI.DeleteKnowledgeBaseSourceResponse? Type1521 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.DeleteKnowledgeBaseResponseStatus? Type1522 { get; set; }
+        public global::RetellAI.DeleteKnowledgeBaseSourceResponseStatus? Type1522 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.DeletePhoneNumberResponse? Type1523 { get; set; }
+        public global::RetellAI.DeleteKnowledgeBaseResponse? Type1523 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.DeletePhoneNumberResponseStatus? Type1524 { get; set; }
+        public global::RetellAI.DeleteKnowledgeBaseResponseStatus? Type1524 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.DeleteRetellLLMResponse? Type1525 { get; set; }
+        public global::RetellAI.DeletePhoneNumberResponse? Type1525 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.DeleteRetellLLMResponseStatus? Type1526 { get; set; }
+        public global::RetellAI.DeletePhoneNumberResponseStatus? Type1526 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.EndChatResponse? Type1527 { get; set; }
+        public global::RetellAI.DeleteRetellLLMResponse? Type1527 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.EndChatResponseStatus? Type1528 { get; set; }
+        public global::RetellAI.DeleteRetellLLMResponseStatus? Type1528 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AllOf<global::RetellAI.PaginatedResponseBase, global::RetellAI.ListAgentVersionsResponse2>? Type1529 { get; set; }
+        public global::RetellAI.EndChatResponse? Type1529 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListAgentVersionsResponse2? Type1530 { get; set; }
+        public global::RetellAI.EndChatResponseStatus? Type1530 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.AgentVersionSummary>? Type1531 { get; set; }
+        public global::RetellAI.AllOf<global::RetellAI.PaginatedResponseBase, global::RetellAI.ListAgentVersionsResponse2>? Type1531 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListAgentVersionsResponse3? Type1532 { get; set; }
+        public global::RetellAI.ListAgentVersionsResponse2? Type1532 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListAgentVersionsResponseStatus? Type1533 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.AgentVersionSummary>? Type1533 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListAgentVersionsResponse4? Type1534 { get; set; }
+        public global::RetellAI.ListAgentVersionsResponse3? Type1534 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListAgentVersionsResponse5? Type1535 { get; set; }
+        public global::RetellAI.ListAgentVersionsResponseStatus? Type1535 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListAgentVersionsResponse6? Type1536 { get; set; }
+        public global::RetellAI.ListAgentVersionsResponse4? Type1536 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListAgentVersionsResponse7? Type1537 { get; set; }
+        public global::RetellAI.ListAgentVersionsResponse5? Type1537 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListAgentVersionsResponse8? Type1538 { get; set; }
+        public global::RetellAI.ListAgentVersionsResponse6? Type1538 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetAgentResponse? Type1539 { get; set; }
+        public global::RetellAI.ListAgentVersionsResponse7? Type1539 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetAgentResponseStatus? Type1540 { get; set; }
+        public global::RetellAI.ListAgentVersionsResponse8? Type1540 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetHandbookPresetsResponse? Type1541 { get; set; }
+        public global::RetellAI.GetAgentResponse? Type1541 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetHandbookPresetsResponseStatus? Type1542 { get; set; }
+        public global::RetellAI.GetAgentResponseStatus? Type1542 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetChatAgentResponse? Type1543 { get; set; }
+        public global::RetellAI.GetHandbookPresetsResponse? Type1543 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetChatAgentResponseStatus? Type1544 { get; set; }
+        public global::RetellAI.GetHandbookPresetsResponseStatus? Type1544 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.RecordChatMessageResponse? Type1545 { get; set; }
+        public global::RetellAI.GetChatAgentResponse? Type1545 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.RecordChatMessageResponse2? Type1546 { get; set; }
+        public global::RetellAI.GetChatAgentResponseStatus? Type1546 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.RecordChatMessageResponseStatus? Type1547 { get; set; }
+        public global::RetellAI.RecordChatMessageResponse? Type1547 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.RecordChatMessageResponse3? Type1548 { get; set; }
+        public global::RetellAI.RecordChatMessageResponse2? Type1548 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.RecordChatMessageResponse4? Type1549 { get; set; }
+        public global::RetellAI.RecordChatMessageResponseStatus? Type1549 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetChatResponse? Type1550 { get; set; }
+        public global::RetellAI.RecordChatMessageResponse3? Type1550 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetChatResponseStatus? Type1551 { get; set; }
+        public global::RetellAI.RecordChatMessageResponse4? Type1551 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetConcurrencyResponse? Type1552 { get; set; }
+        public global::RetellAI.GetChatResponse? Type1552 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetConcurrencyResponse2? Type1553 { get; set; }
+        public global::RetellAI.GetChatResponseStatus? Type1553 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetConcurrencyResponseStatus? Type1554 { get; set; }
+        public global::RetellAI.GetConcurrencyResponse? Type1554 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetConcurrencyResponse3? Type1555 { get; set; }
+        public global::RetellAI.GetConcurrencyResponse2? Type1555 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetApiKeyInfoResponse? Type1556 { get; set; }
+        public global::RetellAI.GetConcurrencyResponseStatus? Type1556 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetApiKeyInfoResponse2? Type1557 { get; set; }
+        public global::RetellAI.GetConcurrencyResponse3? Type1557 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetApiKeyInfoResponseStatus? Type1558 { get; set; }
+        public global::RetellAI.GetApiKeyInfoResponse? Type1558 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetApiKeyInfoResponse3? Type1559 { get; set; }
+        public global::RetellAI.GetApiKeyInfoResponse2? Type1559 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetConversationFlowComponentResponse? Type1560 { get; set; }
+        public global::RetellAI.GetApiKeyInfoResponseStatus? Type1560 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetConversationFlowComponentResponseStatus? Type1561 { get; set; }
+        public global::RetellAI.GetApiKeyInfoResponse3? Type1561 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetConversationFlowResponse? Type1562 { get; set; }
+        public global::RetellAI.GetConversationFlowComponentResponse? Type1562 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetConversationFlowResponseStatus? Type1563 { get; set; }
+        public global::RetellAI.GetConversationFlowComponentResponseStatus? Type1563 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetKnowledgeBaseResponse? Type1564 { get; set; }
+        public global::RetellAI.GetConversationFlowResponse? Type1564 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetKnowledgeBaseResponseStatus? Type1565 { get; set; }
+        public global::RetellAI.GetConversationFlowResponseStatus? Type1565 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.MCPToolDefinition>? Type1566 { get; set; }
+        public global::RetellAI.GetKnowledgeBaseResponse? Type1566 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetMCPToolsResponse? Type1567 { get; set; }
+        public global::RetellAI.GetKnowledgeBaseResponseStatus? Type1567 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetMCPToolsResponseStatus? Type1568 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.MCPToolDefinition>? Type1568 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetPhoneNumberResponse? Type1569 { get; set; }
+        public global::RetellAI.GetMCPToolsResponse? Type1569 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetPhoneNumberResponseStatus? Type1570 { get; set; }
+        public global::RetellAI.GetMCPToolsResponseStatus? Type1570 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetRetellLLMResponse? Type1571 { get; set; }
+        public global::RetellAI.GetPhoneNumberResponse? Type1571 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetRetellLLMResponseStatus? Type1572 { get; set; }
+        public global::RetellAI.GetPhoneNumberResponseStatus? Type1572 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetVoiceResponse? Type1573 { get; set; }
+        public global::RetellAI.GetRetellLLMResponse? Type1573 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetVoiceResponseStatus? Type1574 { get; set; }
+        public global::RetellAI.GetRetellLLMResponseStatus? Type1574 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CloneVoiceResponse? Type1575 { get; set; }
+        public global::RetellAI.GetVoiceResponse? Type1575 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CloneVoiceResponseStatus? Type1576 { get; set; }
+        public global::RetellAI.GetVoiceResponseStatus? Type1576 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AddCommunityVoiceResponse? Type1577 { get; set; }
+        public global::RetellAI.CloneVoiceResponse? Type1577 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AddCommunityVoiceResponseStatus? Type1578 { get; set; }
+        public global::RetellAI.CloneVoiceResponseStatus? Type1578 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SearchCommunityVoiceResponse? Type1579 { get; set; }
+        public global::RetellAI.AddCommunityVoiceResponse? Type1579 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.SearchCommunityVoiceResponseVoice>? Type1580 { get; set; }
+        public global::RetellAI.AddCommunityVoiceResponseStatus? Type1580 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SearchCommunityVoiceResponseVoice? Type1581 { get; set; }
+        public global::RetellAI.SearchCommunityVoiceResponse? Type1581 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SearchCommunityVoiceResponse2? Type1582 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.SearchCommunityVoiceResponseVoice>? Type1582 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SearchCommunityVoiceResponseStatus? Type1583 { get; set; }
+        public global::RetellAI.SearchCommunityVoiceResponseVoice? Type1583 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SearchCommunityVoiceResponse3? Type1584 { get; set; }
+        public global::RetellAI.SearchCommunityVoiceResponse2? Type1584 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SearchCommunityVoiceResponse4? Type1585 { get; set; }
+        public global::RetellAI.SearchCommunityVoiceResponseStatus? Type1585 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SearchCommunityVoiceResponse5? Type1586 { get; set; }
+        public global::RetellAI.SearchCommunityVoiceResponse3? Type1586 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ImportPhoneNumberResponse? Type1587 { get; set; }
+        public global::RetellAI.SearchCommunityVoiceResponse4? Type1587 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ImportPhoneNumberResponseStatus? Type1588 { get; set; }
+        public global::RetellAI.SearchCommunityVoiceResponse5? Type1588 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AllOf<global::RetellAI.PaginatedResponseBase, global::RetellAI.ListAgentsResponse2>? Type1589 { get; set; }
+        public global::RetellAI.ImportPhoneNumberResponse? Type1589 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListAgentsResponse2? Type1590 { get; set; }
+        public global::RetellAI.ImportPhoneNumberResponseStatus? Type1590 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.AgentListItemResponse>? Type1591 { get; set; }
+        public global::RetellAI.AllOf<global::RetellAI.PaginatedResponseBase, global::RetellAI.ListAgentsResponse2>? Type1591 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListAgentsResponse3? Type1592 { get; set; }
+        public global::RetellAI.ListAgentsResponse2? Type1592 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListAgentsResponseStatus? Type1593 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.AgentListItemResponse>? Type1593 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListAgentsResponse4? Type1594 { get; set; }
+        public global::RetellAI.ListAgentsResponse3? Type1594 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListAgentsResponse5? Type1595 { get; set; }
+        public global::RetellAI.ListAgentsResponseStatus? Type1595 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListAgentsResponse6? Type1596 { get; set; }
+        public global::RetellAI.ListAgentsResponse4? Type1596 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AllOf<global::RetellAI.PaginatedResponseBase, global::RetellAI.ListChatsResponse2>? Type1597 { get; set; }
+        public global::RetellAI.ListAgentsResponse5? Type1597 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListChatsResponse2? Type1598 { get; set; }
+        public global::RetellAI.ListAgentsResponse6? Type1598 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.V3ChatResponse>? Type1599 { get; set; }
+        public global::RetellAI.AllOf<global::RetellAI.PaginatedResponseBase, global::RetellAI.ListChatsResponse2>? Type1599 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListChatsResponse3? Type1600 { get; set; }
+        public global::RetellAI.ListChatsResponse2? Type1600 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListChatsResponseStatus? Type1601 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.V3ChatResponse>? Type1601 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListChatsResponse4? Type1602 { get; set; }
+        public global::RetellAI.ListChatsResponse3? Type1602 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListChatsResponse5? Type1603 { get; set; }
+        public global::RetellAI.ListChatsResponseStatus? Type1603 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListChatsResponse6? Type1604 { get; set; }
+        public global::RetellAI.ListChatsResponse4? Type1604 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AllOf<global::RetellAI.PaginatedResponseBase, global::RetellAI.ListConversationFlowComponentsResponse2>? Type1605 { get; set; }
+        public global::RetellAI.ListChatsResponse5? Type1605 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListConversationFlowComponentsResponse2? Type1606 { get; set; }
+        public global::RetellAI.ListChatsResponse6? Type1606 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.ConversationFlowComponentResponse>? Type1607 { get; set; }
+        public global::RetellAI.AllOf<global::RetellAI.PaginatedResponseBase, global::RetellAI.ListConversationFlowComponentsResponse2>? Type1607 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListConversationFlowComponentsResponse3? Type1608 { get; set; }
+        public global::RetellAI.ListConversationFlowComponentsResponse2? Type1608 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListConversationFlowComponentsResponseStatus? Type1609 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.ConversationFlowComponentResponse>? Type1609 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListConversationFlowComponentsResponse4? Type1610 { get; set; }
+        public global::RetellAI.ListConversationFlowComponentsResponse3? Type1610 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListConversationFlowComponentsResponse5? Type1611 { get; set; }
+        public global::RetellAI.ListConversationFlowComponentsResponseStatus? Type1611 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListConversationFlowComponentsResponse6? Type1612 { get; set; }
+        public global::RetellAI.ListConversationFlowComponentsResponse4? Type1612 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AllOf<global::RetellAI.PaginatedResponseBase, global::RetellAI.ListConversationFlowsResponse2>? Type1613 { get; set; }
+        public global::RetellAI.ListConversationFlowComponentsResponse5? Type1613 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListConversationFlowsResponse2? Type1614 { get; set; }
+        public global::RetellAI.ListConversationFlowComponentsResponse6? Type1614 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.ConversationFlowResponse>? Type1615 { get; set; }
+        public global::RetellAI.AllOf<global::RetellAI.PaginatedResponseBase, global::RetellAI.ListConversationFlowsResponse2>? Type1615 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListConversationFlowsResponse3? Type1616 { get; set; }
+        public global::RetellAI.ListConversationFlowsResponse2? Type1616 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListConversationFlowsResponseStatus? Type1617 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.ConversationFlowResponse>? Type1617 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListConversationFlowsResponse4? Type1618 { get; set; }
+        public global::RetellAI.ListConversationFlowsResponse3? Type1618 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListConversationFlowsResponse5? Type1619 { get; set; }
+        public global::RetellAI.ListConversationFlowsResponseStatus? Type1619 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListConversationFlowsResponse6? Type1620 { get; set; }
+        public global::RetellAI.ListConversationFlowsResponse4? Type1620 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListConversationFlowsResponse7? Type1621 { get; set; }
+        public global::RetellAI.ListConversationFlowsResponse5? Type1621 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.KnowledgeBaseResponse>? Type1622 { get; set; }
+        public global::RetellAI.ListConversationFlowsResponse6? Type1622 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListKnowledgeBasesResponse? Type1623 { get; set; }
+        public global::RetellAI.ListConversationFlowsResponse7? Type1623 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListKnowledgeBasesResponseStatus? Type1624 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.KnowledgeBaseResponse>? Type1624 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AllOf<global::RetellAI.PaginatedResponseBase, global::RetellAI.ListPhoneNumbersResponse2>? Type1625 { get; set; }
+        public global::RetellAI.ListKnowledgeBasesResponse? Type1625 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListPhoneNumbersResponse2? Type1626 { get; set; }
+        public global::RetellAI.ListKnowledgeBasesResponseStatus? Type1626 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.PhoneNumberResponse>? Type1627 { get; set; }
+        public global::RetellAI.AllOf<global::RetellAI.PaginatedResponseBase, global::RetellAI.ListPhoneNumbersResponse2>? Type1627 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListPhoneNumbersResponse3? Type1628 { get; set; }
+        public global::RetellAI.ListPhoneNumbersResponse2? Type1628 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListPhoneNumbersResponseStatus? Type1629 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.PhoneNumberResponse>? Type1629 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListPhoneNumbersResponse4? Type1630 { get; set; }
+        public global::RetellAI.ListPhoneNumbersResponse3? Type1630 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AllOf<global::RetellAI.PaginatedResponseBase, global::RetellAI.SearchPhoneNumbersResponse2>? Type1631 { get; set; }
+        public global::RetellAI.ListPhoneNumbersResponseStatus? Type1631 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SearchPhoneNumbersResponse2? Type1632 { get; set; }
+        public global::RetellAI.ListPhoneNumbersResponse4? Type1632 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SearchPhoneNumbersResponse3? Type1633 { get; set; }
+        public global::RetellAI.AllOf<global::RetellAI.PaginatedResponseBase, global::RetellAI.SearchPhoneNumbersResponse2>? Type1633 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SearchPhoneNumbersResponseStatus? Type1634 { get; set; }
+        public global::RetellAI.SearchPhoneNumbersResponse2? Type1634 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SearchPhoneNumbersResponse4? Type1635 { get; set; }
+        public global::RetellAI.SearchPhoneNumbersResponse3? Type1635 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SearchPhoneNumbersResponse5? Type1636 { get; set; }
+        public global::RetellAI.SearchPhoneNumbersResponseStatus? Type1636 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.SearchPhoneNumbersResponse6? Type1637 { get; set; }
+        public global::RetellAI.SearchPhoneNumbersResponse4? Type1637 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AllOf<global::RetellAI.PaginatedResponseBase, global::RetellAI.ListRetellLLMResponse2>? Type1638 { get; set; }
+        public global::RetellAI.SearchPhoneNumbersResponse5? Type1638 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListRetellLLMResponse2? Type1639 { get; set; }
+        public global::RetellAI.SearchPhoneNumbersResponse6? Type1639 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.RetellLLMResponse>? Type1640 { get; set; }
+        public global::RetellAI.AllOf<global::RetellAI.PaginatedResponseBase, global::RetellAI.ListRetellLLMResponse2>? Type1640 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListRetellLLMResponse3? Type1641 { get; set; }
+        public global::RetellAI.ListRetellLLMResponse2? Type1641 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListRetellLLMResponseStatus? Type1642 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.RetellLLMResponse>? Type1642 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListRetellLLMResponse4? Type1643 { get; set; }
+        public global::RetellAI.ListRetellLLMResponse3? Type1643 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListRetellLLMResponse5? Type1644 { get; set; }
+        public global::RetellAI.ListRetellLLMResponseStatus? Type1644 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListRetellLLMResponse6? Type1645 { get; set; }
+        public global::RetellAI.ListRetellLLMResponse4? Type1645 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListRetellLLMResponse7? Type1646 { get; set; }
+        public global::RetellAI.ListRetellLLMResponse5? Type1646 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.VoiceResponse>? Type1647 { get; set; }
+        public global::RetellAI.ListRetellLLMResponse6? Type1647 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListVoicesResponse? Type1648 { get; set; }
+        public global::RetellAI.ListRetellLLMResponse7? Type1648 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListVoicesResponseStatus? Type1649 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.VoiceResponse>? Type1649 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.OneOf<global::RetellAI.AgentResponse?, global::RetellAI.ChatAgentResponse?>? Type1650 { get; set; }
+        public global::RetellAI.ListVoicesResponse? Type1650 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateAgentVersionResponse2? Type1651 { get; set; }
+        public global::RetellAI.ListVoicesResponseStatus? Type1651 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateAgentVersionResponseStatus? Type1652 { get; set; }
+        public global::RetellAI.OneOf<global::RetellAI.AgentResponse?, global::RetellAI.ChatAgentResponse?>? Type1652 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateAgentVersionResponse3? Type1653 { get; set; }
+        public global::RetellAI.CreateAgentVersionResponse2? Type1653 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateAgentVersionResponse4? Type1654 { get; set; }
+        public global::RetellAI.CreateAgentVersionResponseStatus? Type1654 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateAgentVersionResponse5? Type1655 { get; set; }
+        public global::RetellAI.CreateAgentVersionResponse3? Type1655 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateAgentVersionResponse6? Type1656 { get; set; }
+        public global::RetellAI.CreateAgentVersionResponse4? Type1656 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PublishAgentVersionResponse? Type1657 { get; set; }
+        public global::RetellAI.CreateAgentVersionResponse5? Type1657 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.PublishAgentVersionResponseStatus? Type1658 { get; set; }
+        public global::RetellAI.CreateAgentVersionResponse6? Type1658 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.DeleteAgentVersionResponse? Type1659 { get; set; }
+        public global::RetellAI.PublishAgentVersionResponse? Type1659 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.DeleteAgentVersionResponseStatus? Type1660 { get; set; }
+        public global::RetellAI.PublishAgentVersionResponseStatus? Type1660 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetAgentRootResponse? Type1661 { get; set; }
+        public global::RetellAI.DeleteAgentVersionResponse? Type1661 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetAgentRootResponseStatus? Type1662 { get; set; }
+        public global::RetellAI.DeleteAgentVersionResponseStatus? Type1662 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UpdateAgentRootResponse? Type1663 { get; set; }
+        public global::RetellAI.GetAgentRootResponse? Type1663 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UpdateAgentRootResponseStatus? Type1664 { get; set; }
+        public global::RetellAI.GetAgentRootResponseStatus? Type1664 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.RefreshKnowledgeBaseResponse? Type1665 { get; set; }
+        public global::RetellAI.UpdateAgentRootResponse? Type1665 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.RefreshKnowledgeBaseResponseStatus? Type1666 { get; set; }
+        public global::RetellAI.UpdateAgentRootResponseStatus? Type1666 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.RerunCallAnalysisResponse? Type1667 { get; set; }
+        public global::RetellAI.RefreshKnowledgeBaseResponse? Type1667 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.RerunCallAnalysisResponseStatus? Type1668 { get; set; }
+        public global::RetellAI.RefreshKnowledgeBaseResponseStatus? Type1668 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.RerunChatAnalysisResponse? Type1669 { get; set; }
+        public global::RetellAI.RerunCallAnalysisResponse? Type1669 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.RerunChatAnalysisResponseStatus? Type1670 { get; set; }
+        public global::RetellAI.RerunCallAnalysisResponseStatus? Type1670 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UpdateAgentResponse? Type1671 { get; set; }
+        public global::RetellAI.RerunChatAnalysisResponse? Type1671 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UpdateAgentResponseStatus? Type1672 { get; set; }
+        public global::RetellAI.RerunChatAnalysisResponseStatus? Type1672 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.RepairAgentResponse2? Type1673 { get; set; }
+        public global::RetellAI.UpdateAgentResponse? Type1673 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.RepairAgentResponseStatus? Type1674 { get; set; }
+        public global::RetellAI.UpdateAgentResponseStatus? Type1674 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.RepairAgentResponse3? Type1675 { get; set; }
+        public global::RetellAI.RepairAgentResponse2? Type1675 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.RepairAgentResponse4? Type1676 { get; set; }
+        public global::RetellAI.RepairAgentResponseStatus? Type1676 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.RepairAgentResponse5? Type1677 { get; set; }
+        public global::RetellAI.RepairAgentResponse3? Type1677 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.RepairAgentResponse6? Type1678 { get; set; }
+        public global::RetellAI.RepairAgentResponse4? Type1678 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UpdateChatAgentResponse? Type1679 { get; set; }
+        public global::RetellAI.RepairAgentResponse5? Type1679 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UpdateChatAgentResponseStatus? Type1680 { get; set; }
+        public global::RetellAI.RepairAgentResponse6? Type1680 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UpdateChatMetadataResponse? Type1681 { get; set; }
+        public global::RetellAI.UpdateChatAgentResponse? Type1681 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UpdateChatMetadataResponseStatus? Type1682 { get; set; }
+        public global::RetellAI.UpdateChatAgentResponseStatus? Type1682 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UpdateConversationFlowComponentResponse? Type1683 { get; set; }
+        public global::RetellAI.UpdateChatMetadataResponse? Type1683 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UpdateConversationFlowComponentResponseStatus? Type1684 { get; set; }
+        public global::RetellAI.UpdateChatMetadataResponseStatus? Type1684 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UpdateConversationFlowResponse? Type1685 { get; set; }
+        public global::RetellAI.UpdateConversationFlowComponentResponse? Type1685 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UpdateConversationFlowResponseStatus? Type1686 { get; set; }
+        public global::RetellAI.UpdateConversationFlowComponentResponseStatus? Type1686 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UpdatePhoneNumberResponse? Type1687 { get; set; }
+        public global::RetellAI.UpdateConversationFlowResponse? Type1687 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UpdatePhoneNumberResponseStatus? Type1688 { get; set; }
+        public global::RetellAI.UpdateConversationFlowResponseStatus? Type1688 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UpdateRetellLLMResponse? Type1689 { get; set; }
+        public global::RetellAI.UpdatePhoneNumberResponse? Type1689 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UpdateRetellLLMResponseStatus? Type1690 { get; set; }
+        public global::RetellAI.UpdatePhoneNumberResponseStatus? Type1690 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreatePhoneCallResponse? Type1691 { get; set; }
+        public global::RetellAI.UpdateRetellLLMResponse? Type1691 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreatePhoneCallResponseStatus? Type1692 { get; set; }
+        public global::RetellAI.UpdateRetellLLMResponseStatus? Type1692 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateWebCallResponse? Type1693 { get; set; }
+        public global::RetellAI.CreatePhoneCallResponse? Type1693 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateWebCallResponseStatus? Type1694 { get; set; }
+        public global::RetellAI.CreatePhoneCallResponseStatus? Type1694 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.DeleteCallResponse? Type1695 { get; set; }
+        public global::RetellAI.CreateWebCallResponse? Type1695 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.DeleteCallResponseStatus? Type1696 { get; set; }
+        public global::RetellAI.CreateWebCallResponseStatus? Type1696 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetCallResponse? Type1697 { get; set; }
+        public global::RetellAI.DeleteCallResponse? Type1697 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetCallResponseStatus? Type1698 { get; set; }
+        public global::RetellAI.DeleteCallResponseStatus? Type1698 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListenLiveCallResponse2? Type1699 { get; set; }
+        public global::RetellAI.GetCallResponse? Type1699 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListenLiveCallResponseStatus? Type1700 { get; set; }
+        public global::RetellAI.GetCallResponseStatus? Type1700 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListenLiveCallResponse3? Type1701 { get; set; }
+        public global::RetellAI.ListenLiveCallResponse2? Type1701 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListenLiveCallResponse4? Type1702 { get; set; }
+        public global::RetellAI.ListenLiveCallResponseStatus? Type1702 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListenLiveCallResponse5? Type1703 { get; set; }
+        public global::RetellAI.ListenLiveCallResponse3? Type1703 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListenLiveCallResponse6? Type1704 { get; set; }
+        public global::RetellAI.ListenLiveCallResponse4? Type1704 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TakeOverLiveCallResponse? Type1705 { get; set; }
+        public global::RetellAI.ListenLiveCallResponse5? Type1705 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TakeOverLiveCallResponse2? Type1706 { get; set; }
+        public global::RetellAI.ListenLiveCallResponse6? Type1706 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TakeOverLiveCallResponseStatus? Type1707 { get; set; }
+        public global::RetellAI.TakeOverLiveCallResponse? Type1707 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TakeOverLiveCallResponse3? Type1708 { get; set; }
+        public global::RetellAI.TakeOverLiveCallResponse2? Type1708 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TakeOverLiveCallResponse4? Type1709 { get; set; }
+        public global::RetellAI.TakeOverLiveCallResponseStatus? Type1709 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TakeOverLiveCallResponse5? Type1710 { get; set; }
+        public global::RetellAI.TakeOverLiveCallResponse3? Type1710 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TakeOverLiveCallResponse6? Type1711 { get; set; }
+        public global::RetellAI.TakeOverLiveCallResponse4? Type1711 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TakeOverLiveCallResponse7? Type1712 { get; set; }
+        public global::RetellAI.TakeOverLiveCallResponse5? Type1712 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AllOf<global::RetellAI.PaginatedResponseBase, global::RetellAI.ListCallsResponse2>? Type1713 { get; set; }
+        public global::RetellAI.TakeOverLiveCallResponse6? Type1713 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListCallsResponse2? Type1714 { get; set; }
+        public global::RetellAI.TakeOverLiveCallResponse7? Type1714 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.V3CallResponse>? Type1715 { get; set; }
+        public global::RetellAI.AllOf<global::RetellAI.PaginatedResponseBase, global::RetellAI.ListCallsResponse2>? Type1715 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListCallsResponse3? Type1716 { get; set; }
+        public global::RetellAI.ListCallsResponse2? Type1716 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListCallsResponseStatus? Type1717 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.V3CallResponse>? Type1717 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListCallsResponse4? Type1718 { get; set; }
+        public global::RetellAI.ListCallsResponse3? Type1718 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListCallsResponse5? Type1719 { get; set; }
+        public global::RetellAI.ListCallsResponseStatus? Type1719 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListCallsResponse6? Type1720 { get; set; }
+        public global::RetellAI.ListCallsResponse4? Type1720 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AllOf<global::RetellAI.PaginatedResponseBase, global::RetellAI.ListExportRequestsResponse2>? Type1721 { get; set; }
+        public global::RetellAI.ListCallsResponse5? Type1721 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListExportRequestsResponse2? Type1722 { get; set; }
+        public global::RetellAI.ListCallsResponse6? Type1722 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.ListExportRequestsResponseItem>? Type1723 { get; set; }
+        public global::RetellAI.AllOf<global::RetellAI.PaginatedResponseBase, global::RetellAI.ListExportRequestsResponse2>? Type1723 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListExportRequestsResponseItem? Type1724 { get; set; }
+        public global::RetellAI.ListExportRequestsResponse2? Type1724 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListExportRequestsResponseItemChannel? Type1725 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.ListExportRequestsResponseItem>? Type1725 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListExportRequestsResponseItemStatus? Type1726 { get; set; }
+        public global::RetellAI.ListExportRequestsResponseItem? Type1726 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListExportRequestsResponse3? Type1727 { get; set; }
+        public global::RetellAI.ListExportRequestsResponseItemChannel? Type1727 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListExportRequestsResponseStatus? Type1728 { get; set; }
+        public global::RetellAI.ListExportRequestsResponseItemStatus? Type1728 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListExportRequestsResponse4? Type1729 { get; set; }
+        public global::RetellAI.ListExportRequestsResponse3? Type1729 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListExportRequestsResponse5? Type1730 { get; set; }
+        public global::RetellAI.ListExportRequestsResponseStatus? Type1730 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListExportRequestsResponse6? Type1731 { get; set; }
+        public global::RetellAI.ListExportRequestsResponse4? Type1731 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.RegisterPhoneCallResponse? Type1732 { get; set; }
+        public global::RetellAI.ListExportRequestsResponse5? Type1732 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.RegisterPhoneCallResponseStatus? Type1733 { get; set; }
+        public global::RetellAI.ListExportRequestsResponse6? Type1733 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UpdateCallMetadataResponse? Type1734 { get; set; }
+        public global::RetellAI.RegisterPhoneCallResponse? Type1734 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UpdateCallMetadataResponseStatus? Type1735 { get; set; }
+        public global::RetellAI.RegisterPhoneCallResponseStatus? Type1735 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UpdateLiveCallResponse? Type1736 { get; set; }
+        public global::RetellAI.UpdateCallMetadataResponse? Type1736 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UpdateLiveCallResponse2? Type1737 { get; set; }
+        public global::RetellAI.UpdateCallMetadataResponseStatus? Type1737 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UpdateLiveCallResponseStatus? Type1738 { get; set; }
+        public global::RetellAI.UpdateLiveCallResponse? Type1738 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UpdateLiveCallResponse3? Type1739 { get; set; }
+        public global::RetellAI.UpdateLiveCallResponse2? Type1739 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UpdateLiveCallResponse4? Type1740 { get; set; }
+        public global::RetellAI.UpdateLiveCallResponseStatus? Type1740 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UpdateLiveCallResponse5? Type1741 { get; set; }
+        public global::RetellAI.UpdateLiveCallResponse3? Type1741 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UpdateLiveCallResponse6? Type1742 { get; set; }
+        public global::RetellAI.UpdateLiveCallResponse4? Type1742 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.StopCallResponse? Type1743 { get; set; }
+        public global::RetellAI.UpdateLiveCallResponse5? Type1743 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.StopCallResponseStatus? Type1744 { get; set; }
+        public global::RetellAI.UpdateLiveCallResponse6? Type1744 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateContactResponse? Type1745 { get; set; }
+        public global::RetellAI.StopCallResponse? Type1745 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateContactResponseStatus? Type1746 { get; set; }
+        public global::RetellAI.StopCallResponseStatus? Type1746 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UploadContactImportFileResponse? Type1747 { get; set; }
+        public global::RetellAI.CreateContactResponse? Type1747 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UploadContactImportFileResponse2? Type1748 { get; set; }
+        public global::RetellAI.CreateContactResponseStatus? Type1748 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UploadContactImportFileResponseStatus? Type1749 { get; set; }
+        public global::RetellAI.UploadContactImportFileResponse? Type1749 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UploadContactImportFileResponse3? Type1750 { get; set; }
+        public global::RetellAI.UploadContactImportFileResponse2? Type1750 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UploadContactImportFileResponse4? Type1751 { get; set; }
+        public global::RetellAI.UploadContactImportFileResponseStatus? Type1751 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UploadContactImportFileResponse5? Type1752 { get; set; }
+        public global::RetellAI.UploadContactImportFileResponse3? Type1752 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateContactImportResponse? Type1753 { get; set; }
+        public global::RetellAI.UploadContactImportFileResponse4? Type1753 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateContactImportResponseStatus? Type1754 { get; set; }
+        public global::RetellAI.UploadContactImportFileResponse5? Type1754 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetContactResponse? Type1755 { get; set; }
+        public global::RetellAI.CreateContactImportResponse? Type1755 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetContactResponseStatus? Type1756 { get; set; }
+        public global::RetellAI.CreateContactImportResponseStatus? Type1756 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetContactByPhoneResponse? Type1757 { get; set; }
+        public global::RetellAI.GetContactResponse? Type1757 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetContactByPhoneResponseStatus? Type1758 { get; set; }
+        public global::RetellAI.GetContactResponseStatus? Type1758 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UpdateContactResponse? Type1759 { get; set; }
+        public global::RetellAI.GetContactByPhoneResponse? Type1759 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UpdateContactResponseStatus? Type1760 { get; set; }
+        public global::RetellAI.GetContactByPhoneResponseStatus? Type1760 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.DeleteContactResponse? Type1761 { get; set; }
+        public global::RetellAI.UpdateContactResponse? Type1761 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.DeleteContactResponseStatus? Type1762 { get; set; }
+        public global::RetellAI.UpdateContactResponseStatus? Type1762 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListContactsResponse? Type1763 { get; set; }
+        public global::RetellAI.DeleteContactResponse? Type1763 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListContactsResponseStatus? Type1764 { get; set; }
+        public global::RetellAI.DeleteContactResponseStatus? Type1764 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListContactConversationsResponse? Type1765 { get; set; }
+        public global::RetellAI.ListContactsResponse? Type1765 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListContactConversationsResponseStatus? Type1766 { get; set; }
+        public global::RetellAI.ListContactsResponseStatus? Type1766 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateAppResponse? Type1767 { get; set; }
+        public global::RetellAI.ListContactConversationsResponse? Type1767 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.CreateAppResponseStatus? Type1768 { get; set; }
+        public global::RetellAI.ListContactConversationsResponseStatus? Type1768 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetAppResponse? Type1769 { get; set; }
+        public global::RetellAI.CreateAppResponse? Type1769 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetAppResponseStatus? Type1770 { get; set; }
+        public global::RetellAI.CreateAppResponseStatus? Type1770 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UpdateAppResponse? Type1771 { get; set; }
+        public global::RetellAI.GetAppResponse? Type1771 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UpdateAppResponseStatus? Type1772 { get; set; }
+        public global::RetellAI.GetAppResponseStatus? Type1772 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.DeleteAppResponse? Type1773 { get; set; }
+        public global::RetellAI.UpdateAppResponse? Type1773 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.DeleteAppResponseStatus? Type1774 { get; set; }
+        public global::RetellAI.UpdateAppResponseStatus? Type1774 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AllOf<global::RetellAI.PaginatedResponseBase, global::RetellAI.ListAppsResponse2>? Type1775 { get; set; }
+        public global::RetellAI.DeleteAppResponse? Type1775 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListAppsResponse2? Type1776 { get; set; }
+        public global::RetellAI.DeleteAppResponseStatus? Type1776 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.AppResponse>? Type1777 { get; set; }
+        public global::RetellAI.AllOf<global::RetellAI.PaginatedResponseBase, global::RetellAI.ListAppsResponse2>? Type1777 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListAppsResponse3? Type1778 { get; set; }
+        public global::RetellAI.ListAppsResponse2? Type1778 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListAppsResponseStatus? Type1779 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.AppResponse>? Type1779 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListAppsResponse4? Type1780 { get; set; }
+        public global::RetellAI.ListAppsResponse3? Type1780 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListAppsResponse5? Type1781 { get; set; }
+        public global::RetellAI.ListAppsResponseStatus? Type1781 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AllOf<global::RetellAI.PaginatedResponseBase, global::RetellAI.ListAppUsagesResponse2>? Type1782 { get; set; }
+        public global::RetellAI.ListAppsResponse4? Type1782 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListAppUsagesResponse2? Type1783 { get; set; }
+        public global::RetellAI.ListAppsResponse5? Type1783 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.AppUsageResponse>? Type1784 { get; set; }
+        public global::RetellAI.AllOf<global::RetellAI.PaginatedResponseBase, global::RetellAI.ListAppUsagesResponse2>? Type1784 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListAppUsagesResponse3? Type1785 { get; set; }
+        public global::RetellAI.ListAppUsagesResponse2? Type1785 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListAppUsagesResponseStatus? Type1786 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.AppUsageResponse>? Type1786 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListAppUsagesResponse4? Type1787 { get; set; }
+        public global::RetellAI.ListAppUsagesResponse3? Type1787 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListAppUsagesResponse5? Type1788 { get; set; }
+        public global::RetellAI.ListAppUsagesResponseStatus? Type1788 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListAppUsagesResponse6? Type1789 { get; set; }
+        public global::RetellAI.ListAppUsagesResponse4? Type1789 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TestAppAuthResponse? Type1790 { get; set; }
+        public global::RetellAI.ListAppUsagesResponse5? Type1790 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TestAppAuthResponse2? Type1791 { get; set; }
+        public global::RetellAI.ListAppUsagesResponse6? Type1791 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TestAppAuthResponseStatus? Type1792 { get; set; }
+        public global::RetellAI.TestAppAuthResponse? Type1792 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TestAppAuthResponse3? Type1793 { get; set; }
+        public global::RetellAI.TestAppAuthResponse2? Type1793 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TestAppAuthResponse4? Type1794 { get; set; }
+        public global::RetellAI.TestAppAuthResponseStatus? Type1794 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.TestAppAuthResponse5? Type1795 { get; set; }
+        public global::RetellAI.TestAppAuthResponse3? Type1795 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.AllOf<global::RetellAI.PaginatedResponseBase, global::RetellAI.ListAppTemplatesResponse2>? Type1796 { get; set; }
+        public global::RetellAI.TestAppAuthResponse4? Type1796 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListAppTemplatesResponse2? Type1797 { get; set; }
+        public global::RetellAI.TestAppAuthResponse5? Type1797 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::RetellAI.AppTemplate>? Type1798 { get; set; }
+        public global::RetellAI.AllOf<global::RetellAI.PaginatedResponseBase, global::RetellAI.ListAppTemplatesResponse2>? Type1798 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListAppTemplatesResponse3? Type1799 { get; set; }
+        public global::RetellAI.ListAppTemplatesResponse2? Type1799 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListAppTemplatesResponseStatus? Type1800 { get; set; }
+        public global::System.Collections.Generic.IList<global::RetellAI.AppTemplate>? Type1800 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListAppTemplatesResponse4? Type1801 { get; set; }
+        public global::RetellAI.ListAppTemplatesResponse3? Type1801 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.ListAppTemplatesResponse5? Type1802 { get; set; }
+        public global::RetellAI.ListAppTemplatesResponseStatus? Type1802 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetAppToolSchemaResponse? Type1803 { get; set; }
+        public global::RetellAI.ListAppTemplatesResponse4? Type1803 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetAppToolSchemaResponse2? Type1804 { get; set; }
+        public global::RetellAI.ListAppTemplatesResponse5? Type1804 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetAppToolSchemaResponseStatus? Type1805 { get; set; }
+        public global::RetellAI.GetAppToolSchemaResponse? Type1805 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetAppToolSchemaResponse3? Type1806 { get; set; }
+        public global::RetellAI.GetAppToolSchemaResponse2? Type1806 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetAppToolSchemaResponse4? Type1807 { get; set; }
+        public global::RetellAI.GetAppToolSchemaResponseStatus? Type1807 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetAppToolSchemaResponse5? Type1808 { get; set; }
+        public global::RetellAI.GetAppToolSchemaResponse3? Type1808 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetCrmConfigResponse? Type1809 { get; set; }
+        public global::RetellAI.GetAppToolSchemaResponse4? Type1809 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetCrmConfigResponseStatus? Type1810 { get; set; }
+        public global::RetellAI.GetAppToolSchemaResponse5? Type1810 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UpdateCrmConfigResponse? Type1811 { get; set; }
+        public global::RetellAI.GetCrmConfigResponse? Type1811 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.UpdateCrmConfigResponseStatus? Type1812 { get; set; }
+        public global::RetellAI.GetCrmConfigResponseStatus? Type1812 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.RunSyncJobResponse? Type1813 { get; set; }
+        public global::RetellAI.UpdateCrmConfigResponse? Type1813 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.RunSyncJobResponseStatus? Type1814 { get; set; }
+        public global::RetellAI.UpdateCrmConfigResponseStatus? Type1814 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetSyncJobStatusResponse? Type1815 { get; set; }
+        public global::RetellAI.RunSyncJobResponse? Type1815 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetSyncJobStatusResponseStatus? Type1816 { get; set; }
+        public global::RetellAI.RunSyncJobResponseStatus? Type1816 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.BackfillContactAnalysisDataResponse? Type1817 { get; set; }
+        public global::RetellAI.GetSyncJobStatusResponse? Type1817 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.BackfillContactAnalysisDataResponseStatus? Type1818 { get; set; }
+        public global::RetellAI.GetSyncJobStatusResponseStatus? Type1818 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetBackfillContactJobStatusResponse? Type1819 { get; set; }
+        public global::RetellAI.BackfillContactAnalysisDataResponse? Type1819 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetBackfillContactJobStatusResponseStatus? Type1820 { get; set; }
+        public global::RetellAI.BackfillContactAnalysisDataResponseStatus? Type1820 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetCrmSchemaResponse? Type1821 { get; set; }
+        public global::RetellAI.GetBackfillContactJobStatusResponse? Type1821 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetCrmSchemaResponse2? Type1822 { get; set; }
+        public global::RetellAI.GetBackfillContactJobStatusResponseStatus? Type1822 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetCrmSchemaResponseStatus? Type1823 { get; set; }
+        public global::RetellAI.GetCrmSchemaResponse? Type1823 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetCrmSchemaResponse3? Type1824 { get; set; }
+        public global::RetellAI.GetCrmSchemaResponse2? Type1824 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetCrmSchemaResponse4? Type1825 { get; set; }
+        public global::RetellAI.GetCrmSchemaResponseStatus? Type1825 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetCrmSchemaResponse5? Type1826 { get; set; }
+        public global::RetellAI.GetCrmSchemaResponse3? Type1826 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetCrmSchemaResponse6? Type1827 { get; set; }
+        public global::RetellAI.GetCrmSchemaResponse4? Type1827 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::RetellAI.GetCrmSchemaResponse7? Type1828 { get; set; }
+        public global::RetellAI.GetCrmSchemaResponse5? Type1828 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::RetellAI.GetCrmSchemaResponse6? Type1829 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::RetellAI.GetCrmSchemaResponse7? Type1830 { get; set; }
 
         /// <summary>
         ///

@@ -2,7 +2,7 @@ openapi: 3.0.3
 info:
   title: Retell SDK
   version: 3.0.0
-  x-retell-spec-revision: 2026-12-28-3e74b74
+  x-retell-spec-revision: 2026-12-28-5d88b8f
   contact:
     name: Retell Support
     url: https://www.retellai.com/
@@ -4008,10 +4008,19 @@ components:
           - kb_002
           description: Knowledge base IDs for RAG (Retrieval-Augmented Generation).
           nullable: true
+        as_needed_knowledge_base_ids:
+          type: array
+          items:
+            type: string
+          description: Knowledge base IDs available to the shared as-needed search tool.
         kb_config:
           type: object
           $ref: '#/components/schemas/KBConfig'
           description: Knowledge base configuration for RAG retrieval.
+        as_needed_kb_config:
+          type: object
+          $ref: '#/components/schemas/AsNeededKBConfig'
+          description: Settings for the shared as-needed knowledge base search tool.
         start_speaker:
           type: string
           enum:
@@ -4184,10 +4193,30 @@ components:
             - kb_002
             description: Knowledge base IDs for RAG (Retrieval-Augmented Generation).
             nullable: true
+          excluded_kb_ids:
+            type: array
+            items:
+              type: string
+            description: Flow-level knowledge_base_ids hidden on this node. IDs in this node's knowledge_base_ids are still used. An ID is cleared from this list when it is removed from the flow-level knowledge_base_ids.
+          as_needed_knowledge_base_ids:
+            type: array
+            items:
+              type: string
+            description: Knowledge base IDs added to the as-needed tool on this node.
+          excluded_as_needed_kb_ids:
+            type: array
+            items:
+              type: string
+            description: Flow-level as_needed_knowledge_base_ids hidden on this node. IDs in this node's as_needed_knowledge_base_ids are still used. An ID is cleared from this list when it is removed from
+              the flow-level as_needed_knowledge_base_ids.
           kb_config:
             type: object
             $ref: '#/components/schemas/KBConfig'
             description: Knowledge base configuration for RAG retrieval at the node level. If kb_instruction is set here, it overrides the flow-level kb_instruction.
+          as_needed_kb_config:
+            type: object
+            $ref: '#/components/schemas/AsNeededKBConfig'
+            description: Settings for the shared as-needed knowledge base search tool at the node level. Each field set here overrides the flow-level value.
     SubagentNode:
       allOf:
       - $ref: '#/components/schemas/NodeBase'
@@ -4232,10 +4261,30 @@ components:
               type: string
             description: Knowledge base IDs for RAG (Retrieval-Augmented Generation).
             nullable: true
+          excluded_kb_ids:
+            type: array
+            items:
+              type: string
+            description: Flow-level knowledge_base_ids hidden on this node. IDs in this node's knowledge_base_ids are still used. An ID is cleared from this list when it is removed from the flow-level knowledge_base_ids.
+          as_needed_knowledge_base_ids:
+            type: array
+            items:
+              type: string
+            description: Knowledge base IDs added to the as-needed tool on this node.
+          excluded_as_needed_kb_ids:
+            type: array
+            items:
+              type: string
+            description: Flow-level as_needed_knowledge_base_ids hidden on this node. IDs in this node's as_needed_knowledge_base_ids are still used. An ID is cleared from this list when it is removed from
+              the flow-level as_needed_knowledge_base_ids.
           kb_config:
             type: object
             $ref: '#/components/schemas/KBConfig'
             description: Knowledge base configuration for RAG retrieval at the node level. If kb_instruction is set here, it overrides the flow-level kb_instruction.
+          as_needed_kb_config:
+            type: object
+            $ref: '#/components/schemas/AsNeededKBConfig'
+            description: Settings for the shared as-needed knowledge base search tool at the node level. Each field set here overrides the flow-level value.
           tool_ids:
             type: array
             items:
@@ -5852,13 +5901,34 @@ components:
           minimum: 1
           maximum: 10
           example: 3
-          description: Max number of knowledge base chunks to retrieve
+          description: Max number of chunks to retrieve for always-on search. As-needed search uses an adaptive limit.
         filter_score:
           type: number
           minimum: 0
           maximum: 1
           example: 0.6
           description: Similarity threshold for filtering search results
+    AsNeededKBConfig:
+      type: object
+      properties:
+        when_to_search:
+          type: string
+          maxLength: 500
+          description: When the agent should search the as-needed knowledge bases. Added to the search tool description.
+        speak_during_execution:
+          type: boolean
+          description: If true, the agent speaks while the search runs.
+        execution_message_type:
+          type: string
+          enum:
+          - prompt
+          - static_text
+          description: Type of execution message. "prompt" means the agent will use execution_message_description as a prompt to generate the message. "static_text" means the agent will speak the execution_message_description
+            directly. Defaults to "prompt".
+        execution_message_description:
+          type: string
+          maxLength: 500
+          description: The message for the agent to speak while the search runs.
     KnowledgeBaseAddSourcesRequest:
       type: object
       properties:
@@ -8284,10 +8354,20 @@ components:
             type: string
           description: A list of knowledge base ids to use for this resource.
           nullable: true
+        as_needed_knowledge_base_ids:
+          type: array
+          items:
+            type: string
+          description: Knowledge base IDs available to the shared as-needed search tool.
         kb_config:
           type: object
           $ref: '#/components/schemas/KBConfig'
           description: Knowledge base configuration for RAG retrieval.
+          nullable: true
+        as_needed_kb_config:
+          type: object
+          $ref: '#/components/schemas/AsNeededKBConfig'
+          description: Settings for the shared as-needed knowledge base search tool.
           nullable: true
         start_speaker:
           type: string
@@ -9852,8 +9932,8 @@ components:
           type: string
           example: transfer_call
           description: Kind of tool. Known values are `custom`, `code`, `mcp`, `integration_app`, `end_call`, `transfer_call`, `bridge_transfer`, `cancel_transfer`, `agent_swap`, `press_digit`, `send_sms`,
-            `extract_dynamic_variable`, `adjust_voice_speed`, `book_appointment_cal`, and `check_availability_cal`. New values can be added. Absent on tool calls sent by a custom LLM, and on some older
-            calls and chats.
+            `extract_dynamic_variable`, `adjust_voice_speed`, `kb_search`, `book_appointment_cal`, and `check_availability_cal`. New values can be added. Absent on tool calls sent by a custom LLM, and on
+            some older calls and chats.
         arguments:
           type: string
           description: Arguments for this tool call, it's a stringified JSON object.
@@ -9894,8 +9974,8 @@ components:
           type: string
           example: transfer_call
           description: Kind of tool. Known values are `custom`, `code`, `mcp`, `integration_app`, `end_call`, `transfer_call`, `bridge_transfer`, `cancel_transfer`, `agent_swap`, `press_digit`, `send_sms`,
-            `extract_dynamic_variable`, `adjust_voice_speed`, `book_appointment_cal`, and `check_availability_cal`. New values can be added. Absent on tool calls sent by a custom LLM, and on some older
-            calls and chats.
+            `extract_dynamic_variable`, `adjust_voice_speed`, `kb_search`, `book_appointment_cal`, and `check_availability_cal`. New values can be added. Absent on tool calls sent by a custom LLM, and on
+            some older calls and chats.
         arguments:
           type: string
           description: Arguments for this tool call, it's a stringified JSON object.

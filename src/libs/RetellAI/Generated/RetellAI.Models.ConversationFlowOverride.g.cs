@@ -24,10 +24,22 @@ namespace RetellAI
         public global::System.Collections.Generic.IList<string>? KnowledgeBaseIds { get; set; }
 
         /// <summary>
+        /// Knowledge base IDs available to the shared as-needed search tool.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("as_needed_knowledge_base_ids")]
+        public global::System.Collections.Generic.IList<string>? AsNeededKnowledgeBaseIds { get; set; }
+
+        /// <summary>
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("kb_config")]
         public global::RetellAI.KBConfig? KbConfig { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("as_needed_kb_config")]
+        public global::RetellAI.AsNeededKBConfig? AsNeededKbConfig { get; set; }
 
         /// <summary>
         /// Who starts the conversation - user or agent.<br/>
@@ -62,7 +74,11 @@ namespace RetellAI
         /// Knowledge base IDs for RAG (Retrieval-Augmented Generation).<br/>
         /// Example: [kb_001, kb_002]
         /// </param>
+        /// <param name="asNeededKnowledgeBaseIds">
+        /// Knowledge base IDs available to the shared as-needed search tool.
+        /// </param>
         /// <param name="kbConfig"></param>
+        /// <param name="asNeededKbConfig"></param>
         /// <param name="startSpeaker">
         /// Who starts the conversation - user or agent.<br/>
         /// Example: agent
@@ -77,13 +93,17 @@ namespace RetellAI
         public ConversationFlowOverride(
             global::RetellAI.ModelConfig? modelConfig,
             global::System.Collections.Generic.IList<string>? knowledgeBaseIds,
+            global::System.Collections.Generic.IList<string>? asNeededKnowledgeBaseIds,
             global::RetellAI.KBConfig? kbConfig,
+            global::RetellAI.AsNeededKBConfig? asNeededKbConfig,
             global::RetellAI.ConversationFlowOverrideStartSpeaker? startSpeaker,
             int? beginAfterUserSilenceMs)
         {
             this.ModelConfig = modelConfig;
             this.KnowledgeBaseIds = knowledgeBaseIds;
+            this.AsNeededKnowledgeBaseIds = asNeededKnowledgeBaseIds;
             this.KbConfig = kbConfig;
+            this.AsNeededKbConfig = asNeededKbConfig;
             this.StartSpeaker = startSpeaker;
             this.BeginAfterUserSilenceMs = beginAfterUserSilenceMs;
         }
