@@ -9,7 +9,7 @@ namespace RetellAI
     public sealed partial class KBConfig
     {
         /// <summary>
-        /// Max number of knowledge base chunks to retrieve<br/>
+        /// Max number of chunks to retrieve for always-on search. As-needed search uses an adaptive limit.<br/>
         /// Example: 3
         /// </summary>
         /// <example>3</example>
@@ -34,7 +34,7 @@ namespace RetellAI
         /// Initializes a new instance of the <see cref="KBConfig" /> class.
         /// </summary>
         /// <param name="topK">
-        /// Max number of knowledge base chunks to retrieve<br/>
+        /// Max number of chunks to retrieve for always-on search. As-needed search uses an adaptive limit.<br/>
         /// Example: 3
         /// </param>
         /// <param name="filterScore">

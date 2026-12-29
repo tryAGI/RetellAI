@@ -75,10 +75,34 @@ namespace RetellAI
         public global::System.Collections.Generic.IList<string>? KnowledgeBaseIds { get; set; }
 
         /// <summary>
+        /// Flow-level knowledge_base_ids hidden on this node. IDs in this node's knowledge_base_ids are still used. An ID is cleared from this list when it is removed from the flow-level knowledge_base_ids.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("excluded_kb_ids")]
+        public global::System.Collections.Generic.IList<string>? ExcludedKbIds { get; set; }
+
+        /// <summary>
+        /// Knowledge base IDs added to the as-needed tool on this node.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("as_needed_knowledge_base_ids")]
+        public global::System.Collections.Generic.IList<string>? AsNeededKnowledgeBaseIds { get; set; }
+
+        /// <summary>
+        /// Flow-level as_needed_knowledge_base_ids hidden on this node. IDs in this node's as_needed_knowledge_base_ids are still used. An ID is cleared from this list when it is removed from the flow-level as_needed_knowledge_base_ids.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("excluded_as_needed_kb_ids")]
+        public global::System.Collections.Generic.IList<string>? ExcludedAsNeededKbIds { get; set; }
+
+        /// <summary>
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("kb_config")]
         public global::RetellAI.KBConfig? KbConfig { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("as_needed_kb_config")]
+        public global::RetellAI.AsNeededKBConfig? AsNeededKbConfig { get; set; }
 
         /// <summary>
         /// The tool ids of the tools defined in main conversation flow or component that can be used in this subagent node.
@@ -124,7 +148,17 @@ namespace RetellAI
         /// <param name="knowledgeBaseIds">
         /// Knowledge base IDs for RAG (Retrieval-Augmented Generation).
         /// </param>
+        /// <param name="excludedKbIds">
+        /// Flow-level knowledge_base_ids hidden on this node. IDs in this node's knowledge_base_ids are still used. An ID is cleared from this list when it is removed from the flow-level knowledge_base_ids.
+        /// </param>
+        /// <param name="asNeededKnowledgeBaseIds">
+        /// Knowledge base IDs added to the as-needed tool on this node.
+        /// </param>
+        /// <param name="excludedAsNeededKbIds">
+        /// Flow-level as_needed_knowledge_base_ids hidden on this node. IDs in this node's as_needed_knowledge_base_ids are still used. An ID is cleared from this list when it is removed from the flow-level as_needed_knowledge_base_ids.
+        /// </param>
         /// <param name="kbConfig"></param>
+        /// <param name="asNeededKbConfig"></param>
         /// <param name="toolIds">
         /// The tool ids of the tools defined in main conversation flow or component that can be used in this subagent node.
         /// </param>
@@ -145,7 +179,11 @@ namespace RetellAI
             global::System.Collections.Generic.IList<global::RetellAI.NodeFinetuneConversationExample>? finetuneConversationExamples,
             global::System.Collections.Generic.IList<global::RetellAI.NodeFinetuneTransitionExample>? finetuneTransitionExamples,
             global::System.Collections.Generic.IList<string>? knowledgeBaseIds,
+            global::System.Collections.Generic.IList<string>? excludedKbIds,
+            global::System.Collections.Generic.IList<string>? asNeededKnowledgeBaseIds,
+            global::System.Collections.Generic.IList<string>? excludedAsNeededKbIds,
             global::RetellAI.KBConfig? kbConfig,
+            global::RetellAI.AsNeededKBConfig? asNeededKbConfig,
             global::System.Collections.Generic.IList<string>? toolIds,
             global::System.Collections.Generic.IList<global::RetellAI.Tool>? tools)
         {
@@ -159,7 +197,11 @@ namespace RetellAI
             this.FinetuneConversationExamples = finetuneConversationExamples;
             this.FinetuneTransitionExamples = finetuneTransitionExamples;
             this.KnowledgeBaseIds = knowledgeBaseIds;
+            this.ExcludedKbIds = excludedKbIds;
+            this.AsNeededKnowledgeBaseIds = asNeededKnowledgeBaseIds;
+            this.ExcludedAsNeededKbIds = excludedAsNeededKbIds;
             this.KbConfig = kbConfig;
+            this.AsNeededKbConfig = asNeededKbConfig;
             this.ToolIds = toolIds;
             this.Tools = tools;
         }
