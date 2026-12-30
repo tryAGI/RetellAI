@@ -2,7 +2,7 @@ openapi: 3.0.3
 info:
   title: Retell SDK
   version: 3.0.0
-  x-retell-spec-revision: 2026-12-29-c7de4aa
+  x-retell-spec-revision: 2026-12-29-dc607c1
   contact:
     name: Retell Support
     url: https://www.retellai.com/
@@ -12533,10 +12533,6 @@ components:
       properties:
         contact_table:
           $ref: '#/components/schemas/CRMContactTable'
-        contact_board_id:
-          type: string
-          pattern: ^[0-9]+$
-          description: Monday.com board used for contact sync. Use contact_table instead. Ignored when contact_table is set.
         inbound_sync_mappings:
           type: array
           maxItems: 200
